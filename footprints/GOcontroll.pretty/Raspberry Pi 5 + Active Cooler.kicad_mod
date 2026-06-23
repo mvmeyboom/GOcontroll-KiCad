@@ -1,0 +1,211 @@
+(footprint "Raspberry Pi 5 + Active Cooler"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Raspberry Pi 5 + Active Cooler")
+	(tags "Raspberry Pi 5 + Active Cooler")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cb636147-4b26-41ef-bfbc-cbb19a3a3e53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "938207b8-f4ee-48b0-bb15-56bbcef93cb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "270f95d6-a67b-4599-8dea-81d50b823612")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81033f3c-1917-4b8e-aacd-d70631b2dac6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -42.5 -24.5)
+		(end -42.5 24.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "aa8215af-b6d6-45ff-951c-5017f87bd283")
+	)
+	(fp_line
+		(start -39 28)
+		(end 39 28)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bd348545-845a-4d81-b9cf-4645a33befdf")
+	)
+	(fp_line
+		(start 39 -28)
+		(end -39 -28)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "22eec0f7-abd0-4ec4-b01b-ce42d7da12ca")
+	)
+	(fp_line
+		(start 42.5 24.5)
+		(end 42.5 -24.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "91840e24-1e60-444f-916d-5780ba6fec48")
+	)
+	(fp_arc
+		(start -42.5 -24.5)
+		(mid -41.474874 -26.974874)
+		(end -39 -28)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2a20d6bd-f52c-46ea-841f-31cc504223c5")
+	)
+	(fp_arc
+		(start -39 28)
+		(mid -41.474874 26.974874)
+		(end -42.5 24.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f3395d8e-9652-4458-b284-04459699564d")
+	)
+	(fp_arc
+		(start 39 -28)
+		(mid 41.474874 -26.974874)
+		(end 42.5 -24.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5772c226-c98a-4877-9064-2eccf54657ad")
+	)
+	(fp_arc
+		(start 42.5 24.5)
+		(mid 41.474874 26.974874)
+		(end 39 28)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1533041b-1849-47c2-bb45-02908dd714f5")
+	)
+	(fp_circle
+		(center -39.000001 -24.500001)
+		(end -38.000001 -24.500001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1aa7ce5d-f789-4f86-bb7b-5481f4c50eab")
+	)
+	(fp_circle
+		(center -39.000001 24.500001)
+		(end -38.000001 24.500001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fd655967-5f49-4cc5-80c5-5b87d9854a9a")
+	)
+	(fp_circle
+		(center 19 -24.5)
+		(end 20 -24.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "775ebed5-d2f6-439f-abf0-55f271564480")
+	)
+	(fp_circle
+		(center 19 24.5)
+		(end 20 24.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "22754854-c094-446b-8541-e61a9ecb19e3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d0077235-46ce-4811-9b85-6022c452b20b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${GOCONTROLL_3DMODEL_DIR}/RaspberryPi5_with_cooler.STEP"
+		(offset
+			(xyz 0 0 -20.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

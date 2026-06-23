@@ -54,9 +54,20 @@
 		)
 	)
 	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 12.1 -48.05)
+		(end 13.1 -48.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "557b37d5-92a5-48a2-bb72-4d93a9b1dc07")
+	)
 	(fp_rect
-		(start -15.5 25)
-		(end 15.5 -25)
+		(start -15.5 0)
+		(end 15.5 -50.8)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -64,6 +75,17 @@
 		(fill no)
 		(layer "F.Fab")
 		(uuid "a124cb6d-8956-42f3-b22d-3df8a9449af5")
+	)
+	(fp_circle
+		(center -12.1 -48.05)
+		(end -11.1 -48.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f23b0a86-ea85-456b-8634-973b16bbed58")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
@@ -80,7 +102,7 @@
 	(embedded_fonts no)
 	(model "${GOCONTROLL_3DMODEL_DIR}/30-SIMCOM SIM7600G-H mPCIE.step"
 		(offset
-			(xyz 0 0.5 3)
+			(xyz 0 25.5 3.1)
 		)
 		(scale
 			(xyz 1 1 1)

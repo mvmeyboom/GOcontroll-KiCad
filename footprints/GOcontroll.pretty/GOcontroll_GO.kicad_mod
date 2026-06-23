@@ -1,7 +1,7 @@
 (footprint "GOcontroll_GO"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "G***"
 		(at 0 0 0)
@@ -24,18 +24,6 @@
 			(font
 				(size 1.5 1.5)
 				(thickness 0.3)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "b131b02d-ac44-4acc-b20a-816957a381b9")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -92,8 +80,8 @@
 			(width 0)
 			(type solid)
 		)
-		(fill solid)
-		(layer "F.Cu")
+		(fill yes)
+		(layer "F.Mask")
 		(uuid "0e221ebb-58b4-4db0-a0e3-3686e8a21764")
 	)
 	(fp_poly
@@ -138,8 +126,8 @@
 			(width 0)
 			(type solid)
 		)
-		(fill solid)
-		(layer "F.Cu")
+		(fill yes)
+		(layer "F.Mask")
 		(uuid "4744ea06-b0ba-4b0a-801b-47fa97fa0b70")
 	)
 	(fp_poly
@@ -186,8 +174,9 @@
 			(width 0)
 			(type solid)
 		)
-		(fill solid)
-		(layer "F.Cu")
+		(fill yes)
+		(layer "F.Mask")
 		(uuid "c49af09a-9a9a-442e-ad45-6a845f0fa1b1")
 	)
+	(embedded_fonts no)
 )
