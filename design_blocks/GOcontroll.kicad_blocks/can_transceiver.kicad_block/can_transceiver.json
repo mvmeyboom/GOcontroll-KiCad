@@ -1,0 +1,5 @@
+{
+  "description": "CAN-FD transceiver TCAN1044AV-Q1. Ports: TXD, RXD, STB, CAN_H, CAN_L.",
+  "keywords": "GOcontroll Moduline can transceiver",
+  "fields": {}
+}

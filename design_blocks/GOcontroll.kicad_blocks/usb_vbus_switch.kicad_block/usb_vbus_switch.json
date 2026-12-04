@@ -1,0 +1,5 @@
+{
+  "description": "USB VBUS switch TPS2041B-Q1. Ports: IN, EN#, OUT, OC#.",
+  "keywords": "GOcontroll Moduline usb vbus switch",
+  "fields": {}
+}
