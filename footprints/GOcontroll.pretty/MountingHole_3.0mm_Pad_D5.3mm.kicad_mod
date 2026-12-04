@@ -1,0 +1,60 @@
+(footprint "MountingHole_3.0mm_Pad_D5.3mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Mounting hole, 3 mm drill, plated, 5.3 mm pad top and bottom; Moduline L4 processor board V3.06-d, 3 mm holes")
+	(tags "mounting hole")
+	(property "Reference" "H**"
+		(at 0 -4.15 0)
+		(layer "F.SilkS")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Value" "MountingHole_3.0mm_Pad_D5.3mm"
+		(at 0 4.15 0)
+		(layer "F.Fab")
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(property "Description" "Mounting hole 3 mm, pad 5.3 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font (size 1 1) (thickness 0.15))
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 0 0)
+		(end 2.9 0)
+		(stroke (width 0.05) (type solid))
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.65 0)
+		(stroke (width 0.1) (type solid))
+		(fill no)
+		(layer "F.Fab")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 5.3 5.3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(embedded_fonts no)
+)
