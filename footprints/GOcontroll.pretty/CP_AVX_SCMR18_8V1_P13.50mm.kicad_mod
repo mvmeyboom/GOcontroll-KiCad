@@ -1,0 +1,217 @@
+(footprint "CP_AVX_SCMR18_8V1_P13.50mm"
+	(version 20241229)
+	(generator "kicad_gen")
+	(layer "F.Cu")
+	(descr "AVX SCM 8.1 V supercapacitor module SCMR18 (0.6 F), lying, leads 13.5 mm; land pattern of the Moduline Mini (M1 V1.11 U6) https://www.kyocera-avx.com/products/supercapacitors/")
+	(tags "supercapacitor AVX SCM THT")
+	(property "Reference" "REF**"
+		(at 0 -5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e34bb5c5-100c-1fd8-1095-9291dee816b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_AVX_SCMR18_8V1_P13.50mm"
+		(at 0 5.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3168218a-02d3-397a-3aec-7b138b564064")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.kyocera-avx.com/products/supercapacitors/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "514ca85e-4edc-3958-ce26-f4465ff84b0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "AVX SCM 8.1 V supercapacitor module SCMR18 (0.6 F), lying, leads 13.5 mm; land pattern of the Moduline Mini (M1 V1.11 U6)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68d2e3c2-0c6a-6cc6-8734-76ae91838454")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -8 -4)
+		(end 8 -4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3393a55-29a5-5ce3-dd2b-1f79f2a8ff9e")
+	)
+	(fp_line
+		(start -8 4)
+		(end 8 4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "37d7920a-e61c-27db-c830-7e02560cf3e9")
+	)
+	(fp_arc
+		(start 8 -4)
+		(mid 12 0)
+		(end 8 4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1640ba6d-20b9-a4e6-d725-f057ee7adbf0")
+	)
+	(fp_arc
+		(start -8 4)
+		(mid -12 0)
+		(end -8 -4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82aad07f-63d2-46a1-a98a-b92d4b8d2f25")
+	)
+	(fp_line
+		(start -8 -4)
+		(end 8 -4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c0653c3-fe3b-ae8d-962d-01d0bc9cd279")
+	)
+	(fp_line
+		(start -8 4)
+		(end 8 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7f32f84a-ecde-f8e9-de2d-1fe5c4d52e78")
+	)
+	(fp_arc
+		(start 8 -4)
+		(mid 12 0)
+		(end 8 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "706b3735-a88d-e63c-f26d-5bc79c766a37")
+	)
+	(fp_arc
+		(start -8 4)
+		(mid -12 0)
+		(end -8 -4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "487c6d7f-77e0-dc30-bc95-64c7a71c2343")
+	)
+	(fp_line
+		(start -7.55 -2.2)
+		(end -5.95 -2.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb54a94d-8b15-f6b0-428e-7a1ac63717ff")
+	)
+	(fp_line
+		(start -6.75 -3)
+		(end -6.75 -1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa472ae3-a6c4-38b7-cd86-bbef96f0c171")
+	)
+	(fp_line
+		(start -12.5 -4.5)
+		(end 12.5 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2d83ce8c-cb5e-3fde-6c3e-ece7e4f561c1")
+	)
+	(fp_line
+		(start 12.5 -4.5)
+		(end 12.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "03de5c40-d09d-36ea-1a67-d6bdc5b84611")
+	)
+	(fp_line
+		(start 12.5 4.5)
+		(end -12.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7a29c011-0931-f214-20b7-504d7881720b")
+	)
+	(fp_line
+		(start -12.5 4.5)
+		(end -12.5 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "afd9cc28-8156-13b5-747f-524b1e4e988c")
+	)
+	(pad "1" thru_hole rect
+		(at -6.75 0)
+		(size 1.25 1.25)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ada680ef-bc69-bc57-7eb8-79ac0d62c970")
+	)
+	(pad "2" thru_hole circle
+		(at 6.75 0)
+		(size 1.25 1.25)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "72a227f4-3134-d1ef-bfad-19a5ef1e3347")
+	)
+	(embedded_fonts no)
+)

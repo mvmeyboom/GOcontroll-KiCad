@@ -1,0 +1,221 @@
+(footprint "CP_AVX_SCMR22_8V1_P13.50mm"
+	(version 20241229)
+	(generator "kicad_gen")
+	(layer "F.Cu")
+	(descr "AVX SCM 8.1 V supercapacitor module SCMR22 (1 F), lying, leads 13.5 mm (11.5 mm option for the - lead); land pattern of the Moduline IV (L4 V3.06-d C46) https://www.kyocera-avx.com/products/supercapacitors/")
+	(tags "supercapacitor AVX SCM THT")
+	(property "Reference" "REF**"
+		(at 0 -6.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bf65af2f-c8ea-9533-047f-ea6203db3860")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_AVX_SCMR22_8V1_P13.50mm"
+		(at 0 6.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a918bae1-74dc-6221-b2e9-1eafa78ac8b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.kyocera-avx.com/products/supercapacitors/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33ef1617-693a-33bc-9d85-89b9acb0ace6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "AVX SCM 8.1 V supercapacitor module SCMR22 (1 F), lying, leads 13.5 mm (11.5 mm option for the - lead); land pattern of the Moduline IV (L4 V3.06-d C46)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "325a2969-a3c2-01f6-3a14-a80273dbd7d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -13.5 -5)
+		(end 13.5 -5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a956edb-6a28-30f2-dc5d-420d6ead237a")
+	)
+	(fp_line
+		(start 13.5 -5)
+		(end 13.5 5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "138d1096-c7b9-98f4-6f4c-0610726af55d")
+	)
+	(fp_line
+		(start 13.5 5)
+		(end -13.5 5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04305b35-a0a9-4bef-815b-3b8340a77954")
+	)
+	(fp_line
+		(start -13.5 5)
+		(end -13.5 -5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "309b2757-37c7-c411-3666-f71685715845")
+	)
+	(fp_line
+		(start -13.5 -5)
+		(end 13.5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e25e15cc-1cd7-4e4f-8cd2-7623260990c4")
+	)
+	(fp_line
+		(start 13.5 -5)
+		(end 13.5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "50cda437-b912-5999-fa37-4e4c340f7b55")
+	)
+	(fp_line
+		(start 13.5 5)
+		(end -13.5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "211e1d3d-2951-3665-71ac-e58a8e61a282")
+	)
+	(fp_line
+		(start -13.5 5)
+		(end -13.5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "76be3209-1b42-5dc9-294e-aafc5cbba7a9")
+	)
+	(fp_line
+		(start -7.55 -3.2)
+		(end -5.95 -3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0128e40-0f73-5c3f-ee50-d310506ae4e3")
+	)
+	(fp_line
+		(start -6.75 -4)
+		(end -6.75 -2.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cd67bf7b-9d8c-ddd8-f5d1-aada45093111")
+	)
+	(fp_line
+		(start -14 -5.5)
+		(end 14 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "74324527-96e4-2cc8-f37f-c1c760823279")
+	)
+	(fp_line
+		(start 14 -5.5)
+		(end 14 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "251fc1e5-12cd-c620-1e8d-469672c0318f")
+	)
+	(fp_line
+		(start 14 5.5)
+		(end -14 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "72cdc117-9c50-6910-4897-4af2313ae169")
+	)
+	(fp_line
+		(start -14 5.5)
+		(end -14 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2316e744-d5f6-0298-2b9f-9eb5eb28233e")
+	)
+	(pad "1" thru_hole rect
+		(at -6.75 0)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dd05a1bd-7fa7-14c5-f50c-0d7dfb658cf1")
+	)
+	(pad "2" thru_hole circle
+		(at 6.75 0)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c3bad65e-ee30-87c4-6650-29a964e6b46d")
+	)
+	(pad "2" thru_hole circle
+		(at 4.75 0)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a44bf5b0-cd25-923b-095d-a3571fa71245")
+	)
+	(embedded_fonts no)
+)
