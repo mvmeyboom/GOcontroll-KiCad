@@ -54,7 +54,7 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 	(fp_circle
 		(center 0 0)
 		(end 1 0)
