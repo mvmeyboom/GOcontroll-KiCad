@@ -29,7 +29,7 @@
 			(font (size 1.27 1.27) (thickness 0.15))
 		)
 	)
-	(property "Description" "TE Superseal 1.0 header, 26 positions, 4 rows, 3 mm pitch, horizontal, keying 4, upper locking; mates with 1473416-2 (Moduline L4/L5 connector E). Land pattern as 9-6437287-8, checked against the L4 drill data. 3D model is a placeholder (9-6437287-9 geometry, keying 4 not modelled): replace with the TE STEP"
+	(property "Description" "TE Superseal 1.0 header, 26 positions, 4 rows, 3 mm pitch, horizontal, keying 4, upper locking; mates with 1473416-2 (Moduline L4/L5 connector E). Land pattern as 9-6437287-8, checked against the L4 drill data. 3D model: TE customer view model, rev C"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
