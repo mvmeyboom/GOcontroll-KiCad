@@ -2082,9 +2082,9 @@
 		(uuid "5c5f26dc-98dd-4c87-a447-8dc9c5527cea")
 	)
 	(embedded_fonts no)
-	(model "${GOCONTROLL_3DMODEL_DIR}/OSM_S.step"
+	(model "${GOCONTROLL_3DMODEL_DIR}/Toradex_OSM_iMX93.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz -15 -15 0)
 		)
 		(scale
 			(xyz 1 1 1)
