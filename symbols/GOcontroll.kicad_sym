@@ -82756,4 +82756,985 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "USB2517I"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -25.4 10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "USB2517I"
+			(at -25.4 8.38 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/USB2517-USB2517i-Data-Sheet-DS00001598.pdf"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" "USB 2.0 Hi-Speed 7-port hub controller, multi-TT, 64-pin QFN 9 x 9 mm, 0.5 mm pitch, -40..85 °C (USB2517I-JZX). The package slug (pad 65) is the only VSS. Exposed-pad size of the footprint still to be checked against the package drawing."
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Manufacturer Part Number" "USB2517I-JZX"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_keywords" "USB hub 7-port MTT USB2517"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(symbol "USB2517I_1_1"
+			(rectangle
+				(start -25.4 2.54)
+				(end 25.4 -88.9)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+			(pin passive line
+				(at -27.939999999999998 0 0)
+				(length 2.54)
+				(name "USBDP_UP"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "59"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -2.54 0)
+				(length 2.54)
+				(name "USBDM_UP"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "58"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -5.08 0)
+				(length 2.54)
+				(name "VBUS_DET"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "44"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -7.62 0)
+				(length 2.54)
+				(name "RESET_N"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "43"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -10.16 0)
+				(length 2.54)
+				(name "XTALIN/CLKIN"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "61"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -12.7 0)
+				(length 2.54)
+				(name "XTALOUT"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "60"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -15.24 0)
+				(length 2.54)
+				(name "RBIAS"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "63"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -17.78 0)
+				(length 2.54)
+				(name "TEST"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "19"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -20.32 0)
+				(length 2.54)
+				(name "CFG_SEL2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "13"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -22.86 0)
+				(length 2.54)
+				(name "HS_IND/CFG_SEL1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "42"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -25.4 0)
+				(length 2.54)
+				(name "SCL/SMBCLK/CFG_SEL0"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "41"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -27.94 0)
+				(length 2.54)
+				(name "SDA/SMBDATA/NON_REM1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "40"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -30.48 0)
+				(length 2.54)
+				(name "SUSP_IND/LOCAL_PWR/NON_REM0"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "45"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -33.02 0)
+				(length 2.54)
+				(name "CRFILT"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "25"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -35.56 0)
+				(length 2.54)
+				(name "PLLFILT"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "62"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -38.1 0)
+				(length 2.54)
+				(name "LED_A_N1/PRTSWP1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "51"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -40.64 0)
+				(length 2.54)
+				(name "LED_A_N2/PRTSWP2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "49"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -43.18 0)
+				(length 2.54)
+				(name "LED_A_N3/PRTSWP3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "47"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -45.72 0)
+				(length 2.54)
+				(name "LED_A_N4/PRTSWP4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -48.26 0)
+				(length 2.54)
+				(name "LED_A_N5/PRTSWP5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "31"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -50.8 0)
+				(length 2.54)
+				(name "LED_A_N6/PRTSWP6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "17"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -53.34 0)
+				(length 2.54)
+				(name "LED_A_N7/PRTSWP7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "15"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -55.88 0)
+				(length 2.54)
+				(name "LED_B_N1/BOOST0"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "50"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -58.42 0)
+				(length 2.54)
+				(name "LED_B_N2/BOOST1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "48"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -60.96 0)
+				(length 2.54)
+				(name "LED_B_N3/GANG_EN"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "34"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -63.5 0)
+				(length 2.54)
+				(name "LED_B_N4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "32"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -66.04 0)
+				(length 2.54)
+				(name "LED_B_N5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "18"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -68.58 0)
+				(length 2.54)
+				(name "LED_B_N6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "16"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at -27.939999999999998 -71.12 0)
+				(length 2.54)
+				(name "LED_B_N7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "14"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 0 180)
+				(length 2.54)
+				(name "USBDP_DN1/PRT_DIS_P1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -2.54 180)
+				(length 2.54)
+				(name "USBDM_DN1/PRT_DIS_M1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -5.08 180)
+				(length 2.54)
+				(name "PRTPWR1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "29"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -7.62 180)
+				(length 2.54)
+				(name "OCS_N1"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "28"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -12.7 180)
+				(length 2.54)
+				(name "USBDP_DN2/PRT_DIS_P2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -15.24 180)
+				(length 2.54)
+				(name "USBDM_DN2/PRT_DIS_M2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -17.78 180)
+				(length 2.54)
+				(name "PRTPWR2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "26"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -20.32 180)
+				(length 2.54)
+				(name "OCS_N2"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "27"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -25.4 180)
+				(length 2.54)
+				(name "USBDP_DN3/PRT_DIS_P3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -27.94 180)
+				(length 2.54)
+				(name "USBDM_DN3/PRT_DIS_M3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -30.48 180)
+				(length 2.54)
+				(name "PRTPWR3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "23"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -33.02 180)
+				(length 2.54)
+				(name "OCS_N3"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "22"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -38.1 180)
+				(length 2.54)
+				(name "USBDP_DN4/PRT_DIS_P4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "9"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -40.64 180)
+				(length 2.54)
+				(name "USBDM_DN4/PRT_DIS_M4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "8"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -43.18 180)
+				(length 2.54)
+				(name "PRTPWR4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "20"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -45.72 180)
+				(length 2.54)
+				(name "OCS_N4"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "21"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -50.8 180)
+				(length 2.54)
+				(name "USBDP_DN5/PRT_DIS_P5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "12"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -53.34 180)
+				(length 2.54)
+				(name "USBDM_DN5/PRT_DIS_M5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "11"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -55.88 180)
+				(length 2.54)
+				(name "PRTPWR5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "30"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -58.42 180)
+				(length 2.54)
+				(name "OCS_N5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "35"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -63.5 180)
+				(length 2.54)
+				(name "USBDP_DN6/PRT_DIS_P6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "54"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -66.04 180)
+				(length 2.54)
+				(name "USBDM_DN6/PRT_DIS_M6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "53"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -68.58 180)
+				(length 2.54)
+				(name "PRTPWR6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "39"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -71.12 180)
+				(length 2.54)
+				(name "OCS_N6"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "38"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -76.2 180)
+				(length 2.54)
+				(name "USBDP_DN7/PRT_DIS_P7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "56"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -78.74 180)
+				(length 2.54)
+				(name "USBDM_DN7/PRT_DIS_M7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "55"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -81.28 180)
+				(length 2.54)
+				(name "PRTPWR7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "36"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.939999999999998 -83.82 180)
+				(length 2.54)
+				(name "OCS_N7"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "37"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "5"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "10"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "24"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "46"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "52"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "57"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "64"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -91.44 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+				(number "65"
+					(effects
+						(font (size 1.0 1.0))
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 )
