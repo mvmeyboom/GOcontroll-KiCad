@@ -1,9 +1,10 @@
 (footprint "FMD0H334ZF"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "330 mF (EDLC) supercondensators 5.5 V Radial 25Ohm @ 1kHz 1000 uur @ 85°C")
+	(descr "330 mF (EDLC) supercondensators 5.5 V Radial 25Ohm @ 1kHz 1000 uur @ 85°C, https://content.kemet.com/datasheets/KEM_S6022_FMD.pdf")
+	(tags "FMD0H334ZF")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "0.33uF"
+	(property "Value" "FMD0H334ZF"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -41,7 +42,7 @@
 			)
 		)
 	)
-	(property "Description" "330 mF (EDLC) supercondensators 5.5 V Radial 25Ohm @ 1kHz 1000 uur @ 85°C"
+	(property "Description" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,7 +55,8 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -7 4.5)
 		(end 7 -4.5)
@@ -77,6 +79,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -7.25 -4.75)
+		(end 7.25 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a7e95bc9-2cf0-4844-b80a-59f1b04dab94")
 	)
 	(pad "1" thru_hole circle
 		(at 2.5 0)

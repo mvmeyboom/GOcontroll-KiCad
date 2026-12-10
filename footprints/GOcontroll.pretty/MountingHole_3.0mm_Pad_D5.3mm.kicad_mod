@@ -1,60 +1,87 @@
 (footprint "MountingHole_3.0mm_Pad_D5.3mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Mounting hole, 3 mm drill, plated, 5.3 mm pad top and bottom; Moduline L4 processor board V3.06-d, 3 mm holes")
 	(tags "mounting hole")
 	(property "Reference" "H**"
 		(at 0 -4.15 0)
 		(layer "F.SilkS")
+		(uuid "fe9939a8-b792-4a76-9eaf-2d59a275c229")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(property "Value" "MountingHole_3.0mm_Pad_D5.3mm"
 		(at 0 4.15 0)
 		(layer "F.Fab")
+		(uuid "2990a0e2-7a18-4c3d-98b9-475c3024382f")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "c63f3a48-7a78-4d41-8cdd-3f0be6969150")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
-	(property "Description" "Mounting hole 3 mm, pad 5.3 mm"
+	(property "Description" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
+		(uuid "945ae6ea-85b3-49fb-b884-42fa82ff6d39")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
 		(end 2.9 0)
-		(stroke (width 0.05) (type solid))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(fill no)
 		(layer "F.CrtYd")
+		(uuid "591cb3c3-add8-4534-8319-7a2450507a4e")
 	)
 	(fp_circle
 		(center 0 0)
 		(end 2.65 0)
-		(stroke (width 0.1) (type solid))
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
 		(fill no)
 		(layer "F.Fab")
+		(uuid "8298a693-89d9-4d52-8061-827c31055609")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 5.3 5.3)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b2d36912-29c0-4eb1-8bb7-0a08c074f870")
 	)
 	(embedded_fonts no)
 )

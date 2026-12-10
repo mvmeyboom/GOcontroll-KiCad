@@ -1,8 +1,10 @@
 (footprint "SOIC127P600X175-8N"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "SOIC, 8 pins, 1.27 mm pitch, 6 mm lead span, 1.75 mm height; used for MCP3001-I/SN, https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/21293C.pdf")
+	(tags "SOIC SOIC8 MCP3001-I/SN")
 	(property "Reference" "REF**"
 		(at -0.475 -3.312 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2 -2.5235)
 		(end 2 -2.5235)

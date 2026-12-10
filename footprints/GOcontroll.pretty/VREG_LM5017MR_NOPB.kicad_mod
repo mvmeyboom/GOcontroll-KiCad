@@ -1,8 +1,10 @@
 (footprint "VREG_LM5017MR_NOPB"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Texas Instruments LMR23625CFQDDARQ1: Automotive 4-36 V, 2.5 A synchronous step-down converter (SIMPLE SWITCHER), HSOIC-8, https://www.ti.com/lit/ds/symlink/lmr23625-q1.pdf")
+	(tags "Texas LMR23625CFQDDARQ1")
 	(property "Reference" "REF**"
 		(at -0.075 -3.635 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -1.355 -1.7) (xy 1.355 -1.7) (xy 1.355 1.7) (xy -1.355 1.7)
@@ -510,12 +513,6 @@
 		(roundrect_rratio 0.025)
 		(uuid "9cdafcdb-c6e1-45a9-a671-d9ca36addf8b")
 	)
-	(pad "9" smd rect
-		(at 0 0)
-		(size 2.95 4.9)
-		(layers "F.Cu")
-		(uuid "ae423f46-1f2e-46e9-91d2-9a481cf2f083")
-	)
 	(pad "9" thru_hole circle
 		(at -0.65 -1.95)
 		(size 0.3 0.3)
@@ -524,15 +521,6 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
 		(uuid "eba1e5f6-e8ca-4ad2-8da1-29bfbb68f899")
-	)
-	(pad "9" thru_hole circle
-		(at 0.65 -1.95)
-		(size 0.3 0.3)
-		(drill 0.2)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
-		(uuid "7dc18172-378b-43be-8854-faadb3e65e85")
 	)
 	(pad "9" thru_hole circle
 		(at -0.65 -0.65)
@@ -544,15 +532,6 @@
 		(uuid "a3c69e06-b507-45a1-8898-d748ef1fd156")
 	)
 	(pad "9" thru_hole circle
-		(at 0.65 -0.65)
-		(size 0.3 0.3)
-		(drill 0.2)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
-		(uuid "f940ba85-8da2-4353-a7a8-077a960da0eb")
-	)
-	(pad "9" thru_hole circle
 		(at -0.65 0.65)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -562,15 +541,6 @@
 		(uuid "1d533659-4220-4203-8e94-dfb1cda44571")
 	)
 	(pad "9" thru_hole circle
-		(at 0.65 0.65)
-		(size 0.3 0.3)
-		(drill 0.2)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
-		(solder_mask_margin 0.102)
-		(uuid "d8c5371a-35a8-47bc-9144-65d64688e114")
-	)
-	(pad "9" thru_hole circle
 		(at -0.65 1.95)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -578,6 +548,39 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.102)
 		(uuid "51aeec8f-60be-4f11-b729-2068662bc4ed")
+	)
+	(pad "9" smd rect
+		(at 0 0)
+		(size 2.95 4.9)
+		(layers "F.Cu")
+		(uuid "ae423f46-1f2e-46e9-91d2-9a481cf2f083")
+	)
+	(pad "9" thru_hole circle
+		(at 0.65 -1.95)
+		(size 0.3 0.3)
+		(drill 0.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "7dc18172-378b-43be-8854-faadb3e65e85")
+	)
+	(pad "9" thru_hole circle
+		(at 0.65 -0.65)
+		(size 0.3 0.3)
+		(drill 0.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "f940ba85-8da2-4353-a7a8-077a960da0eb")
+	)
+	(pad "9" thru_hole circle
+		(at 0.65 0.65)
+		(size 0.3 0.3)
+		(drill 0.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "d8c5371a-35a8-47bc-9144-65d64688e114")
 	)
 	(pad "9" thru_hole circle
 		(at 0.65 1.95)

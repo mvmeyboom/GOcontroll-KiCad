@@ -1,9 +1,10 @@
 (footprint "PLCC6_LED_3.5X3.4X2.8_CRW-M"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(tags "CLX6E-FKC-CH1M1D1BB7C3D3 ")
+	(descr "CreeLED CLX6E-FKC-CH1M1D1BB7C3D3: RGB LED, PLCC6 3.5 x 3.4 mm, SMD, IPC-7351 density level M (most), https://downloads.cree-led.com/files/ds/h/HB-CLX6E-FKC.pdf")
+	(tags "CLX6E-FKC-CH1M1D1BB7C3D3")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "PLCC6_LED_3.5X3.4X2.8_CRW"
+	(property "Value" "PLCC6_LED_3.5X3.4X2.8_CRW-M"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.8796 1.8796)
 		(end 1.8796 1.8796)
@@ -77,7 +79,7 @@
 		(start -2.8702 -1.8636)
 		(end -2.2606 -1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -87,7 +89,7 @@
 		(start -2.8702 1.8636)
 		(end -2.8702 -1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -97,7 +99,7 @@
 		(start -2.8702 1.8636)
 		(end -2.2606 1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -107,7 +109,7 @@
 		(start -2.2606 -2.2606)
 		(end 2.2606 -2.2606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -117,7 +119,7 @@
 		(start -2.2606 -1.8636)
 		(end -2.2606 -2.2606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -127,7 +129,7 @@
 		(start -2.2606 2.2606)
 		(end -2.2606 1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -137,7 +139,7 @@
 		(start 2.2606 -2.2606)
 		(end 2.2606 -1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -147,7 +149,7 @@
 		(start 2.2606 1.8636)
 		(end 2.2606 2.2606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -157,7 +159,7 @@
 		(start 2.2606 2.2606)
 		(end -2.2606 2.2606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -167,7 +169,7 @@
 		(start 2.8702 -1.8636)
 		(end 2.2606 -1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -177,7 +179,7 @@
 		(start 2.8702 -1.8636)
 		(end 2.8702 1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -187,7 +189,7 @@
 		(start 2.8702 1.8636)
 		(end 2.2606 1.8636)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -507,18 +509,6 @@
 			)
 		)
 	)
-	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "22c95b80-353c-4103-893d-608a663b24ce")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(fp_text user "*"
 		(at -1.1049 -1.7112 0)
 		(layer "F.Fab")
@@ -535,6 +525,18 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "c6795199-ac62-4003-ac3f-95eaca0d448a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "22c95b80-353c-4103-893d-608a663b24ce")
 		(effects
 			(font
 				(size 1 1)

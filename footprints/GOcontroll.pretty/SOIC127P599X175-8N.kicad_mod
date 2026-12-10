@@ -1,8 +1,10 @@
 (footprint "SOIC127P599X175-8N"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "SOIC, 8 pins, 1.27 mm pitch, 5.99 mm lead span, 1.75 mm height; used for ISO1540QDQ1, https://www.ti.com/lit/ds/symlink/iso1540-q1.pdf")
+	(tags "SOIC SOIC8 ISO1540QDQ1")
 	(property "Reference" "REF**"
 		(at -0.385 -3.537 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.95 -2.525)
 		(end 1.95 -2.525)

@@ -1,8 +1,10 @@
 (footprint "HRS_DF17_2.0_-20DP-0.5V_57_"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Hirose DF17(2.0)-20DP-0.5V(57) board-to-board header, 20 contacts, 0.5 mm pitch, 2.0 mm stack height")
+	(tags "Hirose DF17 board-to-board")
 	(property "Reference" "REF**"
 		(at -0.5864 -4.2416 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -5 -2.35)
 		(end -3 -2.35)
@@ -401,8 +404,6 @@
 		(uuid "76476cbb-f403-4a3c-b8e5-24dd2e8ec65b")
 	)
 	(zone
-		(net 0)
-		(net_name "")
 		(layer "F.Cu")
 		(uuid "89d4f06a-6208-4913-be83-d8a006cbfd6f")
 		(hatch full 0.508)
@@ -410,7 +411,6 @@
 			(clearance 0)
 		)
 		(min_thickness 0.01)
-		(filled_areas_thickness no)
 		(keepout
 			(tracks not_allowed)
 			(vias not_allowed)
@@ -425,6 +425,7 @@
 		(fill
 			(thermal_gap 0.508)
 			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts
@@ -433,8 +434,6 @@
 		)
 	)
 	(zone
-		(net 0)
-		(net_name "")
 		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
 			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
 			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
@@ -447,7 +446,6 @@
 			(clearance 0)
 		)
 		(min_thickness 0.01)
-		(filled_areas_thickness no)
 		(keepout
 			(tracks allowed)
 			(vias not_allowed)
@@ -462,6 +460,7 @@
 		(fill
 			(thermal_gap 0.508)
 			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts

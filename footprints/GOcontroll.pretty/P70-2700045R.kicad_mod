@@ -1,9 +1,10 @@
 (footprint "P70-2700045R"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Through Hole Spring Loaded Pogo Pin")
+	(descr "Through Hole Spring Loaded Pogo Pin, https://www.farnell.com/cad/4396180.pdf")
+	(tags "P70-2700045R")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "P70-2700045R"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -55,6 +56,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
@@ -66,6 +68,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "07db04d9-942e-4b2b-b51e-ba671f409025")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)

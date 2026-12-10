@@ -1,8 +1,10 @@
 (footprint "CUI_NSIM-3-C"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Same Sky NSIM-3-C: NANO SIM CARD CONNECTOR, https://www.sameskydevices.com/product/resource/nsim-3-c.pdf")
+	(tags "Same NSIM-3-C")
 	(property "Reference" "REF**"
 		(at -2.825 -7.95 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -5.35 -6.725)
 		(end -5.35 -5.625)

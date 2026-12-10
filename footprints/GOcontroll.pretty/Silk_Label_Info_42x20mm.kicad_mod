@@ -1,35 +1,157 @@
 (footprint "Silk_Label_Info_42x20mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Product info block with two sticker fields (from the Moduline L4 V3.06). The text uses the board text variables PRODUCT and REVISION.")
 	(tags "silkscreen label logo")
-	(property "Reference" "G**" (at 0 11.6825 0) (layer "F.SilkS") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
-	(property "Value" "Silk_Label_Info_42x20mm" (at 0 -11.6825 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
-	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
-	(property "Description" "Product info block with two sticker fields (from the Moduline L4 V3.06). The text uses the board text variables PRODUCT and REVISION." (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+	(property "Reference" "G**"
+		(at 0 11.6825 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "54cef319-9274-4bf0-8968-5ad5dce1f685")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Silk_Label_Info_42x20mm"
+		(at 0 -11.6825 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f31467df-1169-476d-9015-0f438bf6f765")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e641ccc3-50d9-49a3-89cb-56a58814cf8c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e40a3c5-5858-46bf-892e-a4b3b4b188dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(attr board_only exclude_from_pos_files exclude_from_bom)
-	(fp_poly
-		(pts (xy 6.1796 9.2691) (xy 6.1796 9.2691) (xy 6.1796 8.9255) (xy 5.8914 8.9255) (xy 6.1796 9.2691))
-		(stroke (width 0) (type solid))
-		(fill yes)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -20.8825 -10.1825)
+		(end 20.8825 -10.1825)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
 		(layer "F.SilkS")
+		(uuid "ae34767a-09a4-4b80-8651-0ba4349ffce4")
+	)
+	(fp_line
+		(start -20.8825 10.1825)
+		(end -20.8825 -10.1825)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c95e5ec5-525c-4663-b1c6-08bca31f2787")
+	)
+	(fp_line
+		(start 6.2575 -0.2375)
+		(end 20.7925 -0.2075)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f0983b9-1176-475c-bce7-746488bebd45")
+	)
+	(fp_line
+		(start 6.3325 -10.0675)
+		(end 6.3525 10.1325)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1eb44689-6ad2-4d0e-b586-fabd8f0e714d")
+	)
+	(fp_line
+		(start 20.8825 -10.1825)
+		(end 20.8825 10.1825)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "249c7f86-b4cc-45eb-9e55-a3c24d1420e8")
+	)
+	(fp_line
+		(start 20.8825 10.1825)
+		(end -20.8825 10.1825)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c762f60c-2251-4b74-84a9-bb26328cd9d5")
 	)
 	(fp_poly
-		(pts (xy 6.1796 9.2691) (xy 6.1796 9.2691) (xy 5.8914 8.9255) (xy 5.8914 9.2691) (xy 6.1796 9.2691))
-		(stroke (width 0) (type solid))
+		(pts
+			(xy 6.1796 9.2691) (xy 5.8914 8.9255) (xy 5.8914 9.2691) (xy 6.1796 9.2691)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
 		(fill yes)
 		(layer "F.SilkS")
+		(uuid "6388c507-9e76-45a8-9813-4765266efdf5")
 	)
-	(fp_line (start 6.3325 -10.0675) (end 6.3525 10.1325) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_line (start -20.8825 -10.1825) (end 20.8825 -10.1825) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_line (start 20.8825 -10.1825) (end 20.8825 10.1825) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_line (start 20.8825 10.1825) (end -20.8825 10.1825) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_line (start -20.8825 10.1825) (end -20.8825 -10.1825) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_line (start 6.2575 -0.2375) (end 20.7925 -0.2075) (stroke (width 0.4) (type solid)) (layer "F.SilkS"))
-	(fp_text user "GOcontroll\n${PRODUCT}\nHW V${REVISION}\nNetherlands\nwww.GOcontroll.com\n© GOtech Group B.V." (at -20.3225 -9.8625 0) (unlocked yes) (layer "F.SilkS")
-		(effects (font (size 1.9 1.45) (thickness 0.28) (bold yes) ) (justify left top))
+	(fp_poly
+		(pts
+			(xy 6.1796 9.2691) (xy 6.1796 8.9255) (xy 5.8914 8.9255) (xy 6.1796 9.2691)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "62a1d032-c5dc-4c3e-a848-3667e4800f0e")
+	)
+	(fp_text user "GOcontroll\n${PRODUCT}\nHW V${REVISION}\nNetherlands\nwww.GOcontroll.com\n© GOtech Group B.V."
+		(at -20.3225 -9.8625 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4ef6fb4f-4518-4249-a8e3-0d644d04c992")
+		(effects
+			(font
+				(size 1.9 1.45)
+				(thickness 0.28)
+				(bold yes)
+			)
+			(justify left top)
+		)
 	)
 	(embedded_fonts no)
 )

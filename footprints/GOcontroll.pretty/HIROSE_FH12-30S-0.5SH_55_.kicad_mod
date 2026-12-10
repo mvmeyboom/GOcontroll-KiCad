@@ -1,8 +1,10 @@
 (footprint "HIROSE_FH12-30S-0.5SH_55_"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Hirose Electric FH12-30S-0.5SH(55): FFC/FPC connector, 30 contacts, 0.5 mm pitch, bottom contact, right angle, SMT, https://www.hirose.com/product/download?type=specSheet&lang=en&num=FH12-30S-0.5SH%2855%29")
+	(tags "Hirose FH12-30S-0.5SH(55)")
 	(property "Reference" "REF**"
 		(at -7.559025 -1.766625 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -9.05 0.65)
 		(end -7.772 0.65)

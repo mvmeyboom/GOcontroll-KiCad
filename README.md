@@ -1,95 +1,143 @@
-# GOcontroll KiCad library
+<div align="center">
 
-Symbols, footprints, 3D models, design blocks and the drawing sheet used for GOcontroll hardware
-(Moduline M2 / L5 and modules). Made for KiCad 10; KiCad 9 also works.
+# GOcontroll KiCad Library
 
-| Folder | Contents | Path variable |
-|---|---|---|
-| `symbols/` | Symbol libraries `GO_<category>`, see [Symbol libraries](#symbol-libraries) | `GOCONTROLL_SYMBOL_DIR` |
-| `footprints/` | Footprint library `GOcontroll.pretty` | `GOCONTROLL_FOOTPRINT_DIR` |
-| `3dmodels/` | STEP / WRL models used by the footprints | `GOCONTROLL_3DMODEL_DIR` |
-| `design_blocks/` | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
-| `template/` | Drawing sheet `GOcontroll.kicad_wks` | `GOCONTROLL_TEMPLATE_DIR` |
-| `datasheets/` | Notes on selected parts | – |
+**Symbols, footprints, 3D models, design blocks and the drawing sheet behind GOcontroll hardware:<br>
+the Moduline M2, the Moduline L5 and their modules.**
 
-Footprints and symbols refer to these folders only through the path variables, so the repository
-can be cloned anywhere.
+![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)
+![Symbols](https://img.shields.io/badge/symbols-326-2E7D32)
+![Footprints](https://img.shields.io/badge/footprints-330-2E7D32)
+![3D models](https://img.shields.io/badge/3D%20models-280-2E7D32)
+![Datasheets](https://img.shields.io/badge/datasheets-linked-0A7EA4)
+![KLC](https://img.shields.io/badge/KLC-checked-0A7EA4)
+![Platforms](https://img.shields.io/badge/setup-Windows%20%7C%20macOS%20%7C%20Linux-555555)
 
-## Installation
+<img src="docs/images/showcase.png" alt="3D render of a selection of GOcontroll footprints and models: SUPERSEAL header, OSM module, Samtec HSEC8 edge connector, M12 connector, ESP32-C5 module, BGA, power inductors and USB-C" width="820">
+
+<sub>Rendered with <code>kicad-cli</code> straight from this library: every part above is a footprint with its own 3D model.</sub>
+
+[Quick start](#-quick-start) · [What's inside](#-whats-inside) · [Symbol libraries](#-symbol-libraries) · [Design blocks](#-design-blocks) · [Conventions](#-conventions) · [Adding parts](#-adding-parts)
+
+</div>
+
+---
+
+## ✨ Highlights
+
+- **Ready to place.** Every symbol has a description, manufacturer, manufacturer part number and a
+  datasheet link, and every one that belongs to a GOcontroll footprint is linked to it.
+  The pins of all 205 linked symbols are checked against their footprint pads.
+- **Organised by category.** Sixteen `GO_<category>` symbol libraries instead of one long list.
+- **Real 3D.** 280 STEP / WRL models, with connector housings and contacts in their own colours.
+- **Checked against the KiCad Library Conventions (KLC).** Pins on the 100 mil grid, KiCad 10
+  native pin stacks, courtyards, footprint types, descriptions and keywords.
+- **Installs in one step.** One script sets the path variables and registers every library.
+- **Clone it anywhere.** All references go through `${GOCONTROLL_…}` path variables, never absolute
+  paths.
+
+## 🚀 Quick start
 
 1. Clone this repository.
-2. Start KiCad 10 once so it creates its settings and default library tables, then **close KiCad**.
+2. Start **KiCad 10** once so it creates its settings, then **close KiCad**.
 3. Run the setup script:
-   - **Windows:** double-click `setup_kicad.cmd` (uses the Python that ships with KiCad).
-   - **macOS / Linux:** `python3 tools/setup_kicad.py`
+
+   | Platform | Command |
+   |---|---|
+   | Windows | double-click **`setup_kicad.cmd`** (uses the Python that ships with KiCad) |
+   | macOS / Linux | `python3 tools/setup_kicad.py` |
+
 4. Start KiCad. The GOcontroll libraries appear in the symbol, footprint and design block choosers.
 
 The script sets the five `GOCONTROLL_*` path variables to the folders of this clone and adds every
-library found in `symbols/`, `footprints/` and `design_blocks/` to the global library tables. It
-only adds or updates GOcontroll entries, removes entries for GOcontroll libraries that no longer
-exist (such as the former `GOcontroll` symbol library), keeps a backup of every file it changes
-(`*.gocontroll-backup`) and can be run again at any time, for example after moving the clone or
-after a new library file was added.
+library in `symbols/`, `footprints/` and `design_blocks/` to the global library tables. It only
+touches GOcontroll entries, removes entries for GOcontroll libraries that no longer exist, keeps a
+backup of every file it changes (`*.gocontroll-backup`) and can be run again at any time, for
+example after moving the clone or adding a library.
 
-Options:
-
-```
-python tools/setup_kicad.py --dry-run            # show what would change, write nothing
-python tools/setup_kicad.py --kicad-version 9.0  # set up KiCad 9 instead
-python tools/setup_kicad.py --force              # run even if KiCad seems to be open
+```bash
+python tools/setup_kicad.py --dry-run   # show what would change, write nothing
+python tools/setup_kicad.py --force     # run even if KiCad seems to be open
 ```
 
-KiCad must be closed while the script runs: KiCad writes its settings back when it exits and would
-undo the changes.
+> [!IMPORTANT]
+> Keep KiCad closed while the script runs: KiCad writes its settings back when it exits and would
+> undo the changes.
 
-### Manual installation
+> [!NOTE]
+> The library files are in KiCad 10 format. KiCad 9 and older cannot open them.
 
-If you prefer to do it by hand:
+<details>
+<summary><b>Manual installation</b></summary>
 
-1. **Preferences → Configure Paths…** — add these variables, each pointing to the folder of this
-   clone:
-   `GOCONTROLL_3DMODEL_DIR` → `3dmodels`, `GOCONTROLL_FOOTPRINT_DIR` → `footprints`,
-   `GOCONTROLL_SYMBOL_DIR` → `symbols`, `GOCONTROLL_TEMPLATE_DIR` → `template`,
-   `GOCONTROLL_DESIGN_BLOCK_DIR` → `design_blocks`.
-2. **Preferences → Manage Symbol Libraries…** — *Add Existing Library to Table*, select all
+1. **Preferences → Configure Paths…**: add these variables, each pointing to a folder of this clone:
+
+   | Variable | Folder |
+   |---|---|
+   | `GOCONTROLL_SYMBOL_DIR` | `symbols` |
+   | `GOCONTROLL_FOOTPRINT_DIR` | `footprints` |
+   | `GOCONTROLL_3DMODEL_DIR` | `3dmodels` |
+   | `GOCONTROLL_DESIGN_BLOCK_DIR` | `design_blocks` |
+   | `GOCONTROLL_TEMPLATE_DIR` | `template` |
+
+2. **Preferences → Manage Symbol Libraries…**: *Add Existing Library to Table*, select all
    `symbols/*.kicad_sym`.
-3. **Preferences → Manage Footprint Libraries…** — add `footprints/GOcontroll.pretty`.
-4. **Preferences → Manage Design Block Libraries…** — add `design_blocks/GOcontroll.kicad_blocks`.
+3. **Preferences → Manage Footprint Libraries…**: add `footprints/GOcontroll.pretty`.
+4. **Preferences → Manage Design Block Libraries…**: add `design_blocks/GOcontroll.kicad_blocks`.
 
-After adding, replace the absolute folder in each library path with the matching `${GOCONTROLL_…}`
-variable so the tables keep working when the clone moves.
+Then replace the absolute folder in each library path with the matching `${GOCONTROLL_…}` variable,
+so the tables keep working when the clone moves.
 
-## Symbol libraries
+</details>
 
-Symbols are grouped per category. There is no general `GOcontroll` symbol library any more; the
-footprints stay in the single `GOcontroll` footprint library.
+## 📦 What's inside
 
-| Library | Contents |
-|---|---|
-| `GO_Audio` | Audio amplifiers, speaker |
-| `GO_Capacitors` | Capacitors, supercapacitor |
-| `GO_Connectors` | Connectors, SIM holder, Tag-Connect, EMC spring contact |
-| `GO_Crystals` | Crystals and oscillators |
-| `GO_Diodes` | TVS and ESD protection diodes |
-| `GO_Drivers` | LED drivers, motor driver, gate driver |
-| `GO_Inductors` | Inductors and ferrite beads |
-| `GO_Interface` | CAN, USB hubs, Ethernet PHY, display bridges, level translators, isolators |
-| `GO_MCU` | Microcontrollers (S32K, SPC58) |
-| `GO_Misc` | Test point, tactile switch, RGB LED |
-| `GO_Modules` | OSM, ESP32, LTE and Bluetooth modules, Raspberry Pi Zero |
-| `GO_Power` | Regulators, buck / buck-boost converters, ideal diodes, eFuses, load switches, chargers, references, AC/DC module |
-| `GO_Resistors` | Resistors and resistor networks |
-| `GO_Sensors` | IMU, temperature sensor, current monitors, ADCs |
-| `GO_Transformers` | Transformers |
-| `GO_Transistors` | MOSFETs |
+| Folder | Contents | Path variable |
+|---|---|---|
+| [`symbols/`](symbols) | 16 symbol libraries `GO_<category>`, 326 symbols | `GOCONTROLL_SYMBOL_DIR` |
+| [`footprints/`](footprints) | Footprint library `GOcontroll.pretty`, 330 footprints | `GOCONTROLL_FOOTPRINT_DIR` |
+| [`3dmodels/`](3dmodels) | STEP / WRL models used by the footprints | `GOCONTROLL_3DMODEL_DIR` |
+| [`design_blocks/`](design_blocks) | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
+| [`template/`](template) | Drawing sheet `GOcontroll.kicad_wks` | `GOCONTROLL_TEMPLATE_DIR` |
+| [`datasheets/`](datasheets) | Notes on selected parts | – |
+| [`tools/`](tools) | Setup script | – |
 
-A new part goes into the library of its category; add a new `GO_<category>.kicad_sym` only when
-none fits, and run the setup script again so it is registered.
+## 🔣 Symbol libraries
 
-## Design blocks
+<table>
+<tr>
+<td align="center"><img src="docs/images/symbol_TCAN4550.svg" height="260" alt="TCAN4550 symbol"><br><sub><code>GO_Interface:TCAN4550RGYRQ1</code></sub></td>
+<td align="center"><img src="docs/images/symbol_LP5012.svg" height="260" alt="LP5012 symbol"><br><sub><code>GO_Drivers:LP5012RUKR</code></sub></td>
+<td align="center"><img src="docs/images/symbol_INA302.svg" height="200" alt="INA302 symbol"><br><sub><code>GO_Sensors:INA302A2QPWRQ1</code></sub></td>
+<td align="center"><img src="docs/images/symbol_LM74700.svg" height="140" alt="LM74700 symbol"><br><sub><code>GO_Power:LM74700QDBVRQ1</code></sub></td>
+</tr>
+</table>
 
-Reusable sub-circuits of the Moduline M2 / L5 (**Place → Design Block**). Each is placed as a
-hierarchical sheet; give every instance its own reference range.
+| Library | Symbols | Contents |
+|---|---:|---|
+| `GO_Audio` | 3 | Audio amplifiers, speaker |
+| `GO_Capacitors` | 48 | Capacitors, supercapacitors |
+| `GO_Connectors` | 55 | Connectors, SIM holder, Tag-Connect, EMC spring contact |
+| `GO_Crystals` | 3 | Crystals and oscillators |
+| `GO_Diodes` | 9 | TVS and ESD protection diodes |
+| `GO_Drivers` | 5 | LED drivers, motor driver, gate driver |
+| `GO_Inductors` | 10 | Inductors and ferrite beads |
+| `GO_Interface` | 19 | CAN, USB hubs, Ethernet PHY, display bridges, level translators, isolators |
+| `GO_MCU` | 7 | Microcontrollers (S32K, SPC58) |
+| `GO_Misc` | 3 | Test point, tactile switch, RGB LED |
+| `GO_Modules` | 7 | OSM, ESP32, LTE and Bluetooth modules, Raspberry Pi Zero |
+| `GO_Power` | 35 | Regulators, buck / buck-boost converters, ideal diodes, eFuses, load switches, chargers, references, AC/DC module |
+| `GO_Resistors` | 69 | Resistors and resistor networks |
+| `GO_Sensors` | 7 | IMU, temperature sensor, current monitors, ADCs |
+| `GO_Transformers` | 44 | Transformers |
+| `GO_Transistors` | 2 | MOSFETs |
+
+All footprints live in the single `GOcontroll` footprint library.
+
+## 🧩 Design blocks
+
+Reusable sub-circuits from the Moduline M2 / L5. Place them with **Place → Design Block**. Each one
+is placed as a hierarchical sheet, so give every instance its own reference range.
 
 | Block | Circuit | Ports |
 |---|---|---|
@@ -99,15 +147,36 @@ hierarchical sheet; give every instance its own reference range.
 | `can_transceiver` | TCAN1044AV-Q1 CAN-FD transceiver | TXD, RXD, STB, CAN_H, CAN_L |
 | `module_slot` | GOcontroll module slot HSEC8-150 | IO1..IO13, INT, RESET, CS, 3V3, 5V |
 
-## Drawing sheet
+## 📐 Drawing sheet
 
 In **File → Page Settings…** (schematic and PCB) choose
-`${GOCONTROLL_TEMPLATE_DIR}/GOcontroll.kicad_wks` as the drawing sheet. Besides the title block
-fields it uses the text variables `${PRODUCT}`, `${PRODUCT_DESC}`, `${ARTICLE_NO}`, `${DOC_NO}` and
-`${PCB_SPEC}`; set them per project in **File → Schematic Setup → Text Variables**.
+`${GOCONTROLL_TEMPLATE_DIR}/GOcontroll.kicad_wks`. Besides the title block fields it uses the text
+variables `${PRODUCT}`, `${PRODUCT_DESC}`, `${ARTICLE_NO}`, `${DOC_NO}` and `${PCB_SPEC}`. Set them
+per project in **File → Schematic Setup → Text Variables**.
 
-## Adding parts
+## 📏 Conventions
 
-- Reference 3D models as `${GOCONTROLL_3DMODEL_DIR}/<file>.step`, never with an absolute path.
-- A new symbol library file in `symbols/` (or footprint library in `footprints/`) is picked up by
-  running the setup script again.
+| Item | Convention |
+|---|---|
+| Symbol fields | `Description`, `Manufacturer`, `MPN`, `Datasheet` (URL) on every part. Generic series symbols leave `MPN` empty. |
+| Symbol names | The manufacturer part number, with only `A–Z a–z 0–9 _ - . + ,` (`#PBF` becomes `_PBF`; the `MPN` field keeps the exact number). |
+| Passives | `R_0402_10k`, `C_0402_100n_16V_X7R`, `CP_Elec_6.3x6.1_100u_6.3V`, `L_2520_0.15u_7.3A`. The `Value` field shows the readable value (`10kΩ`, `0.1µF`). |
+| Pins | On the 100 mil (2.54 mm) grid. Pins that share a net use a KiCad 10 native pin stack (`[1,3,5]`). |
+| Footprints | Courtyard on `F.CrtYd` (0.05 mm line), type set to SMD or through-hole, description with the part and its datasheet. |
+| Footprint names | IPC-7351 names where they exist; `-L` / `-M` suffixes for the least / most density level. |
+| 3D models | `${GOCONTROLL_3DMODEL_DIR}/<file>.step`, never an absolute path. |
+
+## ➕ Adding parts
+
+1. Put the symbol in the `GO_<category>` library that fits. Only add a new
+   `GO_<category>.kicad_sym` when none does.
+2. Fill in `Description`, `Manufacturer`, `MPN` and `Datasheet`, and link the footprint as
+   `GOcontroll:<name>`.
+3. Put the footprint in `GOcontroll.pretty` and its 3D model in `3dmodels/`.
+4. Run the setup script again when you added a library file, so KiCad picks it up.
+
+---
+
+<div align="center">
+<sub>Made by <b>GOcontroll</b> for the Moduline hardware family · built with <a href="https://www.kicad.org">KiCad</a></sub>
+</div>

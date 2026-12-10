@@ -1,9 +1,10 @@
 (footprint "RVC20_TEX"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(tags "TPS25940AQRVCRQ1 ")
+	(descr "Texas Instruments TPS25940AQRVCRQ1: 2.7-V to 18-V eFuse with Integrated Short-to-Battery Protection, https://www.ti.com/lit/ds/symlink/tps25940-q1.pdf")
+	(tags "TPS25940AQRVCRQ1")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(unlocked yes)
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.6764 -2.1717)
 		(end -1.6764 -1.68474)
@@ -208,7 +210,7 @@
 		(start -2.103399 -1.606)
 		(end -1.8034 -1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -218,7 +220,7 @@
 		(start -2.103399 1.606)
 		(end -2.103399 -1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -228,7 +230,7 @@
 		(start -1.8034 -2.2987)
 		(end -1.106 -2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -238,7 +240,7 @@
 		(start -1.8034 -1.606)
 		(end -1.8034 -2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -248,7 +250,7 @@
 		(start -1.8034 1.606)
 		(end -2.103399 1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -258,7 +260,7 @@
 		(start -1.8034 2.2987)
 		(end -1.8034 1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -268,7 +270,7 @@
 		(start -1.106 -2.598699)
 		(end 1.106 -2.598699)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -278,7 +280,7 @@
 		(start -1.106 -2.2987)
 		(end -1.106 -2.598699)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -288,7 +290,7 @@
 		(start -1.106 2.2987)
 		(end -1.8034 2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -298,7 +300,7 @@
 		(start -1.106 2.598699)
 		(end -1.106 2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -308,7 +310,7 @@
 		(start 1.106 -2.598699)
 		(end 1.106 -2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -318,7 +320,7 @@
 		(start 1.106 -2.2987)
 		(end 1.8034 -2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -328,7 +330,7 @@
 		(start 1.106 2.2987)
 		(end 1.106 2.598699)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -338,7 +340,7 @@
 		(start 1.106 2.598699)
 		(end -1.106 2.598699)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -348,7 +350,7 @@
 		(start 1.8034 -2.2987)
 		(end 1.8034 -1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -358,7 +360,7 @@
 		(start 1.8034 -1.606)
 		(end 2.103399 -1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -368,7 +370,7 @@
 		(start 1.8034 1.606)
 		(end 1.8034 2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -378,7 +380,7 @@
 		(start 1.8034 2.2987)
 		(end 1.106 2.2987)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -388,7 +390,7 @@
 		(start 2.103399 -1.606)
 		(end 2.103399 1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -398,7 +400,7 @@
 		(start 2.103399 1.606)
 		(end 1.8034 1.606)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")

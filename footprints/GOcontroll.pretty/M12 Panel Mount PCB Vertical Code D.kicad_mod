@@ -1,8 +1,10 @@
 (footprint "M12 Panel Mount PCB Vertical Code D"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "M12 panel-mount connector, PCB vertical, D-coded, 4 contacts")
+	(tags "M12 connector Ethernet")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -9 -5)
 		(end 0 -10.5)
@@ -134,6 +137,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -9.25 -10.75)
+		(end 9.25 10.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "87c228e1-6b16-45c9-a22f-60ae04a4ea08")
 	)
 	(pad "1" thru_hole circle
 		(at -1.76777 -1.76777)

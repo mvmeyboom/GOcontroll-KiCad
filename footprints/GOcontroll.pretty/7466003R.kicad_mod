@@ -1,9 +1,10 @@
 (footprint "7466003R"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "WP-SMBU REDCUBE SMT with internal through-hole thread M3 H=5.0mm")
+	(descr "WP-SMBU REDCUBE SMT with internal through-hole thread M3 H=5.0mm, https://www.we-online.com/components/products/datasheet/7466003R.pdf")
+	(tags "7466003R")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "7466003R"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -41,7 +42,7 @@
 			)
 		)
 	)
-	(property "Description" "WP-SMBU REDCUBE SMT with internal through-hole thread M3 H=5.0mm"
+	(property "Description" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -55,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(arc
@@ -150,6 +152,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -4.5 -4.5)
+		(end 4.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "409044d2-3fb1-4992-8227-01b048ba7b37")
 	)
 	(pad "" np_thru_hole circle
 		(at 0 0)

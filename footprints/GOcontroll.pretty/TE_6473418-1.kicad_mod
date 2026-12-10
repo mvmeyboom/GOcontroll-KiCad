@@ -1,8 +1,10 @@
 (footprint "TE_6473418-1"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "TE Connectivity 6473418-1: AMP Superseal 1.0 PCB header, 26 positions, 4 rows, vertical, sealable, keying code 2, https://www.te.com/en/product-6473418-1.html")
+	(tags "TE 6473418-1")
 	(property "Reference" "REF**"
 		(at -2.123985 -15.742065 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -10.5 -5)
 		(end -10.5 13.5)

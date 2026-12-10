@@ -1,10 +1,10 @@
 (footprint "24.243.5"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Multicomp Right Angle Banana Test Connector Blue")
-	(tags "banana, multicomp")
+	(descr "Multicomp Right Angle Banana Test Connector Blue, https://www.farnell.com/datasheets/4319447.pdf")
+	(tags "banana multicomp")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -17,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "24.243.5"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -56,6 +56,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -5.05 -20.5)
 		(end 5.05 3.5)
@@ -78,6 +79,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -5.3 -20.75)
+		(end 5.3 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "77f29460-1af7-4b22-aed0-87512808cc72")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)

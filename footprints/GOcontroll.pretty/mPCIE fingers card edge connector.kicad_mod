@@ -1,8 +1,10 @@
 (footprint "mPCIE fingers card edge connector"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Mini PCIe card edge fingers, 52 contacts (copper on the board edge, no component)")
+	(tags "mPCIe card edge")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "mPCIE fingers card edge connector"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)

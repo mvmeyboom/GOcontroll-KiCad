@@ -1,8 +1,10 @@
 (footprint "QFP50P900X900X120-49N"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "QFP, 49 pads, 0.5 mm pitch, 9 x 9 mm lead span, 1.2 mm height; used for TAS5711PHPR, https://www.ti.com/lit/ds/symlink/tas5711.pdf")
+	(tags "QFP LQFP QFP49 TAS5711PHPR")
 	(property "Reference" "REF**"
 		(at 1.75554 -8.0399 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.2738 1.778)
 		(end -5.2578 1.778)
@@ -2169,6 +2172,17 @@
 		)
 		(layer "F.Fab")
 		(uuid "389c9f60-2984-41b6-80fb-e11097764c5d")
+	)
+	(fp_rect
+		(start -5.21 -5.21)
+		(end 5.21 5.21)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b2479f1d-132d-4ba2-9b7d-fcb0841e98dc")
 	)
 	(pad "1" smd rect
 		(at -4.2164 -2.7432 270)

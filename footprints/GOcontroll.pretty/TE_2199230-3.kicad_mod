@@ -1,23 +1,30 @@
 (footprint "TE_2199230-3"
-	(version 20241229)
-	(descr "TE Connectivity 2199230-3, M.2 socket Key B, 67 positions, 0.5 mm pitch, right angle, 4.2 mm high. Derived from TE_21992304 (2199230-4, Key E): same 2199230 housing and land pattern; Key B leaves out positions 12-19. Card leaves the socket towards +y; card contact edge at y = -1.5, card standoff for a 3042 card at (0, 40.5).")
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "TE Connectivity 2199230-3, M.2 socket Key B, 67 positions, 0.5 mm pitch, right angle, 4.2 mm high. Derived from TE_21992304 (2199230-4, Key E): same 2199230 housing and land pattern; Key B leaves out positions 12-19. Card leaves the socket towards +y; card contact edge at y = -1.5, card standoff for a 3042 card at (0, 40.5)., https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2199230&DocType=Customer+Drawing&DocLang=English")
+	(tags "TE 2199230-3")
 	(property "Reference" "REF**"
 		(at -8.025 -7.935 0)
 		(layer "F.SilkS")
 		(uuid "9c4930ca-2cca-422d-969c-bc2379e57baf")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
-	(property "Value" "2199230-3"
+	(property "Value" "TE_2199230-3"
 		(at -4.215 4.935 0)
 		(layer "F.Fab")
 		(uuid "dca8cc7e-6400-4e4c-b347-12b3509d502d")
 		(effects
-			(font (size 1 1) (thickness 0.15))
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2199230&DocType=Customer+Drawing&DocLang=English"
@@ -27,7 +34,10 @@
 		(hide yes)
 		(uuid "4b152064-256b-4c65-8925-a6290702279b")
 		(effects
-			(font (size 1.27 1.27) (thickness 0.15))
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
 		)
 	)
 	(property "Description" ""
@@ -37,63 +47,91 @@
 		(hide yes)
 		(uuid "8762efca-4313-448a-958e-4279efe90b1e")
 		(effects
-			(font (size 1.27 1.27) (thickness 0.15))
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
 		)
 	)
 	(attr smd allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -10.95 2.5)
 		(end -10.95 -2.805)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "2bca10b2-f08a-4ad9-8061-f7a44ecc01e4")
 	)
 	(fp_line
 		(start -10.95 2.5)
 		(end -9.47 2.5)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "959d41f6-974b-4b3f-8b2c-ea67940bf751")
 	)
 	(fp_line
 		(start -6.5 2.5)
 		(end -5 2.5)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "dc7dd41d-f385-4250-8085-3ada18624ea1")
 	)
 	(fp_line
 		(start -6.28 -5.25)
 		(end -4.72 -5.25)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "24c62148-f794-4d67-aeec-d9087c84920a")
 	)
 	(fp_line
 		(start 9.47 2.5)
 		(end 10.95 2.5)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "cf31c0d2-fb77-4336-afb3-cd9e73385ccc")
 	)
 	(fp_line
 		(start 10.95 -2.805)
 		(end 10.95 -1.12)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "a1119d1f-df0d-4c86-99f3-d41f12f0bf2f")
 	)
 	(fp_line
 		(start 10.95 2.5)
 		(end 10.95 0.9)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
 		(uuid "b2895432-6c41-41af-a56b-1270ee9e727c")
 	)
 	(fp_circle
 		(center -9.25 -7.05)
 		(end -9.15 -7.05)
-		(stroke (width 0.2) (type solid))
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "56521f3a-7106-4379-ba4f-0e8932b8dac0")
@@ -101,63 +139,90 @@
 	(fp_line
 		(start -11.2 -6.3)
 		(end -11.2 3.3)
-		(stroke (width 0.05) (type solid))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 		(uuid "335dd116-9d35-4ff5-9ebe-d2300e5edcac")
 	)
 	(fp_line
 		(start -11.2 3.3)
 		(end 11.2 3.3)
-		(stroke (width 0.05) (type solid))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 		(uuid "d43e09c5-ecfd-48fa-bf0d-0fa2b8f18e15")
 	)
 	(fp_line
 		(start 11.2 -6.3)
 		(end -11.2 -6.3)
-		(stroke (width 0.05) (type solid))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 		(uuid "88fc3224-8420-478a-9fef-073b1d9671a2")
 	)
 	(fp_line
 		(start 11.2 3.3)
 		(end 11.2 -6.3)
-		(stroke (width 0.05) (type solid))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 		(uuid "d21df2c1-0271-4791-9574-e5eb5849f295")
 	)
 	(fp_line
 		(start -10.95 -5.25)
 		(end 10.95 -5.25)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.Fab")
 		(uuid "9a91d314-c932-4958-8851-8a7be4085acf")
 	)
 	(fp_line
 		(start -10.95 2.5)
 		(end -10.95 -5.25)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.Fab")
 		(uuid "8f408938-3cee-4c4f-9516-cc81928a2808")
 	)
 	(fp_line
 		(start 10.95 -5.25)
 		(end 10.95 2.5)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.Fab")
 		(uuid "741d2f03-72e0-4621-aa1e-8ea98c0a9898")
 	)
 	(fp_line
 		(start 10.95 2.5)
 		(end -10.95 2.5)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.Fab")
 		(uuid "66eeb8cd-12b0-43cd-bd31-e2ee669b7de7")
 	)
 	(fp_circle
 		(center -9.25 -7.05)
 		(end -9.15 -7.05)
-		(stroke (width 0.2) (type solid))
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
 		(fill no)
 		(layer "F.Fab")
 		(uuid "4e08cc05-1d26-4fcc-ba52-b034d578fc17")
@@ -730,8 +795,14 @@
 	)
 	(embedded_fonts no)
 	(model "${GOCONTROLL_3DMODEL_DIR}/21992304.step"
-		(offset (xyz 0 2 0))
-		(scale (xyz 1 1 1))
-		(rotate (xyz -90 0 0))
+		(offset
+			(xyz 0 2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
 	)
 )

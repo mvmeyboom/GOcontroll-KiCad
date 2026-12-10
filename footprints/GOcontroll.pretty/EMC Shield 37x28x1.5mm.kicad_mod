@@ -1,8 +1,10 @@
 (footprint "EMC Shield 37x28x1.5mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "EMC shield can, 37 x 28 x 1.5 mm, 4 SMD solder tabs")
+	(tags "shield EMC can")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "EMC Shield 37x28x1.5mm"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -14.25 18.75)
 		(end 14.25 -18.75)
@@ -76,6 +79,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -14.5 -19)
+		(end 14.5 19)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f7b4d6f3-a0c1-43e0-ae82-7757533097c0")
 	)
 	(pad "1" smd rect
 		(at -13.5 -18)

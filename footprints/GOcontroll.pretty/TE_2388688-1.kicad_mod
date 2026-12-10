@@ -1,8 +1,10 @@
 (footprint "TE_2388688-1"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "TE Connectivity 2388688-1: Superseal 1.0 Pin Flange Header 34 Position 4 Row Straight Keying Type 1 (4 row) Upper Locking, https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7FC-2388688%7FA1%7Fpdf%7FEnglish%7FENG_CD_C-2388688_A1.pdf%7F2388688-1")
+	(tags "TE 2388688-1")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center -21.5 0)
 		(end -19.6 0)
@@ -182,6 +185,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -29.53 -19.65)
+		(end 29.53 19.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "abb4f7ca-e57c-46c3-9397-b3f5c1ea369d")
 	)
 	(pad "1" thru_hole circle
 		(at -12 -5.5)

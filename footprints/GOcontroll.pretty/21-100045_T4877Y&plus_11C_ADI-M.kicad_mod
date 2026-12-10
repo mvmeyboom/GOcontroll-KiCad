@@ -1,9 +1,10 @@
 (footprint "21-100045_T4877Y&plus_11C_ADI-M"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(tags "MAX96716AGTM/VY+T ")
+	(descr "Analog Devices MAX96716AGTM/VY+T: Dual GMSL2 to CSI-2 Deserializer, IPC-7351 density level M (most), https://www.analog.com/media/en/technical-documentation/data-sheets/max96716a.pdf")
+	(tags "MAX96716AGTM/VY+T")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "21-100045_T4877Y+11C_ADI"
+	(property "Value" "21-100045_T4877Y&plus_11C_ADI-M"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.6322 -3.6322)
 		(end -3.6322 -3.20974)
@@ -185,7 +187,7 @@
 		(start -4.4196 -3.385)
 		(end -4.0132 -3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -195,7 +197,7 @@
 		(start -4.4196 3.385)
 		(end -4.4196 -3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -205,7 +207,7 @@
 		(start -4.0132 -4.0132)
 		(end -3.385 -4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -215,7 +217,7 @@
 		(start -4.0132 -3.385)
 		(end -4.0132 -4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -225,7 +227,7 @@
 		(start -4.0132 3.385)
 		(end -4.4196 3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -235,7 +237,7 @@
 		(start -4.0132 4.0132)
 		(end -4.0132 3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -245,7 +247,7 @@
 		(start -3.385 -4.4196)
 		(end 3.385 -4.4196)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -255,7 +257,7 @@
 		(start -3.385 -4.0132)
 		(end -3.385 -4.4196)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -265,7 +267,7 @@
 		(start -3.385 4.0132)
 		(end -4.0132 4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -275,7 +277,7 @@
 		(start -3.385 4.4196)
 		(end -3.385 4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -285,7 +287,7 @@
 		(start 3.385 -4.4196)
 		(end 3.385 -4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -295,7 +297,7 @@
 		(start 3.385 -4.0132)
 		(end 4.0132 -4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -305,7 +307,7 @@
 		(start 3.385 4.0132)
 		(end 3.385 4.4196)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -315,7 +317,7 @@
 		(start 3.385 4.4196)
 		(end -3.385 4.4196)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -325,7 +327,7 @@
 		(start 4.0132 -4.0132)
 		(end 4.0132 -3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -335,7 +337,7 @@
 		(start 4.0132 -3.385)
 		(end 4.4196 -3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -345,7 +347,7 @@
 		(start 4.0132 3.385)
 		(end 4.0132 4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -355,7 +357,7 @@
 		(start 4.0132 4.0132)
 		(end 3.385 4.0132)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -365,7 +367,7 @@
 		(start 4.4196 -3.385)
 		(end 4.4196 3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -375,7 +377,7 @@
 		(start 4.4196 3.385)
 		(end 4.0132 3.385)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -2386,11 +2388,10 @@
 			)
 		)
 	)
-	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
-		(unlocked yes)
+	(fp_text user "*"
+		(at -2.2098 -2.75 0)
 		(layer "F.Fab")
-		(uuid "76e583c9-0e02-4311-a87d-70d5e573b2c8")
+		(uuid "79f8de32-e645-4609-8cec-89716b66adbb")
 		(effects
 			(font
 				(size 1 1)
@@ -2398,10 +2399,11 @@
 			)
 		)
 	)
-	(fp_text user "*"
-		(at -2.2098 -2.75 0)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "79f8de32-e645-4609-8cec-89716b66adbb")
+		(uuid "76e583c9-0e02-4311-a87d-70d5e573b2c8")
 		(effects
 			(font
 				(size 1 1)

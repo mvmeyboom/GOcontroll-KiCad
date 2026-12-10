@@ -1,8 +1,10 @@
 (footprint "Bourns Inductor SRP1265A Series"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Bourns SRP1265A series shielded power inductor, SMD")
+	(tags "inductor Bourns SRP1265A")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.25 -5.75)
 		(end -6.25 5.75)
@@ -149,6 +152,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -7.35 -6.5)
+		(end 7.35 6.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "afc681d7-72e2-4ced-acd8-3d269d3bed9d")
 	)
 	(pad "1" smd rect
 		(at -5.55 0)

@@ -1,8 +1,10 @@
 (footprint "TRANS_BUK7K12-60EX"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Nexperia BUK7K12-60EX: Dual N-channel MOSFET, 60 V, 40 A, 12 mΩ, automotive, LFPAK56D, https://assets.nexperia.com/documents/data-sheet/BUK7K12-60E.pdf")
+	(tags "Nexperia BUK7K12-60EX")
 	(property "Reference" "REF**"
 		(at -1.125 -3.935 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy 3.3 -0.185) (xy 3.3 -1.085) (xy 2.1 -1.085) (xy 2.1 -1.455) (xy 3.3 -1.455) (xy 3.3 -2.355) (xy -2.2 -2.355)
@@ -272,12 +275,6 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "86c01b1f-98f5-4d06-947c-2baa8017fe1b")
 	)
-	(pad "5" smd rect
-		(at 2.25 1.905)
-		(size 1.9 0.7)
-		(layers "F.Cu" "F.Paste")
-		(uuid "91270c26-6ca9-4475-bae9-1844f0c4af7b")
-	)
 	(pad "5" smd custom
 		(at 2.25 0.635)
 		(size 1.9 0.7)
@@ -299,11 +296,11 @@
 		)
 		(uuid "36237e12-ce1a-41eb-848a-faa40d84d4e2")
 	)
-	(pad "7" smd rect
-		(at 2.25 -0.635)
+	(pad "5" smd rect
+		(at 2.25 1.905)
 		(size 1.9 0.7)
 		(layers "F.Cu" "F.Paste")
-		(uuid "846be5e3-a825-44ee-82a0-db9a51a7a26f")
+		(uuid "91270c26-6ca9-4475-bae9-1844f0c4af7b")
 	)
 	(pad "7" smd custom
 		(at 2.25 -1.905)
@@ -325,6 +322,12 @@
 			)
 		)
 		(uuid "fdb9b816-0907-4361-a1a5-463125e1d166")
+	)
+	(pad "7" smd rect
+		(at 2.25 -0.635)
+		(size 1.9 0.7)
+		(layers "F.Cu" "F.Paste")
+		(uuid "846be5e3-a825-44ee-82a0-db9a51a7a26f")
 	)
 	(embedded_fonts no)
 	(model "${GOCONTROLL_3DMODEL_DIR}/BUK7K12-60EX.step"

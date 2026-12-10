@@ -1,7 +1,7 @@
 (footprint "L_Wurth_WE-LHCA-7030"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Low Profile High Current Inductor, body 6.95x6.6x2.8mm, https://www.we-online.com/en/components/products/WE-LHCA#/articles/WE-LHCA_SIZE_7030")
 	(tags "SMT")
@@ -55,6 +55,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.585 -3.41)
 		(end -3.585 -2.26)

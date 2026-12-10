@@ -1,8 +1,10 @@
 (footprint "Revision label_1"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Revision label (alternative), graphic only")
+	(tags "label")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +18,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "Revision label_1"
 		(at -7 1.03827 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -55,6 +57,7 @@
 		)
 	)
 	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.25 2.75)
 		(end -3.25 -2.75)
@@ -139,24 +142,11 @@
 		(layer "F.SilkS")
 		(uuid "4944835e-b519-45f4-bc4e-62a0d1d7f059")
 	)
-	(fp_text user "MAIN"
-		(at 0 0 0)
+	(fp_text user "MODULINE"
+		(at 0 -2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "033f2e30-a8e2-4ab2-a4f3-bd492190fc58")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.1)
-			)
-			(justify bottom)
-		)
-	)
-	(fp_text user "20250819"
-		(at 0 3 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "085dc189-9475-4f52-8fab-edddb9018649")
+		(uuid "db511e3b-35e1-4fe2-b2a0-fadd5a3c5766")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -178,6 +168,19 @@
 			(justify bottom)
 		)
 	)
+	(fp_text user "MAIN"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "033f2e30-a8e2-4ab2-a4f3-bd492190fc58")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify bottom)
+		)
+	)
 	(fp_text user "BOARD"
 		(at 0 1 0)
 		(unlocked yes)
@@ -191,11 +194,11 @@
 			(justify bottom)
 		)
 	)
-	(fp_text user "MODULINE"
-		(at 0 -2 0)
+	(fp_text user "REV 1.00"
+		(at 0 2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "db511e3b-35e1-4fe2-b2a0-fadd5a3c5766")
+		(uuid "dd6b21e8-e6e6-4e3c-865d-d2331b3931d5")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -204,11 +207,11 @@
 			(justify bottom)
 		)
 	)
-	(fp_text user "REV 1.00"
-		(at 0 2 0)
+	(fp_text user "20250819"
+		(at 0 3 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "dd6b21e8-e6e6-4e3c-865d-d2331b3931d5")
+		(uuid "085dc189-9475-4f52-8fab-edddb9018649")
 		(effects
 			(font
 				(size 0.8 0.8)

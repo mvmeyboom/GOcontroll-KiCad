@@ -1,8 +1,10 @@
 (footprint "IC_TPS62902RPJR"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Texas Instruments TPS62901QRYTRQ1, TPS62902RPJR: 3-V to 18-V, 1-A, Automotive Low IQ Buck Converter with +165°C TJ, https://www.ti.com/lit/ds/symlink/tps62901-q1.pdf")
+	(tags "Texas TPS62901QRYTRQ1 TPS62902RPJR")
 	(property "Reference" "REF**"
 		(at 0.324 -1.9928 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -1 -0.4) (xy -0.25 -0.4) (xy -0.25 -0.1) (xy -1 -0.1)

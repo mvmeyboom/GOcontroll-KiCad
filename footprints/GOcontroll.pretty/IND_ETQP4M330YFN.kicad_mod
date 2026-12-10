@@ -1,8 +1,10 @@
 (footprint "IND_ETQP4M330YFN"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Panasonic ETQP4M330YFN: Power inductor, 33 µH, 2.0 A, 172 mΩ, automotive, 6.0 x 6.5 mm SMD, https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C59.pdf")
+	(tags "Panasonic ETQP4M330YFN")
 	(property "Reference" "REF**"
 		(at -2.618 -4.1564 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.25 -3)
 		(end 3.25 -3)

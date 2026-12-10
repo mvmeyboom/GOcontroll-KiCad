@@ -1,8 +1,10 @@
 (footprint "VQFN-HR 9"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Texas Instruments VQFN-HR 9-pin package (LMR36503MSC5RPERQ1)")
+	(tags "TI VQFN-HR")
 	(property "Reference" "REF**"
 		(at -0.125 -2.3 0)
 		(unlocked yes)
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.2 -1.2)
 		(end -1 -1.2)
@@ -146,6 +149,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -1.45 -1.45)
+		(end 1.45 1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18cc9293-d3cf-4d7b-bee0-bfc432ebf67c")
 	)
 	(pad "1" smd custom
 		(at -0.825 -0.738)

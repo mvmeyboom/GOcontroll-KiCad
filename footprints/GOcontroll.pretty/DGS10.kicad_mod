@@ -1,9 +1,10 @@
 (footprint "DGS10"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(tags "INA220BQDGSRQ1 ")
+	(descr "Texas Instruments INA220BQDGSRQ1: AEC-Q100, 26V, 12-bit, i2c output current/voltage/power monitor, https://www.ti.com/lit/ds/symlink/ina220-q1.pdf")
+	(tags "INA220BQDGSRQ1")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(unlocked yes)
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.6764 1.6764)
 		(end 1.6764 1.6764)
@@ -89,7 +91,7 @@
 		(start -3.131299 -1.3937)
 		(end -1.8034 -1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -99,7 +101,7 @@
 		(start -3.131299 1.3937)
 		(end -3.131299 -1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -109,7 +111,7 @@
 		(start -3.131299 1.3937)
 		(end -1.8034 1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -119,7 +121,7 @@
 		(start -1.8034 -1.8034)
 		(end 1.8034 -1.8034)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -129,7 +131,7 @@
 		(start -1.8034 -1.3937)
 		(end -1.8034 -1.8034)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -139,7 +141,7 @@
 		(start -1.8034 1.8034)
 		(end -1.8034 1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -149,7 +151,7 @@
 		(start 1.8034 -1.8034)
 		(end 1.8034 -1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -159,7 +161,7 @@
 		(start 1.8034 1.3937)
 		(end 1.8034 1.8034)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -169,7 +171,7 @@
 		(start 1.8034 1.8034)
 		(end -1.8034 1.8034)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -179,7 +181,7 @@
 		(start 3.131299 -1.3937)
 		(end 1.8034 -1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -189,7 +191,7 @@
 		(start 3.131299 -1.3937)
 		(end 3.131299 1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -199,7 +201,7 @@
 		(start 3.131299 1.3937)
 		(end 1.8034 1.3937)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -690,11 +692,11 @@
 			)
 		)
 	)
-	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+	(fp_text user "*"
+		(at -1.1684 -1.4732 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "c4aff0e2-0ee3-458c-ab0d-d87b8db6b7eb")
+		(uuid "f99be7dc-6ea1-4b09-8e03-bc8f845c7323")
 		(effects
 			(font
 				(size 1 1)
@@ -702,11 +704,11 @@
 			)
 		)
 	)
-	(fp_text user "*"
-		(at -1.1684 -1.4732 0)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "f99be7dc-6ea1-4b09-8e03-bc8f845c7323")
+		(uuid "c4aff0e2-0ee3-458c-ab0d-d87b8db6b7eb")
 		(effects
 			(font
 				(size 1 1)

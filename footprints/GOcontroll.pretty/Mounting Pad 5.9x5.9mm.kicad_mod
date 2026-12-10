@@ -1,8 +1,10 @@
 (footprint "Mounting Pad 5.9x5.9mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Mounting pad 5.9 x 5.9 mm, plated")
+	(tags "mounting pad")
 	(property "Reference" "REF**"
 		(at 0.15 -1.95 0)
 		(unlocked yes)
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "Mounting Pad 5.9x5.9mm"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
@@ -65,6 +68,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -3.15 -3.15)
+		(end 3.15 3.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "06192429-c8bb-444f-8189-a0e7300aa596")
 	)
 	(pad "1" thru_hole rect
 		(at 0 0)

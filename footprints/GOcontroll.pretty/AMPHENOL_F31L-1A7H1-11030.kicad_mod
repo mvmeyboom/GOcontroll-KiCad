@@ -1,8 +1,10 @@
 (footprint "AMPHENOL_F31L-1A7H1-11030"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Amphenol ICC F31L-1A7H1-11030: FFC/FPC connector, 30 contacts, 0.5 mm pitch, bottom contact, ZIF flip-lock, right angle, SMT, https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/ffc_fpc_050mm_f31l.pdf")
+	(tags "Amphenol F31L-1A7H1-11030")
 	(property "Reference" "REF**"
 		(at -7.325 -7.655 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -10.15 -3.21)
 		(end -10.15 0.11)

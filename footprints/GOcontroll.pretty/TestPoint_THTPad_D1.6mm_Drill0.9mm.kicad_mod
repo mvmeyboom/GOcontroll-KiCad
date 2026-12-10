@@ -1,8 +1,10 @@
 (footprint "TestPoint_THTPad_D1.6mm_Drill0.9mm"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Test point, through-hole pad 1.6 mm, drill 0.9 mm")
+	(tags "test point")
 	(property "Reference" "TP1"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +18,7 @@
 			)
 		)
 	)
-	(property "Value" "TestPoint"
+	(property "Value" "TestPoint_THTPad_D1.6mm_Drill0.9mm"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -25,18 +27,6 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" "TestPoint:TestPoint_THTPad_D1.6mm_Drill0.9mm"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "28c15615-c4c1-475f-a5ad-e65755af6ff0")
-		(effects
-			(font
-				(size 1.27 1.27)
 			)
 		)
 	)
@@ -49,6 +39,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -61,6 +52,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -137,6 +129,7 @@
 		)
 	)
 	(attr through_hole exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
 		(end 0 0.95)
@@ -144,7 +137,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "c23191d2-0988-4dc5-8cef-4e0a5cae3761")
 	)
@@ -155,7 +148,7 @@
 			(width 0.05)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.CrtYd")
 		(uuid "09a51849-46c4-4c20-a09e-37cea40792ae")
 	)
@@ -190,4 +183,5 @@
 		(remove_unused_layers no)
 		(uuid "170eae17-db32-463e-b150-7a2441196a2b")
 	)
+	(embedded_fonts no)
 )

@@ -1,8 +1,10 @@
 (footprint "WS-TASU SMT 3.5x2.9mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Würth WS-TASU tactile switch 434331013822, 3.5 x 2.9 mm, SMD with 2 through-hole pegs")
+	(tags "switch tactile Wurth")
 	(property "Reference" "REF**"
 		(at 0.15 -2.5 0)
 		(unlocked yes)
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "WS-TASU SMT 3.5x2.9mm"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -1.75 -1.4)
 		(end 1.75 1.5)
@@ -76,6 +79,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -3.08 -1.65)
+		(end 3.08 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b403dd02-ba18-4105-9f5e-c54d2c81a4bb")
 	)
 	(pad "1" smd rect
 		(at -2.025 -0.7)

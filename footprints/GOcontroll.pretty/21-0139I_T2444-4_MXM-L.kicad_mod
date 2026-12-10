@@ -1,9 +1,10 @@
 (footprint "21-0139I_T2444-4_MXM-L"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(tags "MAX25014ATG/V+ ")
+	(descr "Analog Devices MAX25014ATG/V+: Automotive 4-channel LED backlight driver with boost/SEPIC controller, TQFN-24, IPC-7351 density level L (least), https://www.analog.com/media/en/technical-documentation/data-sheets/max25014.pdf")
+	(tags "MAX25014ATG/V+")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "21-0139I_T2444-4_MXM"
+	(property "Value" "21-0139I_T2444-4_MXM-L"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.1717 -2.1717)
 		(end -2.1717 -1.70974)
@@ -209,7 +211,7 @@
 		(start -2.3495 -1.4786)
 		(end -2.1463 -1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -219,7 +221,7 @@
 		(start -2.3495 1.4786)
 		(end -2.3495 -1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -229,7 +231,7 @@
 		(start -2.1463 -2.1463)
 		(end -1.4786 -2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -239,7 +241,7 @@
 		(start -2.1463 -1.4786)
 		(end -2.1463 -2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -249,7 +251,7 @@
 		(start -2.1463 1.4786)
 		(end -2.3495 1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -259,7 +261,7 @@
 		(start -2.1463 2.1463)
 		(end -2.1463 1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -269,7 +271,7 @@
 		(start -1.4786 -2.3495)
 		(end 1.4786 -2.3495)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -279,7 +281,7 @@
 		(start -1.4786 -2.1463)
 		(end -1.4786 -2.3495)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -289,7 +291,7 @@
 		(start -1.4786 2.1463)
 		(end -2.1463 2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -299,7 +301,7 @@
 		(start -1.4786 2.3495)
 		(end -1.4786 2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -309,7 +311,7 @@
 		(start 1.4786 -2.3495)
 		(end 1.4786 -2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -319,7 +321,7 @@
 		(start 1.4786 -2.1463)
 		(end 2.1463 -2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -329,7 +331,7 @@
 		(start 1.4786 2.1463)
 		(end 1.4786 2.3495)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -339,7 +341,7 @@
 		(start 1.4786 2.3495)
 		(end -1.4786 2.3495)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -349,7 +351,7 @@
 		(start 2.1463 -2.1463)
 		(end 2.1463 -1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -359,7 +361,7 @@
 		(start 2.1463 -1.4786)
 		(end 2.3495 -1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -369,7 +371,7 @@
 		(start 2.1463 1.4786)
 		(end 2.1463 2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -379,7 +381,7 @@
 		(start 2.1463 2.1463)
 		(end 1.4786 2.1463)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -389,7 +391,7 @@
 		(start 2.3495 -1.4786)
 		(end 2.3495 1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -399,7 +401,7 @@
 		(start 2.3495 1.4786)
 		(end 2.1463 1.4786)
 		(stroke
-			(width 0.1524)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")

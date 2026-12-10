@@ -1,7 +1,7 @@
 (footprint "USB_A_Receptacle_Wuerth_629104151021"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "GCT USB1046, USB Type A, https://gct.co/files/drawings/usb1046.pdf")
 	(tags "USB SMD Type-A Receptacle Right Angle")
@@ -54,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.58 -6.91)
 		(end -6.58 -5.26)

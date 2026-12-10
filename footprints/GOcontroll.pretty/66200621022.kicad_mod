@@ -1,9 +1,10 @@
 (footprint "66200621022"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "WR-MPC3 3.00mm Male Dual Row Angled Header with Plastic Pegs, 6 Pins")
+	(descr "WR-MPC3 3.00mm Male Dual Row Angled Header with Plastic Pegs, 6 Pins, https://www.we-online.com/components/products/datasheet/66200621022.pdf")
+	(tags "66200621022")
 	(property "Reference" "REF**"
 		(at 0.655 -10.26 0)
 		(layer "F.SilkS")
@@ -53,6 +54,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.35 4.6)
 		(end -6.35 -5.3)
@@ -127,7 +129,7 @@
 		(start -6.6 -8.6)
 		(end 6.6 -8.6)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -137,7 +139,7 @@
 		(start -6.6 4.85)
 		(end -6.6 -8.6)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -147,7 +149,7 @@
 		(start 6.6 -8.6)
 		(end 6.6 4.85)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -157,7 +159,7 @@
 		(start 6.6 4.85)
 		(end -6.6 4.85)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -214,10 +216,10 @@
 			)
 		)
 	)
-	(fp_text user "1"
-		(at 4.465 -3.495 0)
+	(fp_text user "6"
+		(at -5.15 -6.535 0)
 		(layer "F.Fab")
-		(uuid "99bb282d-5340-4839-ac0d-c12d947d9b1f")
+		(uuid "c4c63d0f-c854-427d-bca5-fdf6310b4415")
 		(effects
 			(font
 				(size 1 1)
@@ -225,10 +227,10 @@
 			)
 		)
 	)
-	(fp_text user "6"
-		(at -5.15 -6.535 0)
+	(fp_text user "1"
+		(at 4.465 -3.495 0)
 		(layer "F.Fab")
-		(uuid "c4c63d0f-c854-427d-bca5-fdf6310b4415")
+		(uuid "99bb282d-5340-4839-ac0d-c12d947d9b1f")
 		(effects
 			(font
 				(size 1 1)

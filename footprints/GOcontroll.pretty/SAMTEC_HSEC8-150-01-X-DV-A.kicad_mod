@@ -1,8 +1,10 @@
 (footprint "SAMTEC_HSEC8-150-01-X-DV-A"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Samtec HSEC8-150-01-X-DV-A: Card Edge Connector, Dual Side, 1.57 mm, 100 Contacts, Surface Mount, Straight, Solder, https://suddendocs.samtec.com/catalog_english/hsec8_dv.pdf")
+	(tags "Samtec HSEC8-150-01-X-DV-A")
 	(property "Reference" "REF**"
 		(at -20.725 -7.635 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -23.9 -3.5)
 		(end 23.9 -3.5)

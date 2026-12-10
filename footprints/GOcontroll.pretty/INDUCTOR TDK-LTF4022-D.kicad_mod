@@ -1,8 +1,10 @@
 (footprint "INDUCTOR TDK-LTF4022-D"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "TDK LTF4022-D power inductor, SMD")
+	(tags "inductor TDK")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
 		(end 2 0)
@@ -154,6 +157,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -3 -2.25)
+		(end 3 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5890dfbc-beb5-48e0-9824-84dbdfe7765c")
 	)
 	(pad "1" smd rect
 		(at -2.075 0)

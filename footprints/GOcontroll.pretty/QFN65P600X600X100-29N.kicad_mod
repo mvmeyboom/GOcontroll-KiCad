@@ -1,8 +1,10 @@
 (footprint "QFN65P600X600X100-29N"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "QFN, 29 pads (incl. exposed pad), 0.65 mm pitch, 6 x 6 mm body, 1 mm height; used for MCP25625T-E/ML, https://ww1.microchip.com/downloads/en/DeviceDoc/MCP25625-CAN-Controller-Data-Sheet-20005282C.pdf")
+	(tags "QFN QFN29 MCP25625T-E/ML")
 	(property "Reference" "REF**"
 		(at 0.33052 -5.86191 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3 -3)
 		(end -3 -2.3)

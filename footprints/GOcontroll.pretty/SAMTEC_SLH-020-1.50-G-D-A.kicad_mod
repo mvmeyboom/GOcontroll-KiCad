@@ -1,8 +1,10 @@
 (footprint "SAMTEC_SLH-020-1.50-G-D-A"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Samtec SLH-020-1.50-G-D-A: 0.50 mm Micro Blade & Beam Ultra Low Profile Socket Strip, https://suddendocs.samtec.com/prints/slh-xxx-x.xx-x-d-x-x-xx-mkt.pdf")
+	(tags "Samtec SLH-020-1.50-G-D-A")
 	(property "Reference" "REF**"
 		(at -4.953 -3.7814 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -7.03 -2.35)
 		(end -7.03 2.35)

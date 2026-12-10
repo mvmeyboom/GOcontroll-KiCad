@@ -1,8 +1,10 @@
 (footprint "UDFN-6"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Würth Elektronik 2521020222501: WSEN-TIDS Temperature sensor IC, https://www.we-online.com/components/products/manual/2521020222501_WSEN-TIDS%202521020222501%20Manual_rev1.2.pdf")
+	(tags "Würth 2521020222501")
 	(property "Reference" "REF**"
 		(at 0 -2 0)
 		(unlocked yes)
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "UDFN-6"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -54,6 +56,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -1.025 1.025)
 		(end 1.025 -1.025)
@@ -87,6 +90,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -1.55 -1.28)
+		(end 1.49 1.28)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e336903d-e637-4d28-89a5-412ff8b79388")
 	)
 	(pad "1" smd rect
 		(at -0.89 -0.65)

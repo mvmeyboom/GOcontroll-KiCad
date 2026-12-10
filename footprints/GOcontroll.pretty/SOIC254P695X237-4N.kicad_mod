@@ -1,8 +1,10 @@
 (footprint "SOIC254P695X237-4N"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "SOIC, 4 pins, 2.54 mm pitch, 6.95 mm lead span, 2.37 mm height; used for VOMA617A-X001T, https://www.vishay.com/doc?84433")
+	(tags "SOIC SOIC4 VOMA617A-X001T")
 	(property "Reference" "REF**"
 		(at 0.075135 -3.641845 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.285 -2.46)
 		(end -2.285 -1.7)
@@ -125,7 +128,7 @@
 		(start -4.21 -1.82)
 		(end -2.66 -1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -135,7 +138,7 @@
 		(start -4.21 1.82)
 		(end -4.21 -1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -145,7 +148,7 @@
 		(start -2.66 -2.71)
 		(end 2.66 -2.71)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -155,7 +158,7 @@
 		(start -2.66 -1.82)
 		(end -2.66 -2.71)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -165,7 +168,7 @@
 		(start -2.66 1.82)
 		(end -4.21 1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -175,7 +178,7 @@
 		(start -2.66 2.71)
 		(end -2.66 1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -185,7 +188,7 @@
 		(start 2.66 -2.71)
 		(end 2.66 -1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -195,7 +198,7 @@
 		(start 2.66 -1.82)
 		(end 4.21 -1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -205,7 +208,7 @@
 		(start 2.66 1.82)
 		(end 2.66 2.71)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -215,7 +218,7 @@
 		(start 2.66 2.71)
 		(end -2.66 2.71)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -225,7 +228,7 @@
 		(start 4.21 -1.82)
 		(end 4.21 1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -235,7 +238,7 @@
 		(start 4.21 1.82)
 		(end 2.66 1.82)
 		(stroke
-			(width 0.127)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")

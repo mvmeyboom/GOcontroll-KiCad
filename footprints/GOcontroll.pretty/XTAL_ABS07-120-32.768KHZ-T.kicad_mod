@@ -1,8 +1,10 @@
 (footprint "XTAL_ABS07-120-32.768KHZ-T"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Abracon ABS07-120-32.768KHZ-T: Crystal, 32.768 kHz, 6 pF, 3.2 x 1.5 mm SMD, https://abracon.com/datasheets/ABS07-120-32.768kHz-T.pdf")
+	(tags "Abracon ABS07-120-32.768KHZ-T")
 	(property "Reference" "REF**"
 		(at -0.018 -1.8564 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -0.38 -0.75)
 		(end 0.38 -0.75)

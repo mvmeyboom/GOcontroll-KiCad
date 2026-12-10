@@ -1,8 +1,10 @@
 (footprint "TE_6437288-2"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "TE Connectivity 6437288-2: Superseal 1.0 Pin Header 34 Position 4 Row Right Angle Keying Type 2 (4 row) Upper Locking, https://www.te.com/en/product-6437288-2.html")
+	(tags "TE 6437288-2")
 	(property "Reference" "REF**"
 		(at -15.163125 -8.199165 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -22.75 7)
 		(end -22.75 14)

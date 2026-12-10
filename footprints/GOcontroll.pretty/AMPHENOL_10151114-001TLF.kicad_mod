@@ -1,8 +1,10 @@
 (footprint "AMPHENOL_10151114-001TLF"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Amphenol ICC 10151114-001TLF: MXM 3.0 card edge connector, 314 contacts, 0.5 mm pitch, SMT, https://www.farnell.com/cad/3213026.pdf")
+	(tags "Amphenol 10151114-001TLF")
 	(property "Reference" "REF**"
 		(at -42.575 -6.385 0)
 		(layer "F.SilkS")
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -40.21 2.7) (xy -35.29 2.7) (xy -35.29 4.8) (xy -40.21 4.8)
@@ -3567,7 +3570,7 @@
 		(center -37.5 66)
 		(end -36 66)
 		(stroke
-			(width 3)
+			(width 0.05)
 			(type solid)
 		)
 		(fill no)
@@ -3578,7 +3581,7 @@
 		(center 37.5 66)
 		(end 39 66)
 		(stroke
-			(width 3)
+			(width 0.05)
 			(type solid)
 		)
 		(fill no)

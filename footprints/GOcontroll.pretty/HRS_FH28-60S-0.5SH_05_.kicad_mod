@@ -1,8 +1,10 @@
 (footprint "HRS_FH28-60S-0.5SH_05_"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Hirose Electric FH28-60S-0.5SH(05): FFC/FPC connector, 60 contacts, 0.5 mm pitch, right angle, SMT, https://www.hirose.com/product/download?type=specSheet&lang=en&num=FH28-60S-0.5SH%2805%29")
+	(tags "Hirose FH28-60S-0.5SH(05)")
 	(property "Reference" "REF**"
 		(at -14.925 -1.635 0)
 		(layer "F.SilkS")
@@ -50,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -17.45 0.55)
 		(end -15.25 0.55)

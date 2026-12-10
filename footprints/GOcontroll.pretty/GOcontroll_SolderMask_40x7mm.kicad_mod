@@ -1,8 +1,10 @@
 (footprint "GOcontroll_SolderMask_40x7mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "GOcontroll logo in solder mask, 40 x 7 mm, graphic only")
+	(tags "logo")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +18,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "GOcontroll_SolderMask_40x7mm"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -55,6 +57,7 @@
 		)
 	)
 	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy 16.581797 3.290151) (xy 16.418713 3.290151) (xy 16.418713 2.323602) (xy 16.581797 2.323602)

@@ -1,8 +1,10 @@
 (footprint "GOcontroll"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "GOcontroll logo, graphic only")
+	(tags "logo")
 	(property "Reference" "G***"
 		(at 0 0 0)
 		(layer "F.SilkS")
@@ -15,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "LOGO"
+	(property "Value" "GOcontroll"
 		(at 0.75 0 0)
 		(layer "F.SilkS")
 		(hide yes)
@@ -52,6 +54,7 @@
 		)
 	)
 	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy 9.898246 -1.090969) (xy 9.91846 -1.085484) (xy 9.935297 -1.076622) (xy 9.964685 -1.058222) (xy 9.964685 -0.018084)

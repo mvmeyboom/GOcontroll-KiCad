@@ -1,8 +1,10 @@
 (footprint "IFX-PG-HSOF-7-1-V"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
+	(descr "Infineon Technologies BTN9960LV: Automotive high-current half-bridge motor driver (MOTIX), 8-18 V, PG-HSOF-7, https://www.farnell.com/datasheets/4162918.pdf")
+	(tags "Infineon BTN9960LV")
 	(property "Reference" "Designator"
 		(at -4.7244 -4.6736 0)
 		(unlocked yes)
@@ -16,7 +18,7 @@
 			(justify left bottom)
 		)
 	)
-	(property "Value" "Comment"
+	(property "Value" "IFX-PG-HSOF-7-1-V"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -57,6 +59,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -0.2375 -3.3) (xy 2.4625 -3.3) (xy 2.4625 -3) (xy 4.3125 -3) (xy 4.3125 -3.55) (xy 5.5625 -3.55)
@@ -305,7 +308,7 @@
 		(start -4.4 -4.5)
 		(end 6.4 -4.5)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -315,7 +318,7 @@
 		(start -4.4 4.5)
 		(end -4.4 -4.5)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -325,7 +328,7 @@
 		(start -4.4 4.5)
 		(end 6.4 4.5)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -335,7 +338,7 @@
 		(start -0.5 0)
 		(end 0.5 0)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -345,7 +348,7 @@
 		(start 0 0.5)
 		(end 0 -0.5)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -355,7 +358,7 @@
 		(start 6.4 4.5)
 		(end 6.4 -4.5)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")

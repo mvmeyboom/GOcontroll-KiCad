@@ -1,9 +1,10 @@
 (footprint "Harwin_S25-212"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "TE Spring Probe Sleeve for Two-Part Probe, 2.54mm Centres")
+	(descr "TE Spring Probe Sleeve for Two-Part Probe, 2.54mm Centres, https://content.harwin.com/m/72a55402eb7b4c97/original/DRG-02216-Technical-Drawing-Datasheet-S25-XX2-pdf.pdf")
+	(tags "Harwin S25-212")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)
@@ -16,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Untitled"
+	(property "Value" "Harwin_S25-212"
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -55,6 +56,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
@@ -66,6 +68,17 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "45c554ee-f1df-416e-a025-86f0c09e037b")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
