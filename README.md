@@ -17,7 +17,7 @@ the Moduline M2, the Moduline L5 and their modules.**
 
 <sub>Rendered with <code>kicad-cli</code> straight from this library: every part above is a footprint with its own 3D model.</sub>
 
-[Quick start](#-quick-start) · [What's inside](#-whats-inside) · [Symbol libraries](#-symbol-libraries) · [Design blocks](#-design-blocks) · [Conventions](#-conventions) · [Adding parts](#-adding-parts)
+[Quick start](#-quick-start) · [Updating a project](#-updating-an-older-project) · [What's inside](#-whats-inside) · [Symbol libraries](#-symbol-libraries) · [Design blocks](#-design-blocks) · [Conventions](#-conventions) · [Adding parts](#-adding-parts)
 
 </div>
 
@@ -90,6 +90,41 @@ so the tables keep working when the clone moves.
 
 </details>
 
+## 🔄 Updating an older project
+
+Projects made with an older version of this library (the single `GOcontroll` symbol library, or
+older symbol names) can be brought up to date in one step. Close the project in KiCad, then:
+
+| Platform | Command |
+|---|---|
+| Windows | drag the project folder (or its `.kicad_pro`) onto **`update_project.cmd`** |
+| macOS / Linux | `python3 tools/update_project.py path/to/project` |
+
+```bash
+python tools/update_project.py path/to/project --dry-run   # show what would change, write nothing
+python tools/update_project.py project1 project2 ...       # several projects at once
+```
+
+What it does, in every schematic of the project:
+
+- **Library references:** `GOcontroll:<part>` becomes `GO_<category>:<part>`, and renamed symbols
+  get their new name (for example `0402 10kΩ` becomes `GO_Resistors:R_0402_10k`), from
+  [`tools/symbol_renames.json`](tools/symbol_renames.json).
+- **Refreshed symbols:** a symbol is refreshed from the library **only when every pin stays exactly
+  where it was**, so no wire comes loose. Otherwise the project keeps its own copy of that symbol,
+  and the report lists it.
+- **Backup and check:** it saves a zip backup of the changed files in the project folder, then
+  compares the netlist before and after with `kicad-cli`. If anything differs, it puts the backup
+  back on its own.
+
+> [!WARNING]
+> For a symbol the report lists as *kept*, don't use **Update symbols from library** without
+> checking its wiring and footprint pads first. The library version of that part was redrawn after
+> the project was made.
+
+Footprints need no update: the `GOcontroll` footprint library and its footprint names stayed the
+same.
+
 ## 📦 What's inside
 
 | Folder | Contents | Path variable |
@@ -100,7 +135,7 @@ so the tables keep working when the clone moves.
 | [`design_blocks/`](design_blocks) | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
 | [`template/`](template) | Drawing sheet `GOcontroll.kicad_wks` | `GOCONTROLL_TEMPLATE_DIR` |
 | [`datasheets/`](datasheets) | Notes on selected parts | – |
-| [`tools/`](tools) | Setup script | – |
+| [`tools/`](tools) | Setup script, project update script | – |
 
 ## 🔣 Symbol libraries
 
