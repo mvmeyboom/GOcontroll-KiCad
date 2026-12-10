@@ -64,7 +64,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73Z1ETTP"
+		(property "Manufacturer Part Number" "RK73Z1ETTP"
 			(at 0 0 0)
 			(effects
 				(font
@@ -91,7 +91,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 0Ω"
+		(property "ki_keywords" "0402 0ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -100,7 +100,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -118,7 +118,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -224,7 +224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1201F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1201F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -251,7 +251,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1.2kΩ"
+		(property "ki_keywords" "0402 1.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -260,7 +260,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -278,7 +278,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -384,7 +384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1501F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1501F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -411,7 +411,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1.5kΩ"
+		(property "ki_keywords" "0402 1.5kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -420,7 +420,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -438,7 +438,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -544,7 +544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1801F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1801F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -571,7 +571,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1.8kΩ"
+		(property "ki_keywords" "0402 1.8kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -580,7 +580,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -598,7 +598,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -704,7 +704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1052F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1052F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -731,7 +731,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 10.5kΩ"
+		(property "ki_keywords" "0402 10.5kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -740,7 +740,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -758,7 +758,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -864,7 +864,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1003F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1003F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -891,7 +891,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 100kΩ"
+		(property "ki_keywords" "0402 100kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -900,7 +900,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -918,7 +918,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1024,7 +1024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1000F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1000F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1051,7 +1051,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 100Ω"
+		(property "ki_keywords" "0402 100ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1060,7 +1060,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1078,7 +1078,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1184,7 +1184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1053F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1053F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1211,7 +1211,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 105kΩ"
+		(property "ki_keywords" "0402 105kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1220,7 +1220,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1238,7 +1238,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1344,7 +1344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1002F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1371,7 +1371,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 10kΩ"
+		(property "ki_keywords" "0402 10kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1380,7 +1380,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1398,7 +1398,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1504,7 +1504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1132F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1132F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1531,7 +1531,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 11.3kΩ"
+		(property "ki_keywords" "0402 11.3kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1540,7 +1540,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1558,7 +1558,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1664,7 +1664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1102F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1102F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1691,7 +1691,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 11kΩ"
+		(property "ki_keywords" "0402 11kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1700,7 +1700,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1718,7 +1718,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1824,7 +1824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1242F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1242F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1851,7 +1851,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 12.4kΩ"
+		(property "ki_keywords" "0402 12.4kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1860,7 +1860,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1878,7 +1878,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1984,7 +1984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1203F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1203F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2011,7 +2011,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 120kΩ"
+		(property "ki_keywords" "0402 120kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2020,7 +2020,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2038,7 +2038,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2144,7 +2144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1202F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1202F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2171,7 +2171,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 12kΩ"
+		(property "ki_keywords" "0402 12kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2180,7 +2180,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2198,7 +2198,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2304,7 +2304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1432F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1432F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2331,7 +2331,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 14.3kΩ"
+		(property "ki_keywords" "0402 14.3kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2340,7 +2340,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2358,7 +2358,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2464,7 +2464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1433F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1433F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2491,7 +2491,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 143kΩ"
+		(property "ki_keywords" "0402 143kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2500,7 +2500,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2518,7 +2518,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2624,7 +2624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1503F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1503F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2651,7 +2651,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 150kΩ"
+		(property "ki_keywords" "0402 150kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2660,7 +2660,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2678,7 +2678,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2784,7 +2784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1583F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1583F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2811,7 +2811,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 158kΩ"
+		(property "ki_keywords" "0402 158kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2820,7 +2820,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2838,7 +2838,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2944,7 +2944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1502F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1502F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2971,7 +2971,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 15kΩ"
+		(property "ki_keywords" "0402 15kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2980,7 +2980,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2998,7 +2998,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3104,7 +3104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1803F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1803F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3131,7 +3131,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 180kΩ"
+		(property "ki_keywords" "0402 180kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3140,7 +3140,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3158,7 +3158,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3264,7 +3264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1802F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1802F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3291,7 +3291,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 18kΩ"
+		(property "ki_keywords" "0402 18kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3300,7 +3300,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3318,7 +3318,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3424,7 +3424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1912F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1912F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3451,7 +3451,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 19.1kΩ"
+		(property "ki_keywords" "0402 19.1kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3460,7 +3460,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3478,7 +3478,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3584,7 +3584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1963F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1963F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3611,7 +3611,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 196kΩ"
+		(property "ki_keywords" "0402 196kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3620,7 +3620,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3638,7 +3638,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3744,7 +3744,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1004F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1004F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3771,7 +3771,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1MΩ"
+		(property "ki_keywords" "0402 1mω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3780,7 +3780,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3798,7 +3798,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3904,7 +3904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1001F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1001F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3931,7 +3931,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1kΩ"
+		(property "ki_keywords" "0402 1kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3940,7 +3940,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3958,7 +3958,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4064,7 +4064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP1R00F"
+		(property "Manufacturer Part Number" "RK73H1ETTP1R00F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4091,7 +4091,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 1Ω"
+		(property "ki_keywords" "0402 1ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4100,7 +4100,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4118,7 +4118,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4224,7 +4224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2201F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2201F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4251,7 +4251,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 2.2kΩ"
+		(property "ki_keywords" "0402 2.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4260,7 +4260,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4278,7 +4278,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4384,7 +4384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2701F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2701F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4411,7 +4411,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 2.7kΩ"
+		(property "ki_keywords" "0402 2.7kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4420,7 +4420,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4438,7 +4438,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4544,7 +4544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2212F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2212F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4571,7 +4571,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 22.1kΩ"
+		(property "ki_keywords" "0402 22.1kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4580,7 +4580,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4598,7 +4598,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4704,7 +4704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2203F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2203F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4731,7 +4731,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 220kΩ"
+		(property "ki_keywords" "0402 220kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4740,7 +4740,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4758,7 +4758,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4864,7 +4864,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2200F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2200F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4891,7 +4891,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 220Ω"
+		(property "ki_keywords" "0402 220ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4900,7 +4900,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4918,7 +4918,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5024,7 +5024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP22R0F"
+		(property "Manufacturer Part Number" "RK73H1ETTP22R0F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5051,7 +5051,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 22Ω"
+		(property "ki_keywords" "0402 22ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5060,7 +5060,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5078,7 +5078,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5184,7 +5184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2672F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2672F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5211,7 +5211,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 26.7kΩ"
+		(property "ki_keywords" "0402 26.7kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5220,7 +5220,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5238,7 +5238,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5344,7 +5344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2703F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2703F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5371,7 +5371,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 270kΩ"
+		(property "ki_keywords" "0402 270kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5380,7 +5380,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5398,7 +5398,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5504,7 +5504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP2702F"
+		(property "Manufacturer Part Number" "RK73H1ETTP2702F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5531,7 +5531,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 27kΩ"
+		(property "ki_keywords" "0402 27kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5540,7 +5540,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5558,7 +5558,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5664,7 +5664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3301F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3301F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5691,7 +5691,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 3.3kΩ"
+		(property "ki_keywords" "0402 3.3kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5700,7 +5700,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5718,7 +5718,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5824,7 +5824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3901F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3901F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5851,7 +5851,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 3.9kΩ"
+		(property "ki_keywords" "0402 3.9kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5860,7 +5860,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5878,7 +5878,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5984,7 +5984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3322F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3322F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6011,7 +6011,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 33.2kΩ"
+		(property "ki_keywords" "0402 33.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6020,7 +6020,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6038,7 +6038,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6144,7 +6144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3303F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3303F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6171,7 +6171,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 330kΩ"
+		(property "ki_keywords" "0402 330kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6180,7 +6180,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6198,7 +6198,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6304,7 +6304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3302F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3302F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6331,7 +6331,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 33kΩ"
+		(property "ki_keywords" "0402 33kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6340,7 +6340,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6358,7 +6358,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6464,7 +6464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3903F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3903F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6491,7 +6491,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 390kΩ"
+		(property "ki_keywords" "0402 390kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6500,7 +6500,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6518,7 +6518,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6624,7 +6624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP3902F"
+		(property "Manufacturer Part Number" "RK73H1ETTP3902F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6651,7 +6651,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 39kΩ"
+		(property "ki_keywords" "0402 39kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6660,7 +6660,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6678,7 +6678,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6784,7 +6784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP4701F"
+		(property "Manufacturer Part Number" "RK73H1ETTP4701F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6811,7 +6811,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 4.7kΩ"
+		(property "ki_keywords" "0402 4.7kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6820,7 +6820,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6838,7 +6838,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6944,7 +6944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP4422F"
+		(property "Manufacturer Part Number" "RK73H1ETTP4422F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6971,7 +6971,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 44.2kΩ"
+		(property "ki_keywords" "0402 44.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6980,7 +6980,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6998,7 +6998,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7104,7 +7104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP4703F"
+		(property "Manufacturer Part Number" "RK73H1ETTP4703F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7131,7 +7131,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 470kΩ"
+		(property "ki_keywords" "0402 470kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7140,7 +7140,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7158,7 +7158,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7264,7 +7264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP4702F"
+		(property "Manufacturer Part Number" "RK73H1ETTP4702F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7291,7 +7291,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 47kΩ"
+		(property "ki_keywords" "0402 47kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7300,7 +7300,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7318,7 +7318,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7424,7 +7424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP4992F"
+		(property "Manufacturer Part Number" "RK73H1ETTP4992F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7451,7 +7451,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 49.9kΩ"
+		(property "ki_keywords" "0402 49.9kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7460,7 +7460,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7478,7 +7478,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7584,7 +7584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP49R9F"
+		(property "Manufacturer Part Number" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7611,7 +7611,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 49.9Ω"
+		(property "ki_keywords" "0402 49.9ω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7620,7 +7620,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7638,7 +7638,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7744,7 +7744,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP5601F"
+		(property "Manufacturer Part Number" "RK73H1ETTP5601F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7771,7 +7771,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 5.6kΩ"
+		(property "ki_keywords" "0402 5.6kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7780,7 +7780,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7798,7 +7798,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7904,7 +7904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP5603F"
+		(property "Manufacturer Part Number" "RK73H1ETTP5603F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7931,7 +7931,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 560kΩ"
+		(property "ki_keywords" "0402 560kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7940,7 +7940,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7958,7 +7958,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8064,7 +8064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP5602F"
+		(property "Manufacturer Part Number" "RK73H1ETTP5602F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8091,7 +8091,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 56kΩ"
+		(property "ki_keywords" "0402 56kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8100,7 +8100,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8118,7 +8118,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8224,7 +8224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP6801F"
+		(property "Manufacturer Part Number" "RK73H1ETTP6801F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8251,7 +8251,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 6.8kΩ"
+		(property "ki_keywords" "0402 6.8kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8260,7 +8260,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8278,7 +8278,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8384,7 +8384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP6203F"
+		(property "Manufacturer Part Number" "RK73H1ETTP6203F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8411,7 +8411,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 620kΩ"
+		(property "ki_keywords" "0402 620kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8420,7 +8420,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8438,7 +8438,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8544,7 +8544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP6202F"
+		(property "Manufacturer Part Number" "RK73H1ETTP6202F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8571,7 +8571,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 62kΩ"
+		(property "ki_keywords" "0402 62kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8580,7 +8580,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8598,7 +8598,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8704,7 +8704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP6803F"
+		(property "Manufacturer Part Number" "RK73H1ETTP6803F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8731,7 +8731,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 680kΩ"
+		(property "ki_keywords" "0402 680kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8740,7 +8740,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8758,7 +8758,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8864,7 +8864,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP6802F"
+		(property "Manufacturer Part Number" "RK73H1ETTP6802F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8891,7 +8891,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 68kΩ"
+		(property "ki_keywords" "0402 68kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8900,7 +8900,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8918,7 +8918,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9024,7 +9024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP7872F"
+		(property "Manufacturer Part Number" "RK73H1ETTP7872F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9051,7 +9051,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 78.7kΩ"
+		(property "ki_keywords" "0402 78.7kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9060,7 +9060,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9078,7 +9078,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9184,7 +9184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP8201F"
+		(property "Manufacturer Part Number" "RK73H1ETTP8201F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9211,7 +9211,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 8.2kΩ"
+		(property "ki_keywords" "0402 8.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9220,7 +9220,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9238,7 +9238,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9344,7 +9344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP8203F"
+		(property "Manufacturer Part Number" "RK73H1ETTP8203F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9371,7 +9371,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 820kΩ"
+		(property "ki_keywords" "0402 820kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9380,7 +9380,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9398,7 +9398,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9504,7 +9504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP8202F"
+		(property "Manufacturer Part Number" "RK73H1ETTP8202F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9531,7 +9531,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 82kΩ"
+		(property "ki_keywords" "0402 82kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9540,7 +9540,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9558,7 +9558,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9664,7 +9664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1ETTP8452F"
+		(property "Manufacturer Part Number" "RK73H1ETTP8452F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9691,7 +9691,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0402, 84.5kΩ"
+		(property "ki_keywords" "0402 84.5kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9700,7 +9700,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0402?1005Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9718,7 +9718,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9824,7 +9824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD1201F"
+		(property "Manufacturer Part Number" "RK73H1JTTD1201F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9851,7 +9851,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 1.2kΩ"
+		(property "ki_keywords" "0603 1.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9860,7 +9860,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9878,7 +9878,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9984,7 +9984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD1003F"
+		(property "Manufacturer Part Number" "RK73H1JTTD1003F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10011,7 +10011,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 100kΩ"
+		(property "ki_keywords" "0603 100kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10020,7 +10020,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10038,7 +10038,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10144,7 +10144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD2703F"
+		(property "Manufacturer Part Number" "RK73H1JTTD2703F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10171,7 +10171,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 270kΩ"
+		(property "ki_keywords" "0603 270kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10180,7 +10180,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10198,7 +10198,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10304,7 +10304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD4122F"
+		(property "Manufacturer Part Number" "RK73H1JTTD4122F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10331,7 +10331,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 41.2kΩ"
+		(property "ki_keywords" "0603 41.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10340,7 +10340,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10358,7 +10358,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10464,7 +10464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD4702F"
+		(property "Manufacturer Part Number" "RK73H1JTTD4702F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10491,7 +10491,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 47kΩ"
+		(property "ki_keywords" "0603 47kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10500,7 +10500,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10518,7 +10518,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10624,7 +10624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD5101F"
+		(property "Manufacturer Part Number" "RK73H1JTTD5101F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10651,7 +10651,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 5.1kΩ"
+		(property "ki_keywords" "0603 5.1kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10660,7 +10660,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10678,7 +10678,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10784,7 +10784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "RK73H1JTTD5622F"
+		(property "Manufacturer Part Number" "RK73H1JTTD5622F"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10811,7 +10811,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "0603, 56.2kΩ"
+		(property "ki_keywords" "0603 56.2kω"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10820,7 +10820,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R?0603?1608Metric*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10838,7 +10838,7 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -10872,6 +10872,246 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "R_Pack04_Split"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "RN"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Pack04_Split"
+			(at 1.27 -2.032 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at -2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology, split"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "r isolated"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_Pack04_Split_0_1"
+			(rectangle
+				(start -0.762 1.778)
+				(end 0.762 -1.778)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "R_Pack04_Split_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "R1.2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "R1.1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "R_Pack04_Split_2_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "R2.2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "R2.1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "R_Pack04_Split_3_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "R3.2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "R3.1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "R_Pack04_Split_4_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0.762)
+				(name "R4.2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0.762)
+				(name "R4.1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)

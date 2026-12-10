@@ -7,7 +7,9 @@ What it does, in the user's KiCad configuration folder (e.g. %APPDATA%\\kicad\\1
   * fp-lib-table           -> adds every footprints/*.pretty library
   * design-block-lib-table -> adds every design_blocks/*.kicad_blocks library
 
-Existing entries with the same name are updated, nothing else is touched. A backup of
+Existing entries with the same name are updated, and entries that point into this
+repository at a library that no longer exists (e.g. the old GOcontroll symbol library)
+are removed; nothing else is touched. A backup of
 every changed file is written next to it (<file>.gocontroll-backup).
 
 Close KiCad before running: KiCad rewrites its settings when it exits and would undo
@@ -97,6 +99,32 @@ def update_env_vars(cfg: Path, dry_run: bool) -> list[str]:
     return changes
 
 
+# Descriptions shown in KiCad's library manager; other libraries get "GOcontroll".
+DESCRIPTIONS = {
+    "GO_Audio": "audio amplifiers and speakers",
+    "GO_Capacitors": "capacitors",
+    "GO_Connectors": "connectors",
+    "GO_Crystals": "crystals and oscillators",
+    "GO_Diodes": "TVS and ESD protection diodes",
+    "GO_Drivers": "LED, motor and gate drivers",
+    "GO_Inductors": "inductors and ferrite beads",
+    "GO_Interface": "CAN, USB, Ethernet, level translators and isolators",
+    "GO_MCU": "microcontrollers",
+    "GO_Misc": "test points, switches and LEDs",
+    "GO_Modules": "compute and radio modules",
+    "GO_Power": "regulators, converters, chargers, power switches and supplies",
+    "GO_Resistors": "resistors",
+    "GO_Sensors": "sensors, current monitors and ADCs",
+    "GO_Transformers": "transformers",
+    "GO_Transistors": "transistors",
+}
+
+
+def describe(name: str) -> str:
+    d = DESCRIPTIONS.get(name)
+    return f"GOcontroll | {d[0].upper()}{d[1:]}" if d else "GOcontroll"
+
+
 def lib_line(indent: str, name: str, uri: str, descr: str) -> str:
     return f'{indent}(lib (name "{name}") (type "KiCad") (uri "{uri}") (options "") (descr "{descr}"))'
 
@@ -111,6 +139,12 @@ def update_table(cfg: Path, table: str, var: str, folder: Path, pattern: str, ro
     m = re.search(r"^([ \t]+)\(", text, re.M)
     indent = m.group(1) if m else "  "
     changes = []
+    # drop entries that point into this repository at a library that is gone
+    stale = re.compile(r'^[ \t]*\(lib \(name "?([^")]+)"?\).*\(uri "\$\{%s\}/([^"]+)"\).*\n?' % var, re.M)
+    for m in reversed(list(stale.finditer(text))):
+        if not (folder / m.group(2)).exists():
+            text = text[:m.start()] + text[m.end():]
+            changes.append(f"{m.group(1)}: removed (library no longer exists)")
     for lib in sorted(folder.glob(pattern)):
         name = lib.stem
         uri = "${%s}/%s" % (var, lib.name)
@@ -120,12 +154,12 @@ def update_table(cfg: Path, table: str, var: str, folder: Path, pattern: str, ro
             if f'(uri "{uri}")' in found.group(0):
                 continue  # already correct, keep the user's description and options
             descr_m = re.search(r'\(descr "((?:[^"\\]|\\.)*)"\)', found.group(0))
-            line = lib_line(indent, name, uri, descr_m.group(1) if descr_m else "GOcontroll")
+            line = lib_line(indent, name, uri, descr_m.group(1) if descr_m else describe(name))
             text = text[:found.start()] + line + text[found.end():]
             changes.append(f"{name}: updated -> {uri}")
         else:
             close = text.rstrip().rfind(")")
-            line = lib_line(indent, name, uri, "GOcontroll")
+            line = lib_line(indent, name, uri, describe(name))
             text = text[:close].rstrip("\n") + "\n" + line + "\n" + text[close:]
             changes.append(f"{name}: added -> {uri}")
     if changes:

@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(symbol "10151114-001TLF"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -47,7 +47,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Card Edge Connector, PCIe, Dual Side, 1.2 mm, 314 Contacts, Surface Mount, Right Angle, Solder"
+		(property "Description" "MXM 3.0 card edge connector, 314 contacts, 0.5 mm pitch, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -57,27 +57,26 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer" "Amphenol ICC"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "10151114-001TLF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "7.8 mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Amphenol ICC (FCI)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -93,6 +92,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "AMPHENOL?10151114?001TLF*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "10151114-001TLF_1_0"
@@ -5142,7 +5159,7 @@
 	)
 	(symbol "1473005-1"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5204,7 +5221,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "1473005-1"
+		(property "Manufacturer Part Number" "1473005-1"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5219,6 +5236,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?1473005?1*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "1473005-1_1_0"
@@ -8884,50 +8919,10 @@
 			)
 		)
 		(embedded_fonts no)
-		(embedded_files
-			(file
-				(name "1473005-1.avif")
-				(type other)
-				(data |KLUv/WAxBj03APRqAAAAHGZ0eXBhdmlmAG1pZjFtaWHqbWV0YQAhaGRscgBwaWN0AA5waXRtASJp
-					bG9jREABDgAABiMjaWluZhVlAmF2MDFqaXBycEtpcGNvE2NvbHJuY2x4AAEADQAGgAAAAAxhdjFD
-					gQAMABRpc3BlACzhEHBpeGkDCAgIF2lwbQQBggMEAAAGK21kYXQSAAoKGCHlfAwQENBoQDKSDBIQ
-					AssssUDDMKkiFzqplsYV0gIxtCR/z6uTFhxufchCH0JIaPy+y1460Zs+D44uzd8n3m4I/sCpUdbB
-					jZRUTOM9pDNPDWlhqee/gCfZjplDyIp9j608FGLId48G+0FgSzZVt3a9NGU6JcZxjq/VYAJHJWVT
-					2T3MUGZsiZPcLRuQx2r3Vf6SuJ9bmhgO6GdO+RJJGkkQXY+qBx8pgwF8pTqpwzOz1JgwFAetWA7u
-					MhFB4WJsChQyvLtH1VePtt+OtYcW7WbWFk6EFBtip9fDleOD+w3GNKadZP5TIEWhI1bafrjugFRK
-					ogliLBNiXS28ogKk5sty8o0SFwk3PN/hPag45lKWY1dik9sdx/kKxAbYpaTKYBZGgexmKTqWv3T8
-					b0d8M0kpcmfef3YMzwqVVOtZJ62DSfhArcw7HTVKQaB/EN6AoQXbmNxwXN20Fkdx0ml58ZXJHfoB
-					36DkmkxmiB4omRrD51KnK8Blpl8nsiTWxg6PlRrFgH4jZ+5GqDLWTVG7CL5U0fJ58+mCEpuSQbNE
-					z/UgraHOL2icXUYz+8NBVsFSC9yKXITinMtM9ssC0DsKKvUlk0iTV+lT0uCuQDUtaD7paBGqWAtE
-					7P3h+FIWMpcqV1vqY7DVc+IBWpAZ4xxoilWsAYWIqmv6StljhnT6x/PBBxUuqi+g75fkZ0q6x5zZ
-					35eqWxHC8YrgVn0f60vkZYWr1CpF4Hwx6dJzBiccORRfR+kwbsVB2uUpdfGWyWCsyvqqf/nzWler
-					xMOvPi37JLYINPP9nc/S4b0PtAKsVh2+8aXPA8aZvSx+pQh3wv8AlMBoSOEgyzcSzBELykQ4P/dE
-					0E0PVc886blPSoBIl4eWHCakx7PjgRggjMA1nI7ZmWtdyHaUTaJdCUWSLIneM3BVRlpkK6rGpBdI
-					RJLjPz1mD8GK1VcTtkMYy9KTZRIHYzFu+u/QCzes4+28idXPSF+LawzoLhS/yJbhibaBTznVPkgQ
-					cduoz+8Ks7Nbi9qFFxIMGNuGN9wDb/ZrU6uQ+N7PBuH0IqshgapLoQFc1EGEO0kUEWiwFm9J/p3r
-					uM2bC3VBeiNWZ8ta8X5TkuI7jd54We5UBFlp7rIFzbMd0BlnHhDvOyiU5Q7KDwzssK3CKz6mYMk1
-					6KFQXP0Zz9iF24zqq1ZQg2hiLG5Lh6+tzYrE9AJTuw0VqbO7HKYfNDai2cw5+l33EpIj3bbAXlaO
-					rktVl3HTDpjaNV/QEbXE84ScleJEqeBxjrzjhyYXxVNGm2XJWESMuizOsZ04nSeDOlK38rxkrrEC
-					UKwhsk+DoEgH0GcV1ksmW8yK9C7NP6l1PeK3XWIjs2qaItJNFjXqN6Fs8xvN66cLD9IoZ4au5ZGX
-					8Tb3FVIbX1EwD9fF+Sz4GrJY650yZAxzbOhqxP4RNCSfAZ8fRt2W7XFhRp1T0zbLBfaKFxokEf/V
-					Hl3CkspXsKn5W0GSeQeOATDExoOgN/UnvM3cT2h5n4EA/ehTptuanWsaC1U4VeJvdfrOZjK6+UMM
-					qhPslHPD2yVntgmCCwtKhK+a0hAdrgbdAm/aJL5IwJG9J2qvhMHJixZfzGYopndA94q5PwxDCTXx
-					z5qix2yR30qMIdPWZYRqkFUb6vjBrR8GskLGjuJ8BrMd33ur+S4b2GsUoF1ih7DDefZi/zEedSZ6
-					gjypzGOLhEb3gkDWOTHKRHM0heHAj+CyNkFJ/lN80NozFYYGapXicK3fDweCEubSpU2MT3BFxR+U
-					0WuPbj/9egYxjMSfmgv51UXJfIgeD8ncg0Exmk9p898pATG2Syz4OsgImFOEirFqkiDOWVEdBEL2
-					Xr2ExQX1RuYgSoaNFMrUgZ6sLbOXc2FJtW0wASEAA1yJNktaonp0Ajo2bOMSsjvPxUKxwbX+pkMK
-					g2IQxQtvqdcEmIh48JZOGdmUnBVKA5ipVouoFkzf5j6ATass3fVOkimuweJn+d6CR945PJn4MPg/
-					Yf3uyF+w3N7FJLyL+FqsQxTAmG2EPcL8S5Y3jXY4V5V/K7T/eEqKzvpiQCZIQ79ZqFID6wPzDfC6
-					O7UxoFyRSXCfol+EQBsogFhQrAPwbqphN5skYI2MpKTBmgpLZhr1Nj7/HECIis15QO5nipBhgDKm
-					45G3MIGza8F1Xw==|
-				)
-				(checksum "BB84C0500D2577DF1DB33DC298396385")
-			)
-		)
 	)
 	(symbol "1747981-1"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8989,7 +8984,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "1747981-1"
+		(property "Manufacturer Part Number" "1747981-1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?1747981?1*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9429,7 +9442,7 @@
 	)
 	(symbol "1775838-2"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9491,7 +9504,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "1775838-2"
+		(property "Manufacturer Part Number" "1775838-2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?1775838?2*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10489,7 +10520,7 @@
 	)
 	(symbol "2-6447232-3"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10551,7 +10582,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "2-6447232-3"
+		(property "Manufacturer Part Number" "2-6447232-3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?2?6447232?3*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -11189,7 +11238,7 @@
 	)
 	(symbol "2199230-4"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11251,7 +11300,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "2199230-4"
+		(property "Manufacturer Part Number" "2199230-4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?21992304*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -12519,7 +12586,7 @@
 	)
 	(symbol "2384723-3"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12581,7 +12648,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "2384723-3"
+		(property "Manufacturer Part Number" "2384723-3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "2384723?X*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13219,7 +13304,7 @@
 	)
 	(symbol "2388688-1"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13281,7 +13366,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "2388688-1"
+		(property "Manufacturer Part Number" "2388688-1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?2388688?1*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13919,12 +14022,12 @@
 	)
 	(symbol "282837-2"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "P"
+		(property "Reference" "J"
 			(at -2.54 2.54 0)
 			(effects
 				(font
@@ -13952,7 +14055,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=282837&DocType=Customer+Drawing&DocLang=English"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13962,7 +14065,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TERMINAL BLOCK 3.5MM 2POS PCB"
+		(property "Description" "PCB terminal block, 2 positions, 3.5 mm pitch, through hole"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13972,7 +14075,16 @@
 				(hide yes)
 			)
 		)
-		(property "PACKAGE" "None"
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "282837-2"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13982,43 +14094,21 @@
 				(hide yes)
 			)
 		)
-		(property "PRICE" "0.28 USD"
+		(property "ki_keywords" "connector conn"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "G3"
+		(property "ki_fp_filters" "TE?282837?2*"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "OSTTE020104"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "AVAILABILITY" "Good"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -14075,7 +14165,7 @@
 	)
 	(symbol "5023520200"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14108,7 +14198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5023520200"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14117,12 +14207,31 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "DuraClik wire-to-board header, 2.0 mm pitch, 2 circuits, right angle, SMT"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "5023520200"
+			(at -8.89 1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -14136,13 +14245,21 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "5023520200"
-			(at -8.89 1.27 0)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CONN02?502352?MOL*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -14151,7 +14268,7 @@
 				(start -3.81 -3.81)
 				(end 3.81 3.81)
 				(stroke
-					(width 0.2032)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -14271,7 +14388,7 @@
 	)
 	(symbol "5810124011"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14324,27 +14441,26 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer" "Cinch Connectivity Solutions"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "581-01-24-011"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "26.88mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Cinch"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14360,6 +14476,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CINCH?5810124011*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "5810124011_1_0"
@@ -15388,7 +15522,7 @@
 	)
 	(symbol "629722000214"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15441,7 +15575,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Electronics"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15450,7 +15584,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "629722000214"
+		(property "Manufacturer Part Number" "629722000214"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "WURTH?629722000214*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15836,7 +15988,7 @@
 	)
 	(symbol "6364372-2"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15898,7 +16050,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "6364372-2"
+		(property "Manufacturer Part Number" "6364372-2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?6364372?2*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15912,7 +16082,7 @@
 				(start -5.08 -12.7)
 				(end 5.08 7.62)
 				(stroke
-					(width 0.1524)
+					(width 0.254)
 					(type solid)
 				)
 				(fill
@@ -16032,7 +16202,7 @@
 	)
 	(symbol "6437288-1"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16094,7 +16264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "6437288-1"
+		(property "Manufacturer Part Number" "6437288-1"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16103,7 +16273,16 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "Superseal"
+		(property "ki_keywords" "superseal"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?6437288?1*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16741,7 +16920,7 @@
 	)
 	(symbol "6437288-2"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16794,7 +16973,7 @@
 				(hide yes)
 			)
 		)
-		(property "MF" "TE Connectivity"
+		(property "Manufacturer" "TE Connectivity"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16804,17 +16983,7 @@
 				(hide yes)
 			)
 		)
-		(property "PACKAGE" "None"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "None"
+		(property "Manufacturer Part Number" "6437288-2"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16834,26 +17003,6 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "A1"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "6437288-2"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
 		(property "EU_ROHS_COMPLIANCE" "Compliant"
 			(at 0 0 0)
 			(effects
@@ -16864,13 +17013,21 @@
 				(hide yes)
 			)
 		)
-		(property "AVAILABILITY" "Unavailable"
+		(property "ki_keywords" "connector conn"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?6437288?2*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -17503,7 +17660,7 @@
 	)
 	(symbol "6473418-1"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17536,7 +17693,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-6473418-1.html"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17545,12 +17702,32 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "AMP Superseal 1.0 PCB header, 26 positions, 4 rows, vertical, sealable, keying code 2"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "6473418-1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -17564,123 +17741,21 @@
 				(hide yes)
 			)
 		)
-		(property "MF" "TE Connectivity"
+		(property "ki_keywords" "connector conn"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
-		(property "Description_1" "\nSuperseal 1.0 26way receptacle connector | TE Connectivity 6473418-1\n"
+		(property "ki_fp_filters" "TE?6473418?1*"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "None"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/6473418-1/TE+Connectivity+AMP+Connectors/view-part/?ref=eda"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "MANUFACTURER RECOMMENDATION"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "PARTREV" "A2"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/6473418-1/TE+Connectivity+AMP+Connectors/view-part/?ref=snap"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "6473418-1"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=616451&manufacturer=TE Connectivity&part_name=6473418-1&search_term=6473418-1"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "TE CONNECTIVITY"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -18169,7 +18244,7 @@
 	)
 	(symbol "66200621022"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 			(hide yes)
 		)
 		(exclude_from_sim no)
@@ -18203,7 +18278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/66202421022.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/66200621022.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18214,6 +18289,42 @@
 			)
 		)
 		(property "Description" "Pin Header, Wire-to-Board, 3 mm, 2 Rows, 6 Contacts, Through Hole Right Angle, WR-MPC3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "66200621022"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "66200621022*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18347,7 +18458,7 @@
 	)
 	(symbol "66200821022"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 			(hide yes)
 		)
 		(exclude_from_sim no)
@@ -18381,7 +18492,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/66202421022.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/66200821022.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18392,6 +18503,42 @@
 			)
 		)
 		(property "Description" "Pin Header, Wire-to-Board, 3 mm, 2 Rows, 8 Contacts, Through Hole Right Angle, WR-MPC3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "66200821022"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "66200821022*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18561,7 +18708,7 @@
 	)
 	(symbol "66200821122"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 			(hide yes)
 		)
 		(exclude_from_sim no)
@@ -18606,6 +18753,42 @@
 			)
 		)
 		(property "Description" "Pin Header, Wire-to-Board, 3 mm, 2 Rows, 8 Contacts, Through Hole Straight, WR-MPC3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "66200821122"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "66200821122*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18791,7 +18974,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:GOcontroll Moduline Module Card Edge Connector"
@@ -18803,7 +18985,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18821,12 +19003,30 @@
 				(hide yes)
 			)
 		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "GOcontroll?Moduline?Module?Card?Edge?Connector*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "Card_Edge_Connector_200POS_1_1"
 			(rectangle
 				(start -7.62 63.5)
 				(end 7.62 -63.5)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -20700,7 +20900,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "Debug Connector USB"
+		(property "ki_keywords" "debug usb"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20709,7 +20909,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*TC2030*"
+		(property "ki_fp_filters" "Tag?Connect?TC2030?IDC?FP?2x03?P1.27mm?Vertical*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20743,7 +20943,7 @@
 				(start -5.08 7.62)
 				(end 5.08 -7.62)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -20811,7 +21011,7 @@
 	)
 	(symbol "DF12NB-20DS-0.5V_51_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20862,7 +21062,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "Mar.1.2022"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20872,13 +21072,12 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 0 -0.254 0)
+		(property "Manufacturer Part Number" "DF12NB-20DS-0.5V(51) "
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -20892,17 +21091,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Hirose"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Hirose"
+		(property "ki_keywords" "connector conn df12"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20911,7 +21100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "DF12NB-20DS-0.5V(51) "
+		(property "ki_fp_filters" "HRS?DF12NB?20DS?0.5V?51?*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21311,7 +21500,7 @@
 	)
 	(symbol "DF12NB-40DS-0.5V_51_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21362,7 +21551,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "HRS"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21372,7 +21561,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "HRS"
+		(property "Manufacturer Part Number" "DF12NB-40DS-0.5V(51) "
 			(at 0 0 0)
 			(effects
 				(font
@@ -21381,7 +21570,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "DF12NB-40DS-0.5V(51) "
+		(property "ki_keywords" "df12nb-40ds-0.5v_51_"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21390,7 +21579,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "DF12NB-40DS-0.5V_51_"
+		(property "ki_fp_filters" "HRS?DF12NB?40DS?0.5V?51?*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22150,7 +22339,7 @@
 	)
 	(symbol "DF12NB_5.0_-20DP-0.5V_51_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22201,7 +22390,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "HRS"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22211,7 +22400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "HRS"
+		(property "Manufacturer Part Number" "DF12NB(5.0)-20DP-0.5V(51) "
 			(at 0 0 0)
 			(effects
 				(font
@@ -22220,7 +22409,16 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "DF12NB(5.0)-20DP-0.5V(51) "
+		(property "ki_keywords" "connector conn df12"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HRS?DF12NB?5.0??20DP?0.5V?51?*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22620,7 +22818,7 @@
 	)
 	(symbol "DF12NB_5.0_-40DP-0.5V_51_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22671,7 +22869,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "HRS"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22681,7 +22879,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "HRS"
+		(property "Manufacturer Part Number" "DF12NB(5.0)-40DP-0.5V(51) "
 			(at 0 0 0)
 			(effects
 				(font
@@ -22690,7 +22888,16 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "DF12NB(5.0)-40DP-0.5V(51) "
+		(property "ki_keywords" "connector conn df12"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HRS?DF12NB?5.0??40DP?0.5V?51?*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23450,7 +23657,7 @@
 	)
 	(symbol "DF17_4.0_-40DS-0.5V_57_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23492,7 +23699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Board-to-board receptacle, 40 contacts, 0.5 mm pitch, 4.0 mm stack height, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23501,7 +23708,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Hirose Electric"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23511,13 +23718,30 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer Part Number" "DF17(4.0)-40DS-0.5V(57)"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn df17"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HRS?DF17?4.0??40DS?0.5V?57?*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -24294,7 +24518,7 @@
 	)
 	(symbol "EMIF03-SIM02M8"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24346,66 +24570,36 @@
 				(hide yes)
 			)
 		)
-		(property "MF" "STMicroelectronics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGE" "UFDFN-8 STMicroelectronics"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "PRICE" "None"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "EMIF03-SIM02M8"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "AVAILABILITY" "Unavailable"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
 		(property "Manufacturer" "STMicroelectronics"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "EMIF03-SIM02M8"
+		(property "Manufacturer Part Number" "EMIF03-SIM02M8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn emif03"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SON40P170X150X60?9N*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24595,7 +24789,7 @@
 	)
 	(symbol "F31L-1A7H1-11030"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24628,7 +24822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/ffc_fpc_050mm_f31l.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24638,7 +24832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "L"
+		(property "Description" "FFC/FPC connector, 30 contacts, 0.5 mm pitch, bottom contact, ZIF flip-lock, right angle, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24648,13 +24842,22 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer" "Amphenol ICC"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "F31L-1A7H1-11030"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -24668,13 +24871,21 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Amphenol"
+		(property "ki_keywords" "connector conn f31"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "AMPHENOL?F31L?1A7H1?11030*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -25235,7 +25446,7 @@
 	)
 	(symbol "FH12-30S-0.5SH_55_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25268,7 +25479,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.hirose.com/product/download?type=specSheet&lang=en&num=FH12-30S-0.5SH%2855%29"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25278,7 +25489,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Manufacturer Recommendation"
+		(property "Description" "FFC/FPC connector, 30 contacts, 0.5 mm pitch, bottom contact, right angle, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25288,13 +25499,40 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Hirose"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "FH12-30S-0.5SH(55)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn fh12"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HIROSE?FH12?30S?0.5SH?55?*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -25303,7 +25541,7 @@
 				(start -5.08 -45.72)
 				(end 5.08 40.64)
 				(stroke
-					(width 0.1524)
+					(width 0.254)
 					(type solid)
 				)
 				(fill
@@ -25891,7 +26129,7 @@
 	)
 	(symbol "FH28-60S-0.5SH_05_"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25924,7 +26162,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.hirose.com/product/download?type=specSheet&lang=en&num=FH28-60S-0.5SH%2805%29"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25933,7 +26171,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FFC/FPC connector, 60 contacts, 0.5 mm pitch, right angle, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25942,7 +26180,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "N/A"
+		(property "Manufacturer" "Hirose Electric"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25952,13 +26190,12 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Hirose Electric Co."
+		(property "Manufacturer Part Number" "FH28-60S-0.5SH(05)"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -25972,13 +26209,21 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "ki_keywords" "conn fh28"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HRS?FH28?60S?0.5SH?05?*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -27115,7 +27360,7 @@
 	)
 	(symbol "HSEC8-150-01-X-DV-A"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -27148,7 +27393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/SAMI/SAMI-S-A0000096262/SAMI-S-A0003302050-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0"
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/hsec8_dv.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -27168,13 +27413,22 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Samtec"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "HSEC8-150-01-X-DV-A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -27188,13 +27442,21 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "ki_keywords" "conn hsec8"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?HSEC8?150?01?X?DV?A*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -29015,7 +29277,7 @@
 	)
 	(symbol "HSEC8-150-01-X-RA-XX"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29066,7 +29328,17 @@
 				(hide yes)
 			)
 		)
-		(property "MF" "Samtec"
+		(property "Manufacturer" "Samtec"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "HSEC8-150-01-L-RA-TR"
 			(at 0 0 0)
 			(effects
 				(font
@@ -29086,113 +29358,21 @@
 				(hide yes)
 			)
 		)
-		(property "Package" "None"
+		(property "ki_keywords" "conn hsec8"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
-		(property "Price" "None"
+		(property "ki_fp_filters" "SAMTEC?HSEC8?150?01?X?RA?XX*"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/HSEC8-150-01-L-RA-TR/Samtec/view-part/?ref=eda"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "PARTREV" "Z"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/HSEC8-150-01-L-RA-TR/Samtec/view-part/?ref=snap"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "HSEC8-150-01-L-RA-TR"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=3431284&manufacturer=Samtec&part_name=HSEC8-150-01-L-RA-TR&search_term=hsec8-150-01"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "\n0.80 mm High-Speed Edge Card Connector, Right-Angle\n"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Samtec"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -31026,7 +31206,7 @@
 	)
 	(symbol "HSEC8-160-01-X-RA-XX"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -31059,7 +31239,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/hsec8_ra.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -31078,7 +31258,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "Z"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
@@ -31088,27 +31268,16 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer Part Number" "HSEC8-160-01-X-RA-XX"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "5.20 mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
@@ -31124,6 +31293,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "conn hsec8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?HSEC8?160?01?X?RA?XX*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "HSEC8-160-01-X-RA-XX_1_0"
@@ -33316,7 +33503,7 @@
 	)
 	(symbol "MM60-EZH059-B5-R650"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33339,7 +33526,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "SnapEDA Library:JAE_MM60-EZH059-B5-R650"
+		(property "Footprint" "GOcontroll:JAE_MM60-EZH059-B5-R650"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33349,7 +33536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jae.com/en/connectors/series/detail/product/id=68910"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33359,7 +33546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "3"
+		(property "Description" "Card retention latch for JAE MM60 Mini PCIe card connector, stainless steel, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33369,27 +33556,26 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "JAE"
+		(property "Manufacturer" "JAE Electronics"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "MM60-EZH059-B5-R650"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "7.0 mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33405,6 +33591,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "connector conn mm60"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "JAE?MM60?EZH059?B5?R650*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "MM60-EZH059-B5-R650_0_0"
@@ -33460,7 +33664,7 @@
 	)
 	(symbol "MM70-314B1-2-R300"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33483,7 +33687,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "SnapEDA Library:JAE_MM70-314B1-2-R300"
+		(property "Footprint" "GOcontroll:JAE_MM70-314B1-2-R300"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33493,7 +33697,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/206/JAE_MM70_314B1_2_SJ121699_rev01-3239351.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33503,7 +33707,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1"
+		(property "Description" "MXM 3.0 card edge connector, 314 contacts, 0.5 mm pitch, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33513,7 +33717,7 @@
 				(hide yes)
 			)
 		)
-		(property "SNAPEDA_PN" "MM70-314B1-2-R300"
+		(property "Manufacturer" "JAE Electronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33523,27 +33727,16 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer Part Number" "MM70-314B1-2-R300"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "7.0mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "JAE Electronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -33559,6 +33752,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "conn mm70"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "JAE?MM70?314B1?2?R300*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "MM70-314B1-2-R300_1_0"
@@ -33619,10 +33830,86 @@
 						)
 					)
 				)
-				(number "1_3_5_7_9"
+				(number "1"
 					(effects
 						(font
 							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 58.42 0)
+				(length 5.08)
+				(hide yes)
+				(name "1/3/5/7/9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 58.42 0)
+				(length 5.08)
+				(hide yes)
+				(name "1/3/5/7/9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 58.42 0)
+				(length 5.08)
+				(hide yes)
+				(name "1/3/5/7/9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 58.42 0)
+				(length 5.08)
+				(hide yes)
+				(name "1/3/5/7/9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
@@ -33637,10 +33924,67 @@
 						)
 					)
 				)
-				(number "11_13_15_17"
+				(number "11"
 					(effects
 						(font
 							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 45.72 0)
+				(length 5.08)
+				(hide yes)
+				(name "11/13/15/17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 45.72 0)
+				(length 5.08)
+				(hide yes)
+				(name "11/13/15/17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 45.72 0)
+				(length 5.08)
+				(hide yes)
+				(name "11/13/15/17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
@@ -38444,17 +38788,36 @@
 			(pin passive line
 				(at 17.78 -48.26 180)
 				(length 5.08)
-				(name "278/280"
+				(name "86"
 					(effects
 						(font
 							(size 1.016 1.016)
 						)
 					)
 				)
-				(number "278_280"
+				(number "278"
 					(effects
 						(font
 							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 -48.26 180)
+				(length 5.08)
+				(hide yes)
+				(name "86"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "280"
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
@@ -38464,7 +38827,7 @@
 	)
 	(symbol "NSIM-3-C"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38516,7 +38879,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "1.0"
+		(property "Manufacturer" "Same Sky"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38526,13 +38889,12 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Manufacturer Part Number" "NSIM-3-C"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -38546,17 +38908,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Same Sky"
+		(property "ki_keywords" "conn"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38565,7 +38917,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "NSIM-3-C"
+		(property "ki_fp_filters" "CUI?NSIM?3?C*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38825,7 +39177,7 @@
 	)
 	(symbol "QSH-060-01-X-D-A"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38848,7 +39200,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "SnapEDA Library:SAMTEC_QSH-060-01-X-D-A"
+		(property "Footprint" "GOcontroll:SAMTEC_QSH-060-01-X-D-A"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38858,7 +39210,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/qsh.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38868,7 +39220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "M"
+		(property "Description" "Q Strip high-speed socket, 120 signal contacts + ground plane, 0.5 mm pitch, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38878,27 +39230,26 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Samtec"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "QSH-060-01-X-D-A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "3.327 mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
 			(at 0 0 0)
 			(effects
 				(font
@@ -38914,6 +39265,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?QSH?060?01?X?D?A*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "QSH-060-01-X-D-A_1_0"
@@ -41250,7 +41619,7 @@
 	)
 	(symbol "QTH-060-01-X-D-A"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41283,7 +41652,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/qth.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -41293,7 +41662,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "L"
+		(property "Description" "Q Strip high-speed terminal, 120 signal contacts + ground plane, 0.5 mm pitch, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -41303,27 +41672,26 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Samtec"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "QTH-060-01-X-D-A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "4.347mm"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
 			(at 0 0 0)
 			(effects
 				(font
@@ -41339,6 +41707,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?QTH?060?01?X?D?A*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "QTH-060-01-X-D-A_1_0"
@@ -43731,7 +44117,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LAN Transformer Jack, RJ45, 10/100 BaseT"
+		(property "Description" "RJ45 jack with integrated magnetics, 10/100BASE-T, with LEDs, through hole"
 			(at 0 0 0)
 			(effects
 				(font
@@ -43740,7 +44126,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "lan jack socket transformer"
+		(property "Manufacturer" "Pulse Electronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -43749,7 +44135,25 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "RJ45*Pulse*JXD6?0001NL*"
+		(property "Manufacturer Part Number" "JXR0-0015NLT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "lan socket transformer"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "JXR00015NLT*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45134,12 +45538,31 @@
 					)
 				)
 			)
+			(pin no_connect line
+				(at 0.00 0.00 0)
+				(length 0)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
 	(symbol "SFW15R-1STE1LF"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -45172,7 +45595,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_r.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45182,7 +45605,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "AC"
+		(property "Description" "FFC/FPC connector, 15 contacts, 1.0 mm pitch, bottom contact, ZIF, right angle, SMT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45192,7 +45615,7 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer REcommendation"
+		(property "Manufacturer" "Amphenol ICC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45202,13 +45625,30 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Amphoenol FCI"
+		(property "Manufacturer Part Number" "SFW15R-1STE1LF"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn sfw15"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "AMPHENOL?SFW15R?1STE1LF*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -45535,7 +45975,7 @@
 	)
 	(symbol "SLH-020-1.50-G-D-A"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -45568,7 +46008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://suddendocs.samtec.com/prints/slh-xxx-x.xx-x-d-x-x-xx-mkt.pdf?_gl=1*sfhgv2*_gcl_aw*R0NMLjE3NTAzNDA0MTkuRUFJYUlRb2JDaE1JdjRYSGxNNzlqUU1WUk5BV0JSMXBVQmtORUFBWUFTQUFFZ0lIZFBEX0J3RQ..*_gcl_au*ODM4NzIyMDQzLjE3NDc2NDE2MzM.*_ga*NTQ5ODkzMzU5LjE3NDc2NDE2MzM.*_ga_3KFNZC07WW*czE3NTAzNDA0MTckbzUkZzEkdDE3NTAzNDA4NTMkajYwJGwwJGgw"
+		(property "Datasheet" "https://suddendocs.samtec.com/prints/slh-xxx-x.xx-x-d-x-x-xx-mkt.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45587,7 +46027,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "C"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45597,13 +46037,12 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "SAMTEC"
+		(property "Manufacturer Part Number" "SLH-020-1.50-G-D-A"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -45617,13 +46056,21 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "ki_keywords" "connector conn"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?SLH?020?1.50?G?D?A*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -46364,7 +46811,7 @@
 	)
 	(symbol "TLH-020-0.50-G-D-A-K"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -46397,7 +46844,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://suddendocs.samtec.com/prints/tlh-xxx-x.xx-x-d-x-x-xx-mkt.pdf?_gl=1*ged8bt*_gcl_aw*R0NMLjE3NTAzNDA0MTkuRUFJYUlRb2JDaE1JdjRYSGxNNzlqUU1WUk5BV0JSMXBVQmtORUFBWUFTQUFFZ0lIZFBEX0J3RQ..*_gcl_au*ODM4NzIyMDQzLjE3NDc2NDE2MzM.*_ga*NTQ5ODkzMzU5LjE3NDc2NDE2MzM.*_ga_3KFNZC07WW*czE3NTA0MDI0MzQkbzckZzEkdDE3NTA0MDI2MjYkajEzJGwwJGgw"
+		(property "Datasheet" "https://suddendocs.samtec.com/prints/tlh-xxx-x.xx-x-d-x-x-xx-mkt.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -46416,7 +46863,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "A"
+		(property "Manufacturer" "Samtec"
 			(at 0 0 0)
 			(effects
 				(font
@@ -46426,13 +46873,12 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Samtec"
+		(property "Manufacturer Part Number" "TLH-020-0.50-G-D-A-K"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -46446,13 +46892,21 @@
 				(hide yes)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "ki_keywords" "connector conn"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SAMTEC?TLH?020?0.50?G?D?A?K*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -47193,7 +47647,7 @@
 	)
 	(symbol "USB4515-GF-A_REVA"
 		(pin_names
-			(offset 1.016)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -47226,7 +47680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://gct.co/files/drawings/usb4515.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -47236,13 +47690,32 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Manufacturer Recommendations"
+		(property "Description" "USB Type-C receptacle, USB 2.0, 16 contacts, horizontal, SMT"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "GCT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "USB4515-GF-A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -47256,23 +47729,21 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "GCT"
+		(property "ki_keywords" "connector conn usb4515"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "PARTREV" "A"
+		(property "ki_fp_filters" "GCT?USB4515?GF?A?REVA*"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -47306,9 +47777,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 12.7 7.62 180)
 				(length 5.08)
+				(hide yes)
 				(name "VBUS"
 					(effects
 						(font
@@ -47378,9 +47850,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 12.7 -5.08 180)
 				(length 5.08)
+				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -47414,9 +47887,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 12.7 -10.16 180)
 				(length 5.08)
+				(hide yes)
 				(name "SHIELD"
 					(effects
 						(font
@@ -47432,9 +47906,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 12.7 -10.16 180)
 				(length 5.08)
+				(hide yes)
 				(name "SHIELD"
 					(effects
 						(font
@@ -47450,9 +47925,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 12.7 -10.16 180)
 				(length 5.08)
+				(hide yes)
 				(name "SHIELD"
 					(effects
 						(font
@@ -47520,6 +47996,24 @@
 			(hide yes)
 			(effects
 				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?9?6437287?8*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "9-6437287-8_0_1"
@@ -47949,6 +48443,24 @@
 				(font (size 1.27 1.27))
 			)
 		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?9?6437287?9*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "9-6437287-9_0_1"
 			(rectangle
 				(start -7.62 35.56)
@@ -48374,6 +48886,24 @@
 			(hide yes)
 			(effects
 				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?2?6437285?8*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "2-6437285-8_0_1"
@@ -48803,6 +49333,24 @@
 				(font (size 1.27 1.27))
 			)
 		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?6473423?1*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "6473423-1_0_1"
 			(rectangle
 				(start -7.62 35.56)
@@ -49228,6 +49776,24 @@
 			(hide yes)
 			(effects
 				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TE?6473423?2*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "6473423-2_0_1"
@@ -49660,11 +50226,20 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "ki_keywords" "M.2 NGFF Key B WWAN socket"
+		(property "ki_keywords" "m.2 ngff"
 			(at 0 0 0)
 			(hide yes)
 			(effects
 				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_fp_filters" "TE?2199230?3*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "2199230-3_1_1"
@@ -50645,7 +51220,7 @@
 	)
 	(symbol "788000001"
 		(pin_names
-			(offset 0.254)
+			(offset 0.508)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -50654,7 +51229,7 @@
 			(at -1.27 11.43 0)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -50662,7 +51237,7 @@
 			(at 0 0 0)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -50704,7 +51279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Number" "78800-0001"
+		(property "Manufacturer Part Number" "78800-0001"
 			(at 0 0 0)
 			(effects
 				(font
@@ -50730,7 +51305,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "CON01182_MOL"
+		(property "ki_fp_filters" "CON01182?MOL*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -51479,6 +52054,1449 @@
 					)
 				)
 				(number "C7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FC68131"
+		(pin_names
+			(offset 0.508)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.08 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "FC68131"
+			(at -5.08 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "GOcontroll:CLIFF_FC68131"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.cliffuk.co.uk/products/jacksockets/JYO39.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "3.5 mm stereo audio jack, 3 pole, unswitched, right angle, through hole (Cliff JY039-3P)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Cliff Electronic Components"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "FC68131"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "6.00 mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CLIFF?FC68131*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "FC68131_0_0"
+			(polyline
+				(pts
+					(xy -5.715 -1.905) (xy -5.08 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.715 -6.35) (xy -5.715 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -5.08 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -1.905) (xy -4.445 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.445 -1.905) (xy -4.445 -6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.445 -6.35) (xy -5.715 -6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -3.175) (xy -2.54 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -2.54) (xy -1.905 -3.175)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -4.445) (xy 0 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -5.08) (xy 0.635 -4.445)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy -5.08 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -2.54) (xy -1.27 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -5.08) (xy 1.27 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FC68133"
+		(pin_names
+			(offset 0.508)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -7.62 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "FC68133"
+			(at -7.62 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "GOcontroll:CLIFF_FC68133"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.cliffuk.co.uk/products/jacksockets/JYO39.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "3.5 mm stereo audio jack, switched, 5 pin, right angle, through hole (Cliff JY039-5P)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Cliff Electronic Components"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "FC68133"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.2 mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CLIFF?FC68133*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "FC68133_0_0"
+			(rectangle
+				(start -7.62 -7.62)
+				(end 7.62 7.62)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.096 1.27) (xy -5.08 1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.096 -4.191) (xy -6.096 1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy -5.08 1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 1.27) (xy -4.064 1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.064 1.27) (xy -4.064 -4.191)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.064 -4.191) (xy -6.096 -4.191)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 1.27) (xy -3.302 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.762 2.54) (xy -2.032 1.27)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -3.81) (xy -1.27 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -5.08) (xy 0 -3.81)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 2.54) (xy -0.762 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 2.54) (xy 4.1402 1.27) (xy 3.5052 1.27) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 0) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -5.08) (xy 1.27 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -5.08) (xy 3.81 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -5.08) (xy 3.5052 -3.81) (xy 4.1402 -3.81) (xy 3.81 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 2.54) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 0) (xy 3.81 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -2.54) (xy 3.81 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 7.62 -5.08) (xy 3.81 -5.08)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 12.7 5.08 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 2.54 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 0 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -2.54 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -5.08 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SIM8066-6-1-14-01-A_REVA"
+		(pin_names
+			(offset 0.508)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.08 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SIM8066-6-1-14-01-A_REVA"
+			(at -5.08 -22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "GOcontroll:GCT_SIM8066-6-1-14-01-A_REVA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://gct.co/files/specs/sim8066-spec.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Nano SIM Card Connector, Push-Push Type, SMT, 6Pin, 1.44mm Profile"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "GCT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "SIM8066-6-1-14-01-A_REVA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.44mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn sim8066"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "GCT?SIM8066?6?1?14?01?A?REVA*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SIM8066-6-1-14-01-A_REVA_0_0"
+			(rectangle
+				(start -5.08 -20.32)
+				(end 5.08 10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -10.16 7.62 0)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 5.08 0)
+				(length 5.08)
+				(name "RST"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input clock
+				(at -10.16 2.54 0)
+				(length 5.08)
+				(name "CLK"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -2.54 0)
+				(length 5.08)
+				(name "GND__1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -5.08 0)
+				(length 5.08)
+				(name "GND__2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -7.62 0)
+				(length 5.08)
+				(name "GND__3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -10.16 0)
+				(length 5.08)
+				(name "GND__4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -12.7 0)
+				(length 5.08)
+				(name "VPP"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -10.16 -15.24 0)
+				(length 5.08)
+				(name "I/O"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -10.16 -17.78 0)
+				(length 5.08)
+				(name "CD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "CD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TC2030-IDC-NL"
+		(pin_names
+			(offset 0.508)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.08 12.7254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "TC2030-IDC-NL"
+			(at -5.08 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "GOcontroll:TAG_TC2030-IDC-NL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "Tag-Connect TC2030 6-pin plug-of-nails programming connector, no legs"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Tag-Connect"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "TC2030-IDC-NL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "conn"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TAG?TC2030?IDC?NL*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TC2030-IDC-NL_0_0"
+			(rectangle
+				(start -5.08 -7.62)
+				(end 5.08 10.16)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -7.62 7.62 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 5.08 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -5.08 0)
+				(length 2.54)
+				(name "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "S7061-42R"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 16.51 7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "S7061-42R"
+			(at 16.51 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "GOcontroll:S706142R"
+			(at 16.51 -94.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://content.harwin.com/asset/c441b66f-f902-4262-a9aa-788d9013de1d/DRG-02320-Technical-Drawing-Datasheet-S7061R-pdf.pdf"
+			(at 16.51 -194.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "EMC spring contact, C-type, 5.6 mm free height, gold flash, SMT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 16.51 -494.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "S7061-42R"
+			(at 16.51 -594.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector conn s7061"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "S706142R*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "S7061-42R_1_1"
+			(rectangle
+				(start 5.08 2.54)
+				(end 15.24 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at 0 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)

@@ -17,8 +17,8 @@
   (pad 7 smd roundrect (roundrect_rratio 0.04) (at 0.985 -0.25) (size 0.76 0.28) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
   (pad 8 smd roundrect (roundrect_rratio 0.04) (at 0.985 -0.75) (size 0.76 0.28) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
   (pad 9 smd rect (at 0.0 0.0) (size 0.9 1.6) (layers F.Cu F.Mask) (solder_mask_margin 0.102))
-  (pad 10 thru_hole circle (at 0.0 -0.55) (size 0.4 0.4) (drill 0.2) (layers *.Cu))
-  (pad 11 thru_hole circle (at 0.0 0.55) (size 0.4 0.4) (drill 0.2) (layers *.Cu))
+  (pad "9" thru_hole circle (at 0.0 -0.55) (size 0.4 0.4) (drill 0.2) (layers *.Cu))
+  (pad "9" thru_hole circle (at 0.0 0.55) (size 0.4 0.4) (drill 0.2) (layers *.Cu))
   (fp_poly
     (pts
       (xy -0.284 -0.506)

@@ -278,7 +278,7 @@
 		(layers "F.Cu" "F.Paste")
 		(uuid "91270c26-6ca9-4475-bae9-1844f0c4af7b")
 	)
-	(pad "6" smd custom
+	(pad "5" smd custom
 		(at 2.25 0.635)
 		(size 1.9 0.7)
 		(layers "F.Cu" "F.Paste")
@@ -305,7 +305,7 @@
 		(layers "F.Cu" "F.Paste")
 		(uuid "846be5e3-a825-44ee-82a0-db9a51a7a26f")
 	)
-	(pad "8" smd custom
+	(pad "7" smd custom
 		(at 2.25 -1.905)
 		(size 1.9 0.7)
 		(layers "F.Cu" "F.Paste")

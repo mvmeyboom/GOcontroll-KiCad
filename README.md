@@ -5,7 +5,7 @@ Symbols, footprints, 3D models, design blocks and the drawing sheet used for GOc
 
 | Folder | Contents | Path variable |
 |---|---|---|
-| `symbols/` | Symbol libraries: `GOcontroll`, `GO_Capacitors`, `GO_Connectors`, `GO_Inductors`, `GO_Resistors`, `GO_Transformers` | `GOCONTROLL_SYMBOL_DIR` |
+| `symbols/` | Symbol libraries `GO_<category>`, see [Symbol libraries](#symbol-libraries) | `GOCONTROLL_SYMBOL_DIR` |
 | `footprints/` | Footprint library `GOcontroll.pretty` | `GOCONTROLL_FOOTPRINT_DIR` |
 | `3dmodels/` | STEP / WRL models used by the footprints | `GOCONTROLL_3DMODEL_DIR` |
 | `design_blocks/` | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
@@ -26,7 +26,8 @@ can be cloned anywhere.
 
 The script sets the five `GOCONTROLL_*` path variables to the folders of this clone and adds every
 library found in `symbols/`, `footprints/` and `design_blocks/` to the global library tables. It
-only adds or updates GOcontroll entries, keeps a backup of every file it changes
+only adds or updates GOcontroll entries, removes entries for GOcontroll libraries that no longer
+exist (such as the former `GOcontroll` symbol library), keeps a backup of every file it changes
 (`*.gocontroll-backup`) and can be run again at any time, for example after moving the clone or
 after a new library file was added.
 
@@ -57,6 +58,33 @@ If you prefer to do it by hand:
 
 After adding, replace the absolute folder in each library path with the matching `${GOCONTROLL_…}`
 variable so the tables keep working when the clone moves.
+
+## Symbol libraries
+
+Symbols are grouped per category. There is no general `GOcontroll` symbol library any more; the
+footprints stay in the single `GOcontroll` footprint library.
+
+| Library | Contents |
+|---|---|
+| `GO_Audio` | Audio amplifiers, speaker |
+| `GO_Capacitors` | Capacitors, supercapacitor |
+| `GO_Connectors` | Connectors, SIM holder, Tag-Connect, EMC spring contact |
+| `GO_Crystals` | Crystals and oscillators |
+| `GO_Diodes` | TVS and ESD protection diodes |
+| `GO_Drivers` | LED drivers, motor driver, gate driver |
+| `GO_Inductors` | Inductors and ferrite beads |
+| `GO_Interface` | CAN, USB hubs, Ethernet PHY, display bridges, level translators, isolators |
+| `GO_MCU` | Microcontrollers (S32K, SPC58) |
+| `GO_Misc` | Test point, tactile switch, RGB LED |
+| `GO_Modules` | OSM, ESP32, LTE and Bluetooth modules, Raspberry Pi Zero |
+| `GO_Power` | Regulators, buck / buck-boost converters, ideal diodes, eFuses, load switches, chargers, references, AC/DC module |
+| `GO_Resistors` | Resistors and resistor networks |
+| `GO_Sensors` | IMU, temperature sensor, current monitors, ADCs |
+| `GO_Transformers` | Transformers |
+| `GO_Transistors` | MOSFETs |
+
+A new part goes into the library of its category; add a new `GO_<category>.kicad_sym` only when
+none fits, and run the setup script again so it is registered.
 
 ## Design blocks
 

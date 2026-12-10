@@ -516,7 +516,7 @@
 		(layers "F.Cu")
 		(uuid "ae423f46-1f2e-46e9-91d2-9a481cf2f083")
 	)
-	(pad "10" thru_hole circle
+	(pad "9" thru_hole circle
 		(at -0.65 -1.95)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -525,7 +525,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "eba1e5f6-e8ca-4ad2-8da1-29bfbb68f899")
 	)
-	(pad "11" thru_hole circle
+	(pad "9" thru_hole circle
 		(at 0.65 -1.95)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -534,7 +534,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "7dc18172-378b-43be-8854-faadb3e65e85")
 	)
-	(pad "12" thru_hole circle
+	(pad "9" thru_hole circle
 		(at -0.65 -0.65)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -543,7 +543,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "a3c69e06-b507-45a1-8898-d748ef1fd156")
 	)
-	(pad "13" thru_hole circle
+	(pad "9" thru_hole circle
 		(at 0.65 -0.65)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -552,7 +552,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "f940ba85-8da2-4353-a7a8-077a960da0eb")
 	)
-	(pad "14" thru_hole circle
+	(pad "9" thru_hole circle
 		(at -0.65 0.65)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -561,7 +561,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "1d533659-4220-4203-8e94-dfb1cda44571")
 	)
-	(pad "15" thru_hole circle
+	(pad "9" thru_hole circle
 		(at 0.65 0.65)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -570,7 +570,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "d8c5371a-35a8-47bc-9144-65d64688e114")
 	)
-	(pad "16" thru_hole circle
+	(pad "9" thru_hole circle
 		(at -0.65 1.95)
 		(size 0.3 0.3)
 		(drill 0.2)
@@ -579,7 +579,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "51aeec8f-60be-4f11-b729-2068662bc4ed")
 	)
-	(pad "17" thru_hole circle
+	(pad "9" thru_hole circle
 		(at 0.65 1.95)
 		(size 0.3 0.3)
 		(drill 0.2)

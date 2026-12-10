@@ -575,7 +575,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "e0ba1e9c-3428-44ac-85a7-bdf20c63ba70")
 	)
-	(pad "32" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0 -1.71)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -583,7 +583,7 @@
 		(remove_unused_layers no)
 		(uuid "5625f6e0-3033-4edf-804a-4385505d1223")
 	)
-	(pad "33" thru_hole circle
+	(pad "31" thru_hole circle
 		(at -0.65 -1.14)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -591,7 +591,7 @@
 		(remove_unused_layers no)
 		(uuid "a62a6b88-7207-41cd-9de7-a438bbe8c330")
 	)
-	(pad "34" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0.65 -1.14)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -599,7 +599,7 @@
 		(remove_unused_layers no)
 		(uuid "53277ce4-6955-454d-9b80-3526540d95a9")
 	)
-	(pad "35" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0 -0.57)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -607,7 +607,7 @@
 		(remove_unused_layers no)
 		(uuid "845e810c-b106-4006-9edf-3dd06ec107af")
 	)
-	(pad "36" thru_hole circle
+	(pad "31" thru_hole circle
 		(at -0.65 0)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -615,7 +615,7 @@
 		(remove_unused_layers no)
 		(uuid "a8329bce-ce65-42ef-8d4c-ac063ab8ad75")
 	)
-	(pad "37" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0.65 0)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -623,7 +623,7 @@
 		(remove_unused_layers no)
 		(uuid "933f6fad-743a-4105-9dfc-6702bf917fe5")
 	)
-	(pad "38" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0 0.57)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -631,7 +631,7 @@
 		(remove_unused_layers no)
 		(uuid "aadd5140-c666-41a6-a9e5-fce7ebaac2a9")
 	)
-	(pad "39" thru_hole circle
+	(pad "31" thru_hole circle
 		(at -0.65 1.14)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -639,7 +639,7 @@
 		(remove_unused_layers no)
 		(uuid "91ba7fd8-ac2f-42ec-9c04-7ff09a183363")
 	)
-	(pad "40" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0.65 1.14)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -647,7 +647,7 @@
 		(remove_unused_layers no)
 		(uuid "6e482e7a-9bf7-482f-9e04-5d1049b10d84")
 	)
-	(pad "41" thru_hole circle
+	(pad "31" thru_hole circle
 		(at 0 1.71)
 		(size 0.4 0.4)
 		(drill 0.2)

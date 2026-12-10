@@ -339,7 +339,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "e03c671e-5f5a-4618-b738-83f4f32f343e")
 	)
-	(pad "14" thru_hole circle
+	(pad "13" thru_hole circle
 		(at 0 -1)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -347,7 +347,7 @@
 		(remove_unused_layers no)
 		(uuid "9bb5f4d2-ec72-4573-b29d-0eb50a37bdb2")
 	)
-	(pad "15" thru_hole circle
+	(pad "13" thru_hole circle
 		(at 0 0)
 		(size 0.4 0.4)
 		(drill 0.2)
@@ -355,7 +355,7 @@
 		(remove_unused_layers no)
 		(uuid "af9f4ebf-5688-4ed5-a205-cfd97dd51295")
 	)
-	(pad "16" thru_hole circle
+	(pad "13" thru_hole circle
 		(at 0 1)
 		(size 0.4 0.4)
 		(drill 0.2)

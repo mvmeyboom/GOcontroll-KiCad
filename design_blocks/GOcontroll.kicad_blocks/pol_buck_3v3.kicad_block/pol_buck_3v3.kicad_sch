@@ -464,7 +464,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GOcontroll:TPS62903QRYTRQ1"
+		(symbol "GO_Power:TPS62903QRYTRQ1"
 			(pin_names (offset 1.016))
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1547,7 +1547,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GOcontroll:TPS62903QRYTRQ1")
+		(lib_id "GO_Power:TPS62903QRYTRQ1")
 		(at 172.72 45.72 0)
 		(unit 1)
 		(body_style 1)

@@ -21,7 +21,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490100110A"
@@ -53,8 +52,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490100110A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -85,16 +94,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490100110A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -183,16 +182,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -202,7 +191,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -211,7 +200,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490100110A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490100110A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -225,11 +214,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -291,6 +280,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -309,6 +299,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -435,6 +426,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -453,6 +445,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -544,7 +537,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490100111A"
@@ -576,8 +568,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490100111A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -608,16 +610,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490100111A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -706,16 +698,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -725,7 +707,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -734,7 +716,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490100111A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490100111A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -748,11 +730,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -814,6 +796,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -832,6 +815,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -958,6 +942,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -976,6 +961,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -1067,7 +1053,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749010012A"
@@ -1099,8 +1084,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749010012A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1131,16 +1126,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749010012A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1229,16 +1214,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -1248,7 +1223,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1257,7 +1232,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749010012A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749010012A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1271,11 +1246,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1337,6 +1312,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -1355,6 +1331,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -1481,6 +1458,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -1499,6 +1477,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -1590,7 +1569,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490100161A"
@@ -1622,8 +1600,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490100161A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1654,16 +1642,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490100161A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1752,16 +1730,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -1771,7 +1739,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1780,7 +1748,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490100161A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490100161A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1794,11 +1762,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -1860,6 +1828,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -1878,6 +1847,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -2004,6 +1974,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -2022,6 +1993,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -2113,7 +2085,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490120110"
@@ -2145,8 +2116,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490120110"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2177,16 +2158,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490120110"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2275,16 +2246,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -2294,7 +2255,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2303,7 +2264,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490120110*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490120110*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2317,11 +2278,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2383,6 +2344,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -2401,6 +2363,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -2527,6 +2490,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -2545,6 +2509,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -2636,7 +2601,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749013011A"
@@ -2668,8 +2632,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749013011A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2700,16 +2674,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749013011A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2798,16 +2762,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -2817,7 +2771,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2826,7 +2780,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749013011A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749013011A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2840,11 +2794,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -2906,6 +2860,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -2924,6 +2879,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -3050,6 +3006,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -3068,6 +3025,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -3159,7 +3117,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140117C"
@@ -3191,8 +3148,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140117C"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3223,16 +3190,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140117C"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3321,16 +3278,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -3340,7 +3287,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3349,7 +3296,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140117C*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140117C*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3363,11 +3310,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -3429,6 +3376,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -3447,6 +3395,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -3573,6 +3522,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -3591,6 +3541,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -3682,7 +3633,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140122B"
@@ -3714,8 +3664,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140122B"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3746,16 +3706,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140122B"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3844,16 +3794,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_12pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -3863,7 +3803,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3872,7 +3812,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140122B*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140122B*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3886,11 +3826,11 @@
 				(start -6.35 8.89)
 				(end 6.35 -8.89)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4133,7 +4073,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140123"
@@ -4165,8 +4104,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140123"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4197,16 +4146,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140123"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4295,16 +4234,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -4314,7 +4243,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4323,7 +4252,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140123*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140123*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4337,11 +4266,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -4403,6 +4332,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -4421,6 +4351,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -4547,6 +4478,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -4565,6 +4497,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -4656,7 +4589,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140123B"
@@ -4688,8 +4620,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140123B"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4720,16 +4662,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140123B"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4818,16 +4750,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_12pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -4837,7 +4759,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4846,7 +4768,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140123B*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140123B*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4860,11 +4782,11 @@
 				(start -6.35 8.89)
 				(end 6.35 -8.89)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5107,7 +5029,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140124"
@@ -5139,8 +5060,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140124"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5171,16 +5102,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140124"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5269,16 +5190,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_12pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -5288,7 +5199,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5297,7 +5208,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140124*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140124*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5311,11 +5222,11 @@
 				(start -6.35 8.89)
 				(end 6.35 -8.89)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5558,7 +5469,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140125"
@@ -5590,8 +5500,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140125"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5622,16 +5542,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140125"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5720,16 +5630,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -5739,7 +5639,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5748,7 +5648,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140125*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140125*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5762,11 +5662,11 @@
 				(start -6.35 10.16)
 				(end 6.35 -10.16)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -5826,8 +5726,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -2.54 0)
+				(length 0)
 				(hide yes)
 				(name "NC1"
 					(effects
@@ -5845,8 +5745,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -5.08 0)
+				(length 0)
 				(hide yes)
 				(name "NC2"
 					(effects
@@ -5864,8 +5764,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -7.62 0)
+				(length 0)
 				(hide yes)
 				(name "NC3"
 					(effects
@@ -5883,8 +5783,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -10.16 0)
+				(length 0)
 				(hide yes)
 				(name "NC4"
 					(effects
@@ -5902,8 +5802,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -12.7 0)
+				(length 0)
 				(hide yes)
 				(name "NC5"
 					(effects
@@ -5921,8 +5821,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -15.24 0)
+				(length 0)
+				(hide yes)
 				(name "NC6"
 					(effects
 						(font
@@ -6047,8 +5948,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -17.78 180)
+				(length 0)
 				(hide yes)
 				(name "NC7"
 					(effects
@@ -6066,8 +5967,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -20.32 180)
+				(length 0)
 				(hide yes)
 				(name "NC8"
 					(effects
@@ -6085,8 +5986,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -22.86 180)
+				(length 0)
 				(hide yes)
 				(name "NC9"
 					(effects
@@ -6104,8 +6005,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -25.4 180)
+				(length 0)
 				(hide yes)
 				(name "NC10"
 					(effects
@@ -6123,8 +6024,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -27.94 180)
+				(length 0)
 				(hide yes)
 				(name "NC11"
 					(effects
@@ -6142,8 +6043,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -30.48 180)
+				(length 0)
+				(hide yes)
 				(name "NC12"
 					(effects
 						(font
@@ -6235,7 +6137,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140140"
@@ -6267,8 +6168,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140140"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6299,16 +6210,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140140"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6397,16 +6298,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_16pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -6416,7 +6307,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6425,7 +6316,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140140*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140140*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6439,11 +6330,11 @@
 				(start -6.35 11.43)
 				(end 6.35 -11.43)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -6505,6 +6396,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -6523,6 +6415,7 @@
 			(pin no_connect line
 				(at -11.43 -1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -6649,6 +6542,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -6667,6 +6561,7 @@
 			(pin no_connect line
 				(at 11.43 -1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -6758,7 +6653,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140141"
@@ -6790,8 +6684,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140141"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6822,16 +6726,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140141"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6920,16 +6814,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_12pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -6939,7 +6823,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6948,7 +6832,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140141*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140141*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6962,11 +6846,11 @@
 				(start -6.35 8.89)
 				(end 6.35 -8.89)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7209,7 +7093,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490140142"
@@ -7241,8 +7124,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490140142"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7273,16 +7166,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490140142"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7371,16 +7254,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -7390,7 +7263,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7399,7 +7272,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490140142*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490140142*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -7413,11 +7286,11 @@
 				(start -6.35 10.16)
 				(end 6.35 -10.16)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -7477,8 +7350,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -2.54 0)
+				(length 0)
 				(hide yes)
 				(name "NC1"
 					(effects
@@ -7496,8 +7369,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -5.08 0)
+				(length 0)
 				(hide yes)
 				(name "NC2"
 					(effects
@@ -7515,8 +7388,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -7.62 0)
+				(length 0)
 				(hide yes)
 				(name "NC3"
 					(effects
@@ -7534,8 +7407,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -10.16 0)
+				(length 0)
 				(hide yes)
 				(name "NC4"
 					(effects
@@ -7553,8 +7426,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -12.7 0)
+				(length 0)
 				(hide yes)
 				(name "NC5"
 					(effects
@@ -7572,8 +7445,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 0 0)
-				(length 5.08)
+				(at -3.81 -15.24 0)
+				(length 0)
+				(hide yes)
 				(name "NC6"
 					(effects
 						(font
@@ -7698,8 +7572,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -17.78 180)
+				(length 0)
 				(hide yes)
 				(name "NC7"
 					(effects
@@ -7717,8 +7591,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -20.32 180)
+				(length 0)
 				(hide yes)
 				(name "NC8"
 					(effects
@@ -7736,8 +7610,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -22.86 180)
+				(length 0)
 				(hide yes)
 				(name "NC9"
 					(effects
@@ -7755,8 +7629,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -25.4 180)
+				(length 0)
 				(hide yes)
 				(name "NC10"
 					(effects
@@ -7774,8 +7648,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -27.94 180)
+				(length 0)
 				(hide yes)
 				(name "NC11"
 					(effects
@@ -7793,8 +7667,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 0 180)
-				(length 5.08)
+				(at -3.81 -30.48 180)
+				(length 0)
+				(hide yes)
 				(name "NC12"
 					(effects
 						(font
@@ -7886,7 +7761,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020010A"
@@ -7918,8 +7792,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020010A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7950,16 +7834,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020010A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8048,16 +7922,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -8067,7 +7931,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8076,7 +7940,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020010A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020010A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8090,11 +7954,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -8553,7 +8417,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020011A"
@@ -8585,8 +8448,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020011A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8617,16 +8490,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020011A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8715,16 +8578,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -8734,7 +8587,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8743,7 +8596,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020011A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020011A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8757,11 +8610,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -9220,7 +9073,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490200133"
@@ -9252,8 +9104,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490200133"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9284,16 +9146,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490200133"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9392,7 +9244,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9401,7 +9253,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490200133*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490200133*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -9939,7 +9791,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020015"
@@ -9971,8 +9822,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020015"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10003,16 +9864,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020015"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10111,7 +9962,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10120,7 +9971,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020015*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020015*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10658,7 +10509,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020020A"
@@ -10690,8 +10540,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020020A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10722,16 +10582,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020020A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10830,7 +10680,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -10839,7 +10689,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020020A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020020A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -11785,7 +11635,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020022A"
@@ -11817,8 +11666,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020022A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11849,16 +11708,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020022A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11947,16 +11796,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_8CHAN_50pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -11966,7 +11805,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -11975,7 +11814,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020022A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020022A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -11989,11 +11828,11 @@
 				(start -6.35 33.02)
 				(end 6.35 -33.02)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -12217,6 +12056,7 @@
 			(pin no_connect line
 				(at -11.43 0 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -12667,6 +12507,7 @@
 			(pin no_connect line
 				(at 11.43 0 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -12920,7 +12761,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020023A"
@@ -12952,8 +12792,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020023A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12984,16 +12834,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020023A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13082,16 +12922,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -13101,7 +12931,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13110,7 +12940,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020023A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020023A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13124,11 +12954,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -13587,7 +13417,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020100A"
@@ -13619,8 +13448,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020100A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13651,16 +13490,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020100A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13749,16 +13578,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_2CHAN_12pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -13768,7 +13587,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13777,7 +13596,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020100A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020100A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13791,11 +13610,11 @@
 				(start -6.35 8.89)
 				(end 6.35 -8.89)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -14038,7 +13857,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020111A"
@@ -14070,8 +13888,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020111A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14102,16 +13930,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020111A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14200,16 +14018,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -14219,7 +14027,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14228,7 +14036,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020111A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020111A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14242,11 +14050,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -14705,7 +14513,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749020112B"
@@ -14737,8 +14544,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749020112B"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14769,16 +14586,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749020112B"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14867,16 +14674,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -14886,7 +14683,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14895,7 +14692,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749020112B*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749020112B*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14909,11 +14706,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -15372,7 +15169,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220115"
@@ -15404,8 +15200,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220115"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15436,16 +15242,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220115"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15534,16 +15330,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -15553,7 +15339,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15562,7 +15348,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220115*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220115*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15576,11 +15362,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -16039,7 +15825,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220120"
@@ -16071,8 +15856,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220120"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16103,16 +15898,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220120"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16201,16 +15986,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -16220,7 +15995,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16229,7 +16004,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220120*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220120*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16243,11 +16018,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -16706,7 +16481,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220121"
@@ -16738,8 +16512,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220121"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16770,16 +16554,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220121"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16868,16 +16642,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -16887,7 +16651,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16896,7 +16660,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220121*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220121*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16910,11 +16674,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -17373,7 +17137,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220122"
@@ -17405,8 +17168,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220122"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17437,16 +17210,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220122"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17535,16 +17298,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -17554,7 +17307,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17563,7 +17316,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220122*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220122*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17577,11 +17330,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -18040,7 +17793,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220123"
@@ -18072,8 +17824,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220123"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18104,16 +17866,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220123"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18202,16 +17954,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -18221,7 +17963,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18230,7 +17972,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220123*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220123*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18244,11 +17986,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -18707,7 +18449,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490220125"
@@ -18739,8 +18480,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490220125"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18771,16 +18522,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490220125"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18879,7 +18620,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18888,7 +18629,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490220125*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490220125*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19426,7 +19167,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749022016"
@@ -19458,8 +19198,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749022016"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19490,16 +19240,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749022016"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19598,7 +19338,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19607,7 +19347,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749022016*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749022016*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20145,7 +19885,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749023010A"
@@ -20177,8 +19916,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749023010A"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20209,16 +19958,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749023010A"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20307,16 +20046,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -20326,7 +20055,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20335,7 +20064,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749023010A*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749023010A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20349,11 +20078,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -20812,7 +20541,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749023113C"
@@ -20844,8 +20572,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749023113C"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20876,16 +20614,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749023113C"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20974,16 +20702,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -20993,7 +20711,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21002,7 +20720,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749023113C*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749023113C*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21016,11 +20734,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -21479,7 +21197,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490240120"
@@ -21511,8 +21228,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490240120"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21543,16 +21270,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490240120"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21641,16 +21358,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_40pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -21660,7 +21367,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21669,7 +21376,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490240120*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490240120*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21683,11 +21390,11 @@
 				(start -6.35 21.59)
 				(end 6.35 -21.59)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -21749,6 +21456,7 @@
 			(pin no_connect line
 				(at -11.43 11.43 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -21821,6 +21529,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -21893,6 +21602,7 @@
 			(pin no_connect line
 				(at -11.43 -8.89 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -21965,6 +21675,7 @@
 			(pin no_connect line
 				(at -11.43 -19.05 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -22037,6 +21748,7 @@
 			(pin no_connect line
 				(at 11.43 11.43 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC8"
 					(effects
 						(font
@@ -22109,6 +21821,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC7"
 					(effects
 						(font
@@ -22181,6 +21894,7 @@
 			(pin no_connect line
 				(at 11.43 -8.89 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC6"
 					(effects
 						(font
@@ -22253,6 +21967,7 @@
 			(pin no_connect line
 				(at 11.43 -19.05 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC5"
 					(effects
 						(font
@@ -22290,7 +22005,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490240121"
@@ -22322,8 +22036,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490240121"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22354,16 +22078,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490240121"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22452,16 +22166,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_48pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -22471,7 +22175,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22480,7 +22184,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490240121*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490240121*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22494,11 +22198,11 @@
 				(start -6.35 21.59)
 				(end 6.35 -21.59)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -22558,8 +22262,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -2.54 0)
+				(length 0)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -22576,8 +22281,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -5.08 0)
+				(length 0)
 				(hide yes)
 				(name "NC2"
 					(effects
@@ -22595,8 +22300,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -7.62 0)
+				(length 0)
 				(hide yes)
 				(name "NC3"
 					(effects
@@ -22668,8 +22373,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -10.16 0)
+				(length 0)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -22686,8 +22392,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -12.7 0)
+				(length 0)
 				(hide yes)
 				(name "NC5"
 					(effects
@@ -22705,8 +22411,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -15.24 0)
+				(length 0)
 				(hide yes)
 				(name "NC6"
 					(effects
@@ -22778,8 +22484,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -17.78 0)
+				(length 0)
+				(hide yes)
 				(name "NC7"
 					(effects
 						(font
@@ -22796,8 +22503,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -20.32 0)
+				(length 0)
 				(hide yes)
 				(name "NC8"
 					(effects
@@ -22815,8 +22522,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -22.86 0)
+				(length 0)
 				(hide yes)
 				(name "NC9"
 					(effects
@@ -22888,8 +22595,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -25.4 0)
+				(length 0)
+				(hide yes)
 				(name "NC10"
 					(effects
 						(font
@@ -22906,8 +22614,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -27.94 0)
+				(length 0)
 				(hide yes)
 				(name "NC11"
 					(effects
@@ -22925,8 +22633,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -30.48 0)
+				(length 0)
 				(hide yes)
 				(name "NC12"
 					(effects
@@ -22998,8 +22706,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -33.02 180)
+				(length 0)
+				(hide yes)
 				(name "NC22"
 					(effects
 						(font
@@ -23016,8 +22725,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -35.56 180)
+				(length 0)
 				(hide yes)
 				(name "NC23"
 					(effects
@@ -23035,8 +22744,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -38.1 180)
+				(length 0)
 				(hide yes)
 				(name "NC24"
 					(effects
@@ -23108,8 +22817,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -40.64 180)
+				(length 0)
+				(hide yes)
 				(name "NC19"
 					(effects
 						(font
@@ -23126,8 +22836,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -43.18 180)
+				(length 0)
 				(hide yes)
 				(name "NC20"
 					(effects
@@ -23145,8 +22855,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -45.72 180)
+				(length 0)
 				(hide yes)
 				(name "NC21"
 					(effects
@@ -23218,8 +22928,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -48.26 180)
+				(length 0)
+				(hide yes)
 				(name "NC16"
 					(effects
 						(font
@@ -23236,8 +22947,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -50.8 180)
+				(length 0)
 				(hide yes)
 				(name "NC17"
 					(effects
@@ -23255,8 +22966,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -53.34 180)
+				(length 0)
 				(hide yes)
 				(name "NC18"
 					(effects
@@ -23328,8 +23039,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -55.88 180)
+				(length 0)
+				(hide yes)
 				(name "NC13"
 					(effects
 						(font
@@ -23346,8 +23058,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -58.42 180)
+				(length 0)
 				(hide yes)
 				(name "NC14"
 					(effects
@@ -23365,8 +23077,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -60.96 180)
+				(length 0)
 				(hide yes)
 				(name "NC15"
 					(effects
@@ -23405,7 +23117,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490240140"
@@ -23437,8 +23148,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490240140"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23469,16 +23190,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490240140"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23567,16 +23278,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_40pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -23586,7 +23287,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23595,7 +23296,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490240140*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490240140*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23609,11 +23310,11 @@
 				(start -6.35 21.59)
 				(end 6.35 -21.59)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -23675,6 +23376,7 @@
 			(pin no_connect line
 				(at -11.43 11.43 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -23747,6 +23449,7 @@
 			(pin no_connect line
 				(at -11.43 1.27 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC2"
 					(effects
 						(font
@@ -23819,6 +23522,7 @@
 			(pin no_connect line
 				(at -11.43 -8.89 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC3"
 					(effects
 						(font
@@ -23891,6 +23595,7 @@
 			(pin no_connect line
 				(at -11.43 -19.05 0)
 				(length 5.08)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -23963,6 +23668,7 @@
 			(pin no_connect line
 				(at 11.43 11.43 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC8"
 					(effects
 						(font
@@ -24035,6 +23741,7 @@
 			(pin no_connect line
 				(at 11.43 1.27 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC7"
 					(effects
 						(font
@@ -24107,6 +23814,7 @@
 			(pin no_connect line
 				(at 11.43 -8.89 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC6"
 					(effects
 						(font
@@ -24179,6 +23887,7 @@
 			(pin no_connect line
 				(at 11.43 -19.05 180)
 				(length 5.08)
+				(hide yes)
 				(name "NC5"
 					(effects
 						(font
@@ -24216,7 +23925,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490240141"
@@ -24248,8 +23956,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490240141"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24280,16 +23998,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490240141"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24378,16 +24086,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_48pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -24397,7 +24095,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24406,7 +24104,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490240141*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490240141*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24420,11 +24118,11 @@
 				(start -6.35 21.59)
 				(end 6.35 -21.59)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -24484,8 +24182,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -2.54 0)
+				(length 0)
+				(hide yes)
 				(name "NC1"
 					(effects
 						(font
@@ -24502,8 +24201,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -5.08 0)
+				(length 0)
 				(hide yes)
 				(name "NC2"
 					(effects
@@ -24521,8 +24220,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 11.43 0)
-				(length 5.08)
+				(at -3.81 -7.62 0)
+				(length 0)
 				(hide yes)
 				(name "NC3"
 					(effects
@@ -24594,8 +24293,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -10.16 0)
+				(length 0)
+				(hide yes)
 				(name "NC4"
 					(effects
 						(font
@@ -24612,8 +24312,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -12.7 0)
+				(length 0)
 				(hide yes)
 				(name "NC5"
 					(effects
@@ -24631,8 +24331,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 1.27 0)
-				(length 5.08)
+				(at -3.81 -15.24 0)
+				(length 0)
 				(hide yes)
 				(name "NC6"
 					(effects
@@ -24704,8 +24404,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -17.78 0)
+				(length 0)
+				(hide yes)
 				(name "NC7"
 					(effects
 						(font
@@ -24722,8 +24423,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -20.32 0)
+				(length 0)
 				(hide yes)
 				(name "NC8"
 					(effects
@@ -24741,8 +24442,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -8.89 0)
-				(length 5.08)
+				(at -3.81 -22.86 0)
+				(length 0)
 				(hide yes)
 				(name "NC9"
 					(effects
@@ -24814,8 +24515,9 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -25.4 0)
+				(length 0)
+				(hide yes)
 				(name "NC10"
 					(effects
 						(font
@@ -24832,8 +24534,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -27.94 0)
+				(length 0)
 				(hide yes)
 				(name "NC11"
 					(effects
@@ -24851,8 +24553,8 @@
 				)
 			)
 			(pin no_connect line
-				(at -11.43 -19.05 0)
-				(length 5.08)
+				(at -3.81 -30.48 0)
+				(length 0)
 				(hide yes)
 				(name "NC12"
 					(effects
@@ -24924,8 +24626,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -33.02 180)
+				(length 0)
+				(hide yes)
 				(name "NC22"
 					(effects
 						(font
@@ -24942,8 +24645,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -35.56 180)
+				(length 0)
 				(hide yes)
 				(name "NC23"
 					(effects
@@ -24961,8 +24664,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 11.43 180)
-				(length 5.08)
+				(at -3.81 -38.1 180)
+				(length 0)
 				(hide yes)
 				(name "NC24"
 					(effects
@@ -25034,8 +24737,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -40.64 180)
+				(length 0)
+				(hide yes)
 				(name "NC19"
 					(effects
 						(font
@@ -25052,8 +24756,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -43.18 180)
+				(length 0)
 				(hide yes)
 				(name "NC20"
 					(effects
@@ -25071,8 +24775,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 1.27 180)
-				(length 5.08)
+				(at -3.81 -45.72 180)
+				(length 0)
 				(hide yes)
 				(name "NC21"
 					(effects
@@ -25144,8 +24848,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -48.26 180)
+				(length 0)
+				(hide yes)
 				(name "NC16"
 					(effects
 						(font
@@ -25162,8 +24867,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -50.8 180)
+				(length 0)
 				(hide yes)
 				(name "NC17"
 					(effects
@@ -25181,8 +24886,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -8.89 180)
-				(length 5.08)
+				(at -3.81 -53.34 180)
+				(length 0)
 				(hide yes)
 				(name "NC18"
 					(effects
@@ -25254,8 +24959,9 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -55.88 180)
+				(length 0)
+				(hide yes)
 				(name "NC13"
 					(effects
 						(font
@@ -25272,8 +24978,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -58.42 180)
+				(length 0)
 				(hide yes)
 				(name "NC14"
 					(effects
@@ -25291,8 +24997,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 11.43 -19.05 180)
-				(length 5.08)
+				(at -3.81 -60.96 180)
+				(length 0)
 				(hide yes)
 				(name "NC15"
 					(effects
@@ -25331,7 +25037,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_7490240142"
@@ -25363,8 +25068,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "7490240142"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25395,16 +25110,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "7490240142"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25493,16 +25198,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -25512,7 +25207,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25521,7 +25216,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*7490240142*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?7490240142*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -25535,11 +25230,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -25998,7 +25693,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749024015C"
@@ -26030,8 +25724,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749024015C"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26062,16 +25766,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749024015C"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26160,16 +25854,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -26179,7 +25863,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -26188,7 +25872,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749024015C*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749024015C*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -26202,11 +25886,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -26665,7 +26349,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749063010"
@@ -26697,8 +26380,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749063010"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26729,16 +26422,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749063010"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26837,7 +26520,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -26846,7 +26529,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749063010*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749063010*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -27384,7 +27067,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749063011"
@@ -27416,8 +27098,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749063011"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27448,16 +27140,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749063011"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27556,7 +27238,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -27565,7 +27247,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749063011*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749063011*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28103,7 +27785,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749080010"
@@ -28135,8 +27816,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749080010"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28167,16 +27858,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749080010"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28265,16 +27946,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -28284,7 +27955,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28293,7 +27964,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749080010*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749080010*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28307,11 +27978,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
@@ -28770,7 +28441,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "GOcontroll:T_Wurth_WE-LAN_749082010"
@@ -28802,8 +28472,18 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 12.7 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" "749082010"
+			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28834,16 +28514,6 @@
 		)
 		(property "Series" "WE-LAN"
 			(at 12.7 7.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Part Number" "749082010"
-			(at 12.7 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28932,16 +28602,6 @@
 				(hide yes)
 			)
 		)
-		(property "sym_type" "LAN_4CHAN_24pin"
-			(at 12.7 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
 		(property "Critical Parameter" ""
 			(at 0 -5.08 0)
 			(effects
@@ -28951,7 +28611,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "SMT"
+		(property "ki_keywords" "smt"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28960,7 +28620,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*WE-LAN*749082010*"
+		(property "ki_fp_filters" "T?Wurth?WE?LAN?749082010*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28974,11 +28634,11 @@
 				(start -6.35 16.51)
 				(end 6.35 -16.51)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)
