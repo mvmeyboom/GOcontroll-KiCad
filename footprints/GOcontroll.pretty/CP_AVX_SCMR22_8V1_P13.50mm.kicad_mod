@@ -218,4 +218,15 @@
 		(uuid "a44bf5b0-cd25-923b-095d-a3571fa71245")
 	)
 	(embedded_fonts no)
+	(model "${GOCONTROLL_3DMODEL_DIR}/CP_AVX_SCMR22_8V1_P13.50mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
