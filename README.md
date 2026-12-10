@@ -10,6 +10,7 @@ the Moduline M2, the Moduline L5 and their modules.**
 ![Footprints](https://img.shields.io/badge/footprints-330-2E7D32)
 ![3D models](https://img.shields.io/badge/3D%20models-280-2E7D32)
 ![Datasheets](https://img.shields.io/badge/datasheets-linked-0A7EA4)
+![KiCost](https://img.shields.io/badge/BOM%20pricing-KiCost-0A7EA4)
 ![KLC](https://img.shields.io/badge/KLC-checked-0A7EA4)
 ![Platforms](https://img.shields.io/badge/setup-Windows%20%7C%20macOS%20%7C%20Linux-555555)
 
@@ -17,7 +18,7 @@ the Moduline M2, the Moduline L5 and their modules.**
 
 <sub>Rendered with <code>kicad-cli</code> straight from this library: every part above is a footprint with its own 3D model.</sub>
 
-[Quick start](#-quick-start) · [Updating a project](#-updating-an-older-project) · [What's inside](#-whats-inside) · [Symbol libraries](#-symbol-libraries) · [Design blocks](#-design-blocks) · [Conventions](#-conventions) · [Adding parts](#-adding-parts)
+[Quick start](#-quick-start) · [Updating a project](#-updating-an-older-project) · [BOM pricing](#-bom-pricing-with-kicost) · [What's inside](#-whats-inside) · [Symbol libraries](#-symbol-libraries) · [Design blocks](#-design-blocks) · [Conventions](#-conventions) · [Adding parts](#-adding-parts)
 
 </div>
 
@@ -125,6 +126,44 @@ What it does, in every schematic of the project:
 Footprints need no update: the `GOcontroll` footprint library and its footprint names stayed the
 same.
 
+## 💶 BOM pricing with KiCost
+
+Every library symbol carries `Manufacturer` and `Manufacturer Part Number`, the fields
+[KiCost](https://github.com/hildogjr/KiCost) uses to look up live prices and stock at Mouser,
+Digi-Key, Farnell, TME and others. A wrapper script turns one or more KiCad projects into a priced
+spreadsheet in one step:
+
+| Platform | Command |
+|---|---|
+| Windows | drag the project folder (or its `.kicad_pro`) onto **`kicost_bom.cmd`** |
+| macOS / Linux | `python3 tools/kicost_bom.py path/to/project` |
+
+```bash
+python tools/kicost_bom.py path/to/project --check            # check the BOM only, no price lookup
+python tools/kicost_bom.py control_board base_board -n 100    # one combined BOM for a complete product
+python tools/kicost_bom.py path/to/project -- --include mouser digikey   # extra KiCost options after --
+```
+
+The result is `<project>_cost.xlsx` next to the project. In the spreadsheet you can change the board
+quantity, and the price breaks follow.
+
+KiCost needs some help with KiCad projects, so the script prepares the BOM first:
+
+- **DNP and "exclude from BOM":** parts marked like this in KiCad are left out. KiCost itself does
+  not read these flags and would price them.
+- **One part number per part:** the script takes it from `Manufacturer Part Number` (or `MPN`,
+  `part#`, `manf#`, …). When a part has two different numbers, it uses the one that matches the
+  distributor number (for example `mouser#`) and lists the part, so you can correct the schematic.
+- **Only the fields KiCost needs:** other fields are dropped, so KiCost can't stop on fields such as
+  "Automotive Qualification" that differ between otherwise identical parts.
+- **Missing part numbers:** parts without a part number are listed. Typically these are generic
+  `Device:R` / `Device:C` parts with only a value, and they can't be priced.
+
+> [!NOTE]
+> Install KiCost once with `pip install kicost`, then run `kicost --setup` and add the API key of at
+> least one distributor (Mouser and Digi-Key keys are free) in `~/.config/kicost/config.yaml`. The
+> project itself is never changed.
+
 ## 📦 What's inside
 
 | Folder | Contents | Path variable |
@@ -135,7 +174,7 @@ same.
 | [`design_blocks/`](design_blocks) | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
 | [`template/`](template) | Drawing sheet `GOcontroll.kicad_wks` | `GOCONTROLL_TEMPLATE_DIR` |
 | [`datasheets/`](datasheets) | Notes on selected parts | – |
-| [`tools/`](tools) | Setup script, project update script | – |
+| [`tools/`](tools) | Setup, project update and KiCost BOM scripts | – |
 
 ## 🔣 Symbol libraries
 
@@ -193,8 +232,8 @@ per project in **File → Schematic Setup → Text Variables**.
 
 | Item | Convention |
 |---|---|
-| Symbol fields | `Description`, `Manufacturer`, `MPN`, `Datasheet` (URL) on every part. Generic series symbols leave `MPN` empty. |
-| Symbol names | The manufacturer part number, with only `A–Z a–z 0–9 _ - . + ,` (`#PBF` becomes `_PBF`; the `MPN` field keeps the exact number). |
+| Symbol fields | `Description`, `Manufacturer`, `Manufacturer Part Number`, `Datasheet` (URL) on every part. Generic series symbols leave the part number empty: set it per placed part. KiCost reads these fields directly. |
+| Symbol names | The manufacturer part number, with only `A–Z a–z 0–9 _ - . + ,` (`#PBF` becomes `_PBF`; the `Manufacturer Part Number` field keeps the exact number). |
 | Passives | `R_0402_10k`, `C_0402_100n_16V_X7R`, `CP_Elec_6.3x6.1_100u_6.3V`, `L_2520_0.15u_7.3A`. The `Value` field shows the readable value (`10kΩ`, `0.1µF`). |
 | Pins | On the 100 mil (2.54 mm) grid. Pins that share a net use a KiCad 10 native pin stack (`[1,3,5]`). |
 | Footprints | Courtyard on `F.CrtYd` (0.05 mm line), type set to SMD or through-hole, description with the part and its datasheet. |
@@ -205,7 +244,7 @@ per project in **File → Schematic Setup → Text Variables**.
 
 1. Put the symbol in the `GO_<category>` library that fits. Only add a new
    `GO_<category>.kicad_sym` when none does.
-2. Fill in `Description`, `Manufacturer`, `MPN` and `Datasheet`, and link the footprint as
+2. Fill in `Description`, `Manufacturer`, `Manufacturer Part Number` and `Datasheet`, and link the footprint as
    `GOcontroll:<name>`.
 3. Put the footprint in `GOcontroll.pretty` and its 3D model in `3dmodels/`.
 4. Run the setup script again when you added a library file, so KiCad picks it up.
